@@ -8,7 +8,7 @@
     }
    },
    "fetched_from": "2026-07-13",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -42,15 +42,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-08-01": {
      "count": null,
      "partial": true,
@@ -645,10 +640,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {},
@@ -682,7 +682,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "ai brings": {
@@ -702,14 +702,10 @@
     }
    },
    "fetched_from": "2026-07-14",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-09": {
      "count": 1,
      "voices": 1
@@ -844,15 +840,10 @@
     }
    },
    "fetched_from": "2026-07-14",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -1447,10 +1438,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-14",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -1878,27 +1874,22 @@
     }
    },
    "fetched_from": "2026-07-17",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "ai copyright cave": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -2493,10 +2484,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-29",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {},
@@ -2504,15 +2500,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "anthropic ipo": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -2787,18 +2783,17 @@
     "2026-11-27": {
      "count": 1,
      "voices": 1
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-07-24",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -3393,10 +3388,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-24",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -3774,10 +3774,6 @@
   },
   "qiita": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-08": {
      "count": 2,
      "voices": 1
@@ -3852,14 +3848,14 @@
     }
    },
    "fetched_from": "2026-07-24",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "blue origin": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -3993,15 +3989,10 @@
     }
    },
    "fetched_from": "2026-07-24",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -4596,10 +4587,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-24",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -4985,15 +4981,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "blue wave": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -5084,18 +5080,17 @@
     "2026-11-26": {
      "count": 1,
      "voices": 1
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -5690,10 +5685,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -6124,10 +6124,26 @@
     "2026-11-24": {
      "count": 33,
      "voices": null
+    },
+    "2026-11-25": {
+     "count": 26,
+     "voices": null
+    },
+    "2026-11-26": {
+     "count": 27,
+     "voices": null
+    },
+    "2026-11-27": {
+     "count": 15,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 22,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-24"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {
@@ -6137,14 +6153,14 @@
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "california sues": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -6166,15 +6182,10 @@
     }
    },
    "fetched_from": "2026-07-21",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -6769,10 +6780,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-21",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -7134,15 +7150,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "california sues openai": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -7164,15 +7180,10 @@
     }
    },
    "fetched_from": "2026-07-20",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -7767,10 +7778,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-20",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {},
@@ -7778,17 +7794,13 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "centers in space": {
   "arxiv": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-03": {
      "count": 1,
      "voices": 1
@@ -7803,7 +7815,7 @@
     }
    },
    "fetched_from": "2026-07-29",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -7990,18 +8002,17 @@
     "2026-11-27": {
      "count": 2,
      "voices": 2
+    },
+    "2026-11-28": {
+     "count": 2,
+     "voices": 2
     }
    },
    "fetched_from": "2026-07-29",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -8596,10 +8607,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-29",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {},
@@ -8607,15 +8623,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "chinese spy": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -8738,18 +8754,17 @@
     "2026-11-27": {
      "count": 1,
      "voices": 1
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -9344,10 +9359,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -9766,10 +9786,14 @@
     "2026-11-27": {
      "count": 20,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 38,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {
@@ -9779,7 +9803,7 @@
     }
    },
    "fetched_from": "2026-07-20",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "chip rout": {
@@ -9799,7 +9823,7 @@
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -9817,15 +9841,10 @@
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -10420,10 +10439,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-09",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -10845,22 +10869,18 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "chip stocks": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-03": {
      "count": 2,
      "voices": 2
@@ -10923,15 +10943,10 @@
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -11526,10 +11541,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -11963,8 +11983,8 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "claude fable": {
@@ -12144,14 +12164,10 @@
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
-    "2026-07-31": {
-     "count": 2,
-     "voices": 2
-    },
     "2026-08-02": {
      "count": 1,
      "voices": 1
@@ -12527,18 +12543,17 @@
     "2026-11-27": {
      "count": 9,
      "voices": 7
+    },
+    "2026-11-28": {
+     "count": 4,
+     "voices": 2
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -13133,10 +13148,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -13543,17 +13563,17 @@
     "2026-11-27": {
      "count": 0,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 3,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-18",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {
-    "2026-07-31": {
-     "count": 3,
-     "voices": 3
-    },
     "2026-08-02": {
      "count": 3,
      "voices": 3
@@ -14001,17 +14021,21 @@
     "2026-11-27": {
      "count": 4,
      "voices": 4
+    },
+    "2026-11-28": {
+     "count": 3,
+     "voices": 3
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "climate talks": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -14041,15 +14065,10 @@
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -14644,10 +14663,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -15014,15 +15038,23 @@
     "2026-11-26": {
      "count": 16,
      "voices": null
+    },
+    "2026-11-27": {
+     "count": 54,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-27",
-   "fetched_to": "2026-11-26"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "co-packaged optics": {
@@ -15058,7 +15090,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -15072,15 +15104,10 @@
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-08-01": {
      "count": null,
      "partial": true,
@@ -15675,10 +15702,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -16174,7 +16206,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "data center site": {
@@ -16190,7 +16222,7 @@
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -16232,15 +16264,10 @@
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -16835,10 +16862,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -17249,24 +17281,32 @@
     "2026-11-25": {
      "count": 1,
      "voices": null
+    },
+    "2026-11-26": {
+     "count": 1,
+     "voices": null
+    },
+    "2026-11-27": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 2,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-15",
-   "fetched_to": "2026-11-25"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "data centers": {
   "arxiv": {
    "days": {
-    "2026-07-31": {
-     "count": 2,
-     "voices": 2
-    },
     "2026-08-02": {
      "count": 2,
      "voices": 2
@@ -17681,14 +17721,10 @@
     }
    },
    "fetched_from": "2026-07-11",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
-    "2026-07-31": {
-     "count": 31,
-     "voices": 28
-    },
     "2026-08-01": {
      "count": 7,
      "voices": 7
@@ -18164,18 +18200,17 @@
     "2026-11-27": {
      "count": 23,
      "voices": 20
+    },
+    "2026-11-28": {
+     "count": 14,
+     "voices": 14
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -18770,10 +18805,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -19200,17 +19240,25 @@
     "2026-11-25": {
      "count": 155,
      "voices": null
+    },
+    "2026-11-26": {
+     "count": 201,
+     "voices": null
+    },
+    "2026-11-27": {
+     "count": 101,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 220,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-11",
-   "fetched_to": "2026-11-25"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-02": {
      "count": 1,
      "voices": 1
@@ -19285,14 +19333,14 @@
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "democratic sweep": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -19302,15 +19350,10 @@
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -19905,10 +19948,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -20319,35 +20367,46 @@
     "2026-11-24": {
      "count": 4,
      "voices": null
+    },
+    "2026-11-25": {
+     "count": 2,
+     "voices": null
+    },
+    "2026-11-26": {
+     "count": 4,
+     "voices": null
+    },
+    "2026-11-27": {
+     "count": 1,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-14",
-   "fetched_to": "2026-11-24"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "gathers pace": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -20942,10 +21001,15 @@
      "count": 1,
      "partial": true,
      "voices": 1
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -21300,22 +21364,26 @@
     "2026-11-27": {
      "count": 1,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 3,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "grand theft": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -21510,18 +21578,17 @@
     "2026-11-26": {
      "count": 2,
      "voices": 2
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-07-23",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -22116,10 +22183,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-23",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -22506,10 +22578,14 @@
     "2026-11-27": {
      "count": 33,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 108,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-23",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {
@@ -22527,14 +22603,14 @@
     }
    },
    "fetched_from": "2026-07-23",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "grand theft auto": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -22708,15 +22784,10 @@
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -23311,10 +23382,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -23698,7 +23774,7 @@
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "ground stop": {
@@ -23722,7 +23798,7 @@
     }
    },
    "fetched_from": "2026-07-18",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -23776,15 +23852,10 @@
     }
    },
    "fetched_from": "2026-07-18",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -24379,10 +24450,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-18",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -24802,16 +24878,12 @@
     }
    },
    "fetched_from": "2026-07-20",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "harness engineering": {
   "arxiv": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-03": {
      "count": 3,
      "voices": 3
@@ -24902,7 +24974,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -25160,15 +25232,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-08-01": {
      "count": null,
      "partial": true,
@@ -25763,10 +25830,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -26256,10 +26328,6 @@
   },
   "qiita": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-02": {
      "count": 1,
      "voices": 1
@@ -26603,17 +26671,21 @@
     "2026-11-23": {
      "count": 3,
      "voices": 3
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "huang exit": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -26639,15 +26711,10 @@
     }
    },
    "fetched_from": "2026-07-22",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -27242,10 +27309,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-22",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -27624,22 +27696,26 @@
     "2026-11-27": {
      "count": 1,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 3,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "huang return": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -27677,15 +27753,10 @@
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -28280,10 +28351,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -28657,15 +28733,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "iea says": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -28683,15 +28759,10 @@
     }
    },
    "fetched_from": "2026-07-23",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -29286,10 +29357,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-23",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -29679,15 +29755,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "jensen huang": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -30002,18 +30078,17 @@
     "2026-11-27": {
      "count": 11,
      "voices": 11
+    },
+    "2026-11-28": {
+     "count": 6,
+     "voices": 5
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -30608,10 +30683,15 @@
      "count": 1,
      "partial": true,
      "voices": 1
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -31135,14 +31215,14 @@
     }
    },
    "fetched_from": "2026-07-12",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "microsoft data": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -31196,15 +31276,10 @@
     }
    },
    "fetched_from": "2026-07-16",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -31799,10 +31874,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-16",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -32262,14 +32342,14 @@
     }
    },
    "fetched_from": "2026-07-16",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "midterm results": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -32323,15 +32403,10 @@
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -32926,10 +33001,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -33368,22 +33448,26 @@
     "2026-11-27": {
      "count": 5,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 43,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "nvidia ceo": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -33538,18 +33622,17 @@
     "2026-11-27": {
      "count": 3,
      "voices": 3
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-07-16",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -34144,10 +34227,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-16",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -34611,16 +34699,12 @@
     }
    },
    "fetched_from": "2026-07-16",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "riemann hypothesis": {
   "arxiv": {
    "days": {
-    "2026-07-31": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-08-03": {
      "count": 1,
      "voices": 1
@@ -34879,14 +34963,10 @@
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
-    "2026-07-31": {
-     "count": 4,
-     "voices": 3
-    },
     "2026-08-01": {
      "count": 4,
      "voices": 4
@@ -35174,18 +35254,17 @@
     "2026-11-27": {
      "count": 14,
      "voices": 14
+    },
+    "2026-11-28": {
+     "count": 22,
+     "voices": 21
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -35780,10 +35859,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -36199,14 +36283,14 @@
     }
    },
    "fetched_from": "2026-07-25",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "slop ui": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -36252,15 +36336,10 @@
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-08-01": {
      "count": null,
      "partial": true,
@@ -36855,10 +36934,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {},
@@ -36866,8 +36950,8 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "small modular reactor": {
@@ -36895,7 +36979,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -36917,15 +37001,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-08-01": {
      "count": null,
      "partial": true,
@@ -37520,17 +37599,18 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
-    "2026-07-31": {
-     "count": 5,
-     "voices": null
-    },
     "2026-08-01": {
      "count": 2,
      "voices": null
@@ -38006,15 +38086,19 @@
     "2026-11-27": {
      "count": 1,
      "voices": null
+    },
+    "2026-11-28": {
+     "count": 1,
+     "voices": null
     }
    },
    "fetched_from": "2026-06-03",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "system one model": {
@@ -38178,7 +38262,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -38276,15 +38360,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-08-01": {
      "count": null,
      "partial": true,
@@ -38879,10 +38958,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -39470,14 +39554,14 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   }
  },
  "tech outages": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -39511,15 +39595,10 @@
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -40114,10 +40193,15 @@
      "count": 1,
      "partial": true,
      "voices": 1
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -40476,22 +40560,34 @@
     "2026-11-25": {
      "count": 14,
      "voices": null
+    },
+    "2026-11-26": {
+     "count": 20,
+     "voices": null
+    },
+    "2026-11-27": {
+     "count": 11,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 3,
+     "voices": null
     }
    },
    "fetched_from": "2026-07-28",
-   "fetched_to": "2026-11-25"
+   "fetched_to": "2026-11-28"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  },
  "trump threatens": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   },
   "hn": {
    "days": {
@@ -40525,15 +40621,10 @@
     }
    },
    "fetched_from": "2026-07-26",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "media": {
    "days": {
-    "2026-07-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-08-01": {
      "count": 0,
      "partial": true,
@@ -41128,10 +41219,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-07-26",
-   "fetched_to": "2026-11-27"
+   "fetched_to": "2026-11-28"
   },
   "news": {
    "days": {
@@ -41513,8 +41609,8 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-07-31",
-   "fetched_to": "2026-11-27"
+   "fetched_from": "2026-08-01",
+   "fetched_to": "2026-11-28"
   }
  }
 }

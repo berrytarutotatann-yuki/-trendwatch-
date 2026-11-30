@@ -157,36 +157,6 @@
     "z": 17.73
    },
    {
-    "baseline": 2,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets Wrap"
-     },
-     {
-      "source": "news",
-      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
-     },
-     {
-      "source": "news",
-      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
-     }
-    ],
-    "expected": 0.16,
-    "field": "ai",
-    "is_new": false,
-    "rank": 6,
-    "recent": 8,
-    "score": 10.95,
-    "sources": [
-     "media",
-     "news"
-    ],
-    "term": "asian stocks",
-    "voices": 8,
-    "z": 7.3
-   },
-   {
     "baseline": 0,
     "examples": [
      {
@@ -205,7 +175,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 7,
+    "rank": 6,
     "recent": 5,
     "score": 10.0,
     "sources": [
@@ -236,7 +206,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 8,
+    "rank": 7,
     "recent": 5,
     "score": 9.48,
     "sources": [
@@ -267,7 +237,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 9,
+    "rank": 8,
     "recent": 6,
     "score": 9.0,
     "sources": [
@@ -297,7 +267,7 @@
     "expected": 0.7,
     "field": "ai",
     "is_new": false,
-    "rank": 10,
+    "rank": 9,
     "recent": 8,
     "score": 8.4,
     "sources": [
@@ -327,7 +297,7 @@
     "expected": 0.54,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 10,
     "recent": 7,
     "score": 7.79,
     "sources": [
@@ -357,7 +327,7 @@
     "expected": 3.11,
     "field": "ai",
     "is_new": false,
-    "rank": 12,
+    "rank": 11,
     "recent": 11,
     "score": 7.78,
     "sources": [
@@ -388,7 +358,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 13,
+    "rank": 12,
     "recent": 5,
     "score": 7.11,
     "sources": [
@@ -418,7 +388,7 @@
     "expected": 0.47,
     "field": "ai",
     "is_new": false,
-    "rank": 14,
+    "rank": 13,
     "recent": 9,
     "score": 7.05,
     "sources": [
@@ -427,6 +397,35 @@
     "term": "alp ge",
     "voices": 9,
     "z": 7.05
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
+     },
+     {
+      "source": "news",
+      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
+     },
+     {
+      "source": "news",
+      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 14,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "news"
+    ],
+    "term": "ai shares fall",
+    "voices": 7,
+    "z": 7.0
    },
    {
     "baseline": 0,

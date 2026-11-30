@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-11-29",
  "docs_baseline": 115549,
- "docs_recent": 7705,
+ "docs_recent": 8418,
  "fields": {
   "ai": [
    {
@@ -78,7 +78,7 @@
      },
      {
       "source": "hn",
-      "title": "OpenAI countersues Apple for stealing trade secrets"
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
      }
     ],
     "expected": 0.7,
@@ -132,29 +132,29 @@
     "examples": [
      {
       "source": "hn",
-      "title": "The Lean proof of the Riemann Hypothesis, mapped"
+      "title": "\"No-one was close to solving The Riemann Hypothesis\""
      },
      {
       "source": "hn",
-      "title": "Interactive 'Map' of the Generalized Riemann Hypothesis"
+      "title": "Proof of the Extended Riemann Hypothesis from Axiom Math"
      },
      {
       "source": "hn",
-      "title": "\"No-one was close to solving The Riemann Hypothesis\" [video]"
+      "title": "Plain language Riemann Hypothesis proof guide"
      }
     ],
     "expected": 4.28,
     "field": "ai",
     "is_new": false,
     "rank": 5,
-    "recent": 43,
-    "score": 16.86,
+    "recent": 45,
+    "score": 17.73,
     "sources": [
      "hn"
     ],
     "term": "riemann hypothesis",
-    "voices": 41,
-    "z": 16.86
+    "voices": 43,
+    "z": 17.73
    },
    {
     "baseline": 2,
@@ -339,6 +339,67 @@
     "z": 5.19
    },
    {
+    "baseline": 40,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Todoist Data Breach: Hacker Stole Emails And Password Hashes From About 6% Of Users"
+     },
+     {
+      "source": "media",
+      "title": "USA Today Data Breach Claim: Hackers Say They Have 166 Million Records"
+     },
+     {
+      "source": "media",
+      "title": "Fandango Data Breach: Card Numbers And CVVs May Have Been Exposed At Checkout"
+     }
+    ],
+    "expected": 3.11,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 11,
+    "score": 7.78,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "data breach",
+    "voices": 9,
+    "z": 3.89
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Malaysia’s Gas Dilemma Pits U.S. Allies Against U.S. AI Giants"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S."
+     },
+     {
+      "source": "media",
+      "title": "Iran reportedly used Starlink in military operations against U.S."
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "against u.s",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
     "baseline": 6,
     "examples": [
      {
@@ -357,7 +418,7 @@
     "expected": 0.47,
     "field": "ai",
     "is_new": false,
-    "rank": 12,
+    "rank": 14,
     "recent": 9,
     "score": 7.05,
     "sources": [
@@ -386,7 +447,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 13,
+    "rank": 15,
     "recent": 7,
     "score": 7.0,
     "sources": [
@@ -395,67 +456,6 @@
     "term": "vp vnp",
     "voices": 7,
     "z": 7.0
-   },
-   {
-    "baseline": 40,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Todoist Data Breach: Hacker Stole Emails And Password Hashes From About 6% Of Users"
-     },
-     {
-      "source": "media",
-      "title": "USA Today Data Breach Claim: Hackers Say They Have 166 Million Records"
-     },
-     {
-      "source": "media",
-      "title": "Fandango Data Breach: Card Numbers And CVVs May Have Been Exposed At Checkout"
-     }
-    ],
-    "expected": 3.11,
-    "field": "ai",
-    "is_new": false,
-    "rank": 14,
-    "recent": 10,
-    "score": 6.8,
-    "sources": [
-     "hn",
-     "media",
-     "news"
-    ],
-    "term": "data breach",
-    "voices": 8,
-    "z": 3.4
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Tidal Bans AI-Generated Music"
-     },
-     {
-      "source": "hn",
-      "title": "Tidal Bans AI-Generated Music"
-     },
-     {
-      "source": "hn",
-      "title": "Tidal bans AI-generated music"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 15,
-    "recent": 5,
-    "score": 6.44,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "ai-generated music",
-    "voices": 5,
-    "z": 4.29
    }
   ],
   "other": [
@@ -479,15 +479,15 @@
     "field": "other",
     "is_new": false,
     "rank": 1,
-    "recent": 17,
-    "score": 9.83,
+    "recent": 19,
+    "score": 11.27,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gta vi",
-    "voices": 13,
-    "z": 6.55
+    "voices": 15,
+    "z": 7.51
    },
    {
     "baseline": 2,
@@ -704,6 +704,35 @@
     "examples": [
      {
       "source": "hn",
+      "title": "UK DWP(Welfare and Pensions) services offline after cyber attack"
+     },
+     {
+      "source": "hn",
+      "title": "British social security system techies yank services offline"
+     },
+     {
+      "source": "hn",
+      "title": "UK Gov DWP services offline as a precaution after cyber incident detected"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 9,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "services offline",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
       "title": "Usaid Files: The Inclusion List the State Department Opposed"
      },
      {
@@ -718,7 +747,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 9,
+    "rank": 10,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -747,7 +776,7 @@
     "expected": 1.01,
     "field": "other",
     "is_new": false,
-    "rank": 10,
+    "rank": 11,
     "recent": 8,
     "score": 4.93,
     "sources": [
@@ -756,6 +785,96 @@
     "term": "lean proof",
     "voices": 8,
     "z": 4.93
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Situational Awareness Lost 65% in Wild Third Quarter, WSJ Says"
+     },
+     {
+      "source": "hn",
+      "title": "Situational Awareness Letter 5 [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
+     }
+    ],
+    "expected": 0.86,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 5,
+    "score": 4.56,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "situational awareness",
+    "voices": 5,
+    "z": 3.04
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+     },
+     {
+      "source": "hn",
+      "title": "Beach Boys – God Only Knows (Vocals Only – Pet Sounds Sessions) [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "beach boys",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+     },
+     {
+      "source": "hn",
+      "title": "RIP Mike Love, the Beach Boy Who Sometimes Brought Bad Vibrations"
+     },
+     {
+      "source": "hn",
+      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "mike love",
+    "voices": 3,
+    "z": 3.0
    },
    {
     "baseline": 0,
@@ -776,7 +895,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 11,
+    "rank": 15,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -786,124 +905,6 @@
     "term": "explosives in iowa",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 12,
-    "examples": [
-     {
-      "source": "media",
-      "title": "COP31 Broke Down Over Fossil Fuels. Here’s Why, And What Happens Next?"
-     },
-     {
-      "source": "hn",
-      "title": "COP31 climate talks break down after angry dispute over fossil fuels"
-     },
-     {
-      "source": "hn",
-      "title": "Fossil fuels get guarantees. Renewables get promises"
-     }
-    ],
-    "expected": 0.93,
-    "field": "other",
-    "is_new": false,
-    "rank": 12,
-    "recent": 5,
-    "score": 4.39,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "fossil fuels",
-    "voices": 5,
-    "z": 2.92
-   },
-   {
-    "baseline": 7,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Temu commits to changing some of its commercial practices in EU, Commission says"
-     },
-     {
-      "source": "media",
-      "title": "EU Commission proposes ban on Russian athletes, ex-fighters in new Russia sanctions package"
-     },
-     {
-      "source": "hn",
-      "title": "EU Commission confirms personal data leak after cyberattack"
-     }
-    ],
-    "expected": 0.54,
-    "field": "other",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 4.17,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "eu commission",
-    "voices": 3,
-    "z": 2.78
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "The Last Boring Slide"
-     },
-     {
-      "source": "hn",
-      "title": "The Last Boring Slide"
-     },
-     {
-      "source": "hn",
-      "title": "The Last Boring Slide [video]"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "boring slide",
-    "voices": 4,
-    "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "The math behind large language models"
-     },
-     {
-      "source": "hn",
-      "title": "The math behind one labor hour in a lawn care business"
-     },
-     {
-      "source": "hn",
-      "title": "The Math Behind Counter-Strike Surfing"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 15,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "math behind",
-    "voices": 4,
-    "z": 4.0
    }
   ],
   "power": [
@@ -920,22 +921,22 @@
      },
      {
       "source": "hn",
-      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed"
+      "title": "1M Data Centers in Space: Why the FCC Approved Elon Musk's Idiotic Ideas"
      }
     ],
     "expected": 0.31,
     "field": "power",
     "is_new": false,
     "rank": 1,
-    "recent": 9,
-    "score": 11.38,
+    "recent": 10,
+    "score": 12.69,
     "sources": [
      "hn",
      "media"
     ],
     "term": "centers in space",
-    "voices": 8,
-    "z": 7.59
+    "voices": 9,
+    "z": 8.46
    },
    {
     "baseline": 0,
@@ -1634,6 +1635,37 @@
     "examples": [
      {
       "source": "media",
+      "title": "Trump Asked Vance to Help Persuade Nvidia to Bring Back Jensen Huang"
+     },
+     {
+      "source": "hn",
+      "title": "Bring back 4 TV channels"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo"
+     }
+    ],
+    "expected": 1.01,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "bring back",
+    "voices": 4,
+    "z": 2.11
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "media",
       "title": "US blacklists Alibaba subsidiary and Megaspeed linked to Nvidia scandal"
      },
      {
@@ -1648,7 +1680,7 @@
     "expected": 1.01,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 11,
     "recent": 4,
     "score": 4.22,
     "sources": [
@@ -1679,7 +1711,7 @@
     "expected": 0.54,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 11,
+    "rank": 12,
     "recent": 4,
     "score": 4.17,
     "sources": [
@@ -1691,8 +1723,12 @@
     "z": 2.78
    },
    {
-    "baseline": 0,
+    "baseline": 4,
     "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake"
+     },
      {
       "source": "hn",
       "title": "Nvidia Blackwell chips turn up at China site tied to Alice Huang"
@@ -1700,24 +1736,20 @@
      {
       "source": "hn",
       "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia Blackwell chips surface at China site linked to Megaspeed"
      }
     ],
-    "expected": 0.0,
+    "expected": 0.31,
     "field": "semiconductor",
-    "is_new": true,
-    "rank": 12,
-    "recent": 4,
-    "score": 4.0,
+    "is_new": false,
+    "rank": 13,
+    "recent": 5,
+    "score": 4.09,
     "sources": [
      "hn"
     ],
-    "term": "china site",
-    "voices": 4,
-    "z": 4.0
+    "term": "nvidia blackwell",
+    "voices": 5,
+    "z": 4.09
    },
    {
     "baseline": 2,
@@ -1738,7 +1770,7 @@
     "expected": 0.16,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 13,
+    "rank": 14,
     "recent": 3,
     "score": 3.97,
     "sources": [
@@ -1768,7 +1800,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 14,
+    "rank": 15,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1777,35 +1809,6 @@
     "term": "great man theory",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 9,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Effective Altruism Bought the Media"
-     },
-     {
-      "source": "hn",
-      "title": "Effective Altruism bought off the media for the Nvidia Hoax"
-     },
-     {
-      "source": "hn",
-      "title": "Effective Altruism Is Increasingly Just Funding Itself"
-     }
-    ],
-    "expected": 0.7,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 15,
-    "recent": 4,
-    "score": 2.53,
-    "sources": [
-     "hn"
-    ],
-    "term": "effective altruism",
-    "voices": 3,
-    "z": 2.53
    }
   ]
  },

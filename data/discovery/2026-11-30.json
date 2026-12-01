@@ -1,0 +1,1721 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-11-30",
+ "docs_baseline": 115484,
+ "docs_recent": 7189,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Stock Futures Rally as AI Trade Gathers Pace; EU Budget Talks Falter"
+     },
+     {
+      "source": "news",
+      "title": "US market correction gathers pace , outstrips early dot - com crash decline : SBI Research"
+     },
+     {
+      "source": "news",
+      "title": "US market correction gathers pace , outstrips early dot - com crash decline : SBI Research"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 1,
+    "recent": 20,
+    "score": 28.78,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "gathers pace",
+    "voices": 20,
+    "z": 19.19
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Giving it away : authors denounce AI copyright cave - in"
+     },
+     {
+      "source": "news",
+      "title": "Giving it away : authors denounce AI copyright cave - in"
+     },
+     {
+      "source": "news",
+      "title": "Giving it away : authors denounce AI copyright cave - in"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 2,
+    "recent": 24,
+    "score": 24.0,
+    "sources": [
+     "news"
+    ],
+    "term": "ai copyright cave",
+    "voices": 24,
+    "z": 24.0
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI Countersues Apple In Trade Secrets Battle"
+     },
+     {
+      "source": "media",
+      "title": "Huawei found guilty of stealing trade secrets"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 14,
+    "score": 20.4,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "trade secrets",
+    "voices": 14,
+    "z": 10.2
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China’s Huawei Convicted of Fraud in U.S. Criminal Trial"
+     },
+     {
+      "source": "hn",
+      "title": "Huawei convicted of deceiving banks about Iran, stealing US trade secrets"
+     },
+     {
+      "source": "news",
+      "title": "China Huawei convicted in sprawling US criminal trial over Iran business"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 4,
+    "recent": 9,
+    "score": 18.0,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "huawei convicted",
+    "voices": 9,
+    "z": 9.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Microsoft declares 'Code Red' after historic outage, internal memos show"
+     },
+     {
+      "source": "hn",
+      "title": "Microsoft declares a code red in the middle of a 'Patchpocalypse'"
+     },
+     {
+      "source": "news",
+      "title": "Microsoft Declares  Code Red  After Global Outage Exposes Critical Engineering Failures – Sri Lanka Guardian"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 5,
+    "recent": 5,
+    "score": 10.0,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "microsoft declares",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers breach Erlang and Elixir package manager"
+     },
+     {
+      "source": "hn",
+      "title": "Literal Hacker News: Hackers breach Pentagon"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 5,
+    "score": 9.48,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "hackers breach",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value"
+     },
+     {
+      "source": "media",
+      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups"
+     },
+     {
+      "source": "media",
+      "title": "Anthropic Falls Below IPO Price Amid Broader Tech Slump"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 8,
+    "score": 8.4,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ipo price",
+    "voices": 8,
+    "z": 5.6
+   },
+   {
+    "baseline": 73,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "\"No-one was close to solving The Riemann Hypothesis\""
+     },
+     {
+      "source": "hn",
+      "title": "Proof of the Extended Riemann Hypothesis from Axiom Math"
+     },
+     {
+      "source": "hn",
+      "title": "Plain language Riemann Hypothesis proof guide"
+     }
+    ],
+    "expected": 5.68,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 27,
+    "score": 8.25,
+    "sources": [
+     "hn"
+    ],
+    "term": "riemann hypothesis",
+    "voices": 26,
+    "z": 8.25
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Malaysia’s Gas Dilemma Pits U.S. Allies Against U.S. AI Giants"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S."
+     },
+     {
+      "source": "media",
+      "title": "Iran reportedly used Starlink in military operations against U.S."
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "against u.s",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
+     },
+     {
+      "source": "news",
+      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
+     },
+     {
+      "source": "news",
+      "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 10,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "news"
+    ],
+    "term": "ai shares fall",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Tidal Bans AI-Generated Music"
+     },
+     {
+      "source": "hn",
+      "title": "Tidal Bans AI-Generated Music"
+     },
+     {
+      "source": "hn",
+      "title": "Tidal bans AI-generated music"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 5,
+    "score": 6.44,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "ai-generated music",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Cloudflare cyber security protection for at-risk sites"
+     },
+     {
+      "source": "hn",
+      "title": "FIFA hit by cyber security attack"
+     },
+     {
+      "source": "news",
+      "title": "AI is making hacking faster and easier : Canadian Centre for Cyber Security"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 6,
+    "score": 6.1,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "cyber security",
+    "voices": 6,
+    "z": 4.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "An unclassified CIA system was breached in a cyberattack , AP source says"
+     },
+     {
+      "source": "news",
+      "title": "An unclassified CIA system was breached in a cyberattack , AP source says"
+     },
+     {
+      "source": "news",
+      "title": "An unclassified CIA system was breached in a cyberattack , AP source says"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 13,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "unclassified cia system",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Artex: CIA – ODNI unclassified intelligence system hacked"
+     },
+     {
+      "source": "news",
+      "title": "US intelligence agencies CIA , ODNI hit by apparent cyberattack : Report"
+     },
+     {
+      "source": "news",
+      "title": "US intelligence agencies CIA , ODNI hit by apparent cyberattack : Report"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 14,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "cia odni",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Everything Coming To Netflix In December 2026 — The Best New Movies And TV Shows From ‘Ray Gunn’ To ‘The Further Mis-Adventures Of Cliff Booth’"
+     },
+     {
+      "source": "media",
+      "title": "Fincher Doubles Down On Digital And AI As Cliff Booth Sequel Hits IMAX"
+     },
+     {
+      "source": "media",
+      "title": "Tarantino-Fincher collaboration 'Cliff Booth' came with pressure and fun, cast say"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 15,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cliff booth",
+    "voices": 3,
+    "z": 4.0
+   }
+  ],
+  "other": [
+   {
+    "baseline": 45,
+    "examples": [
+     {
+      "source": "media",
+      "title": "GTA VI just got a gigantic update with all kinds of fixes"
+     },
+     {
+      "source": "media",
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time"
+     },
+     {
+      "source": "media",
+      "title": "GTA VI developers vote against unionization"
+     }
+    ],
+    "expected": 3.5,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 19,
+    "score": 10.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gta vi",
+    "voices": 15,
+    "z": 7.31
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs"
+     },
+     {
+      "source": "media",
+      "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended"
+     },
+     {
+      "source": "media",
+      "title": "Pakistan's PIA to shift UK flights to own fleet after Norse Atlantic suspension"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 7,
+    "score": 9.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "norse atlantic",
+    "voices": 4,
+    "z": 6.37
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Macy's Thanksgiving Day Parade postponed due to weather for first time in 100 years"
+     },
+     {
+      "source": "media",
+      "title": "Macy’s Thanksgiving Parade, Lead Azide, And Earth’s Fever"
+     },
+     {
+      "source": "media",
+      "title": "Macy’s Thanksgiving Day Parade 2026: Why It’s Been Postponed And When And Where To Watch"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "macy thanksgiving",
+    "voices": 4,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
+     },
+     {
+      "source": "hn",
+      "title": "US Air Force's cloud computing platform hacked"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 4,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "air force cloud",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US Army Detonates Explosives Cache in Middletown, Iowa"
+     },
+     {
+      "source": "hn",
+      "title": "(Update) Army Detonates Tons of Toxic Lead Explosives in Iowa"
+     },
+     {
+      "source": "hn",
+      "title": "US Army detonates tons of unstable bomb-making chemicals in Iowa"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 5,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "army detonates",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Allstate’s tech outage enters second week as some systems come back online"
+     },
+     {
+      "source": "media",
+      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving"
+     },
+     {
+      "source": "hn",
+      "title": "Tech's outage problem needs maintenance, not conspiracy theories"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 6,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tech outage",
+    "voices": 3,
+    "z": 3.58
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Situational Awareness Lost 65% in Wild Third Quarter, WSJ Says"
+     },
+     {
+      "source": "hn",
+      "title": "Situational Awareness Letter 5 [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 5,
+    "score": 5.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "situational awareness",
+    "voices": 5,
+    "z": 3.44
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "UK DWP(Welfare and Pensions) services offline after cyber attack"
+     },
+     {
+      "source": "hn",
+      "title": "British social security system techies yank services offline"
+     },
+     {
+      "source": "hn",
+      "title": "UK Gov DWP services offline as a precaution after cyber incident detected"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 8,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "services offline",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Usaid Files: The Inclusion List the State Department Opposed"
+     },
+     {
+      "source": "hn",
+      "title": "Usaid files reveal how officials 'weaponized' agency"
+     },
+     {
+      "source": "hn",
+      "title": "The USAID Files"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 9,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "usaid files",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+     },
+     {
+      "source": "hn",
+      "title": "Beach Boys – God Only Knows (Vocals Only – Pet Sounds Sessions) [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "beach boys",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+     },
+     {
+      "source": "hn",
+      "title": "RIP Mike Love, the Beach Boy Who Sometimes Brought Bad Vibrations"
+     },
+     {
+      "source": "hn",
+      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "mike love",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Why the US Army is about to blow up nearly 10,000 pounds of unstable explosives in Iowa"
+     },
+     {
+      "source": "hn",
+      "title": "(Update) Army Detonates Tons of Toxic Lead Explosives in Iowa"
+     },
+     {
+      "source": "hn",
+      "title": "Army says detonation of lead explosives in Iowa will proceed on Wednesday"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "explosives in iowa",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+     },
+     {
+      "source": "media",
+      "title": "Trump-backed crypto token takes another dive"
+     },
+     {
+      "source": "hn",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 13,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "crypto token",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Best Black Friday Deals On HBO Max, Peacock, Hulu, Disney+ And Other Streaming Services"
+     },
+     {
+      "source": "hn",
+      "title": "Users in UK to pay £180 licensing fee to use streaming services"
+     },
+     {
+      "source": "hn",
+      "title": "UK Govt may apply TV licence fee to streaming services to fund the BBC"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "streaming services",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The Last Boring Slide"
+     },
+     {
+      "source": "hn",
+      "title": "The Last Boring Slide"
+     },
+     {
+      "source": "hn",
+      "title": "The Last Boring Slide [video]"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 15,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "boring slide",
+    "voices": 4,
+    "z": 4.0
+   }
+  ],
+  "power": [
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "FCC approves SpaceX plan to put AI data centers in space"
+     },
+     {
+      "source": "media",
+      "title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space"
+     },
+     {
+      "source": "hn",
+      "title": "1M Data Centers in Space: Why the FCC Approved Elon Musk's Idiotic Ideas"
+     }
+    ],
+    "expected": 0.31,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 10,
+    "score": 12.69,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "centers in space",
+    "voices": 9,
+    "z": 8.46
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Budget 2026 : B . C . MPs at odds over investments"
+     },
+     {
+      "source": "news",
+      "title": "Budget 2026 : B . C . MPs at odds over investments | The Interior News"
+     },
+     {
+      "source": "news",
+      "title": "Budget 2026 : B . C . MPs at odds over investments | North Island Gazette"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 2,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "news"
+    ],
+    "term": "b c mps",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "FCC says SpaceX can deploy 1M satellites for data centers in space"
+     },
+     {
+      "source": "hn",
+      "title": "SpaceX gets FCC approval for 1M satellites to build data centers in space"
+     },
+     {
+      "source": "hn",
+      "title": "SpaceX gets green light to deploy 1M satellites for data centers in space"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 6.67,
+    "sources": [
+     "hn"
+    ],
+    "term": "1m satellites",
+    "voices": 6,
+    "z": 6.67
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+     },
+     {
+      "source": "media",
+      "title": "FCC approves SpaceX plan to put AI data centers in space"
+     },
+     {
+      "source": "hn",
+      "title": "US approves SpaceX plan to send a million data satellites to space"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 4,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex plan",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ukraine says it struck a major Russian air base, damaging five planes"
+     },
+     {
+      "source": "news",
+      "title": "Zelensky warns of major Russian attack on Ukraine power grid"
+     },
+     {
+      "source": "news",
+      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine power grid"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "major russian",
+    "voices": 4,
+    "z": 3.78
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast"
+     },
+     {
+      "source": "media",
+      "title": "Power Outages, Flood Risks Linger as Storm Leaves East Coast"
+     },
+     {
+      "source": "media",
+      "title": "East Coast storm to bring rain, strong winds on US Thanksgiving"
+     }
+    ],
+    "expected": 0.23,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "east coast",
+    "voices": 3,
+    "z": 3.39
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+     },
+     {
+      "source": "news",
+      "title": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+     },
+     {
+      "source": "news",
+      "title": "Sensex , Nifty surge up to 1 . 7 pc in early deals as FII inflows power market rally"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 5,
+    "score": 4.74,
+    "sources": [
+     "news"
+    ],
+    "term": "sensex nifty",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space"
+     },
+     {
+      "source": "hn",
+      "title": "The FCC has authorized SpaceX to deploy 1M satellites"
+     },
+     {
+      "source": "hn",
+      "title": "US authorizes SpaceX to deploy 1M satellites for data centers in space"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 8,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex to deploy",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 18,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Discovery of a quasar at z = 8.13 hosting a 360M-solar-mass black hole"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Resolving the black hole singularity with a pure-P(X) khronon bounce"
+     },
+     {
+      "source": "hn",
+      "title": "Physicists Determine Cause of \"Runaway\" Supermassive Black Hole"
+     }
+    ],
+    "expected": 1.4,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 6,
+    "score": 4.45,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "black hole",
+    "voices": 6,
+    "z": 2.97
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Amazon delivery drone crashes into Michigan garage"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon faces FAA probe after delivery drone strikes fiber cable and garage"
+     },
+     {
+      "source": "arxiv",
+      "title": "DAA for an Autonomous Delivery Drone: Maneuver Selection Policies for Near-Collision Risk Avoidance"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "delivery drone",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "AAS on FCC Approval of SpaceX's Orbital Data Center System"
+     },
+     {
+      "source": "hn",
+      "title": "SpaceX gets FCC approval for 1M satellites to build data centers in space"
+     },
+     {
+      "source": "hn",
+      "title": "SpaceX wins FCC approval to deploy 1M orbital data center satellites"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "fcc approval",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 22,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory"
+     },
+     {
+      "source": "media",
+      "title": "Europe Has Too Much Wind, Not Enough Power Grid"
+     },
+     {
+      "source": "news",
+      "title": "Zelensky warns of major Russian attack on Ukraine power grid"
+     }
+    ],
+    "expected": 1.71,
+    "field": "power",
+    "is_new": false,
+    "rank": 12,
+    "recent": 5,
+    "score": 3.0,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "power grid",
+    "voices": 5,
+    "z": 2.0
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Orbital Data Centers: Spacecraft Constraints and Economic Viability"
+     },
+     {
+      "source": "hn",
+      "title": "AAS on FCC Approval of SpaceX's Orbital Data Center System"
+     },
+     {
+      "source": "hn",
+      "title": "Corporate 'orbital data centre' proposals are dangerous for humanity"
+     }
+    ],
+    "expected": 0.54,
+    "field": "power",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 2.78,
+    "sources": [
+     "hn"
+    ],
+    "term": "orbital data",
+    "voices": 4,
+    "z": 2.78
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Jensen Huang’s Return Exposes The Hidden Cost Of America’s AI Strategy"
+     },
+     {
+      "source": "media",
+      "title": "Analysts comment on market impact of Huang's return as Nvidia CEO"
+     },
+     {
+      "source": "media",
+      "title": "After Jensen Huang’s Return, Where Does Corporate Governance Go?"
+     }
+    ],
+    "expected": 1.32,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 1,
+    "recent": 13,
+    "score": 15.33,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "huang return",
+    "voices": 12,
+    "z": 7.66
+   },
+   {
+    "baseline": 367,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang’s Return Exposes The Hidden Cost Of America’s AI Strategy"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang scheduled to testify before Congress this week"
+     }
+    ],
+    "expected": 28.54,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 68,
+    "score": 14.52,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "jensen huang",
+    "voices": 49,
+    "z": 7.26
+   },
+   {
+    "baseline": 24,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Is Alice Huang a spy or not?"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia Blackwell chips turn up at China site tied to Alice Huang"
+     },
+     {
+      "source": "hn",
+      "title": "Restricted Nvidia Chips Installed at a Chinese Data Center Linked to Alice Huang"
+     }
+    ],
+    "expected": 1.87,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 8,
+    "score": 7.24,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "alice huang",
+    "voices": 7,
+    "z": 3.62
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia's Huang returns to cheers in China, but political hurdles mount"
+     },
+     {
+      "source": "news",
+      "title": "Jensen Huang returns to Nvidia as questions swirl about Megaspeed and Alice Huang"
+     },
+     {
+      "source": "news",
+      "title": "Jensen Huang returns to Nvidia as questions swirl about Megaspeed and Alice Huang - 25 - Nov - 2026"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "huang returns",
+    "voices": 3,
+    "z": 3.22
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Malaysia Says Too Early to See Impact of US Chip Curbs"
+     },
+     {
+      "source": "media",
+      "title": "US chip curbs won't impact Malaysia's China ties, PM says"
+     },
+     {
+      "source": "hn",
+      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip curbs",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
+     },
+     {
+      "source": "media",
+      "title": "CoreWeave, Nvidia Credit Risk Hit Fresh Highs as AI Woes Mount"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia Credit Ratings May Be Cut by S&P"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 6,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia credit",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Opinion | Is Nvidia Trump’s Waterloo?"
+     },
+     {
+      "source": "news",
+      "title": "NVIDIA , Trump and Black America Stake in AI"
+     },
+     {
+      "source": "news",
+      "title": "US government may acquire stake in Nvidia - Trump"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "nvidia trump",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia Blackwell chips turn up at China site tied to Alice Huang"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 4.29,
+    "sources": [
+     "hn"
+    ],
+    "term": "nvidia blackwell",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 37,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Board’s Stunning Reversal Raises Questions On Governance"
+     },
+     {
+      "source": "media",
+      "title": "Huang reportedly admitted to more than two affairs to Nvidia’s board"
+     },
+     {
+      "source": "hn",
+      "title": "S&P Warns Nvidia's Board May Be Compromised"
+     }
+    ],
+    "expected": 2.88,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 7,
+    "score": 4.19,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "nvidia board",
+    "voices": 7,
+    "z": 2.09
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia's Huang said he violated code of conduct, source says"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it"
+     },
+     {
+      "source": "news",
+      "title": "Jensen Huang admits  terrible mistakes , apologises to employees over code of conduct violations in first address after Nvidia comeback"
+     }
+    ],
+    "expected": 0.54,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 4.17,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "code of conduct",
+    "voices": 4,
+    "z": 2.78
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia's 'great man theory' is flawed"
+     },
+     {
+      "source": "hn",
+      "title": "The Limits of the Great Man Theory of Business"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang and the Great Man Theory of AI"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "great man theory",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Toyflation? US holiday shoppers face rare price rises for playthings"
+     },
+     {
+      "source": "media",
+      "title": "Higher Prices Test Holiday Shoppers"
+     },
+     {
+      "source": "media",
+      "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "media"
+    ],
+    "term": "holiday shoppers",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Effective Altruism Bought the Media"
+     },
+     {
+      "source": "hn",
+      "title": "Effective Altruism bought off the media for the Nvidia Hoax"
+     },
+     {
+      "source": "hn",
+      "title": "Effective Altruism Is Increasingly Just Funding Itself"
+     }
+    ],
+    "expected": 0.7,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 2.53,
+    "sources": [
+     "hn"
+    ],
+    "term": "effective altruism",
+    "voices": 3,
+    "z": 2.53
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Bring back 4 TV channels"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo"
+     },
+     {
+      "source": "news",
+      "title": "Trump Fought To Bring Back NVIDIA Boss Jensen Huang ; Fox Host Jesse Watters Warns It Could Get Him Impeached"
+     }
+    ],
+    "expected": 1.01,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 14,
+    "recent": 3,
+    "score": 2.1,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "bring back",
+    "voices": 3,
+    "z": 1.4
+   }
+  ]
+ },
+ "recent_days": 7
+}

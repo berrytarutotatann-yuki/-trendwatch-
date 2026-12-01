@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-11-30",
  "docs_baseline": 115484,
- "docs_recent": 7189,
+ "docs_recent": 8705,
  "fields": {
   "ai": [
    {
@@ -78,7 +78,7 @@
      },
      {
       "source": "hn",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets"
      }
     ],
     "expected": 0.7,
@@ -190,6 +190,35 @@
     "z": 4.74
    },
    {
+    "baseline": 73,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Deterministic informalization of Riemann Hypothesis and other proofs"
+     },
+     {
+      "source": "hn",
+      "title": "Interactive Map of the Generalized Riemann Hypothesis"
+     },
+     {
+      "source": "hn",
+      "title": "Explore the Riemann Hypothesis"
+     }
+    ],
+    "expected": 5.68,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 29,
+    "score": 9.03,
+    "sources": [
+     "hn"
+    ],
+    "term": "riemann hypothesis",
+    "voices": 28,
+    "z": 9.03
+   },
+   {
     "baseline": 9,
     "examples": [
      {
@@ -208,7 +237,7 @@
     "expected": 0.7,
     "field": "ai",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 8,
     "score": 8.4,
     "sources": [
@@ -218,35 +247,6 @@
     "term": "ipo price",
     "voices": 8,
     "z": 5.6
-   },
-   {
-    "baseline": 73,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "\"No-one was close to solving The Riemann Hypothesis\""
-     },
-     {
-      "source": "hn",
-      "title": "Proof of the Extended Riemann Hypothesis from Axiom Math"
-     },
-     {
-      "source": "hn",
-      "title": "Plain language Riemann Hypothesis proof guide"
-     }
-    ],
-    "expected": 5.68,
-    "field": "ai",
-    "is_new": false,
-    "rank": 8,
-    "recent": 27,
-    "score": 8.25,
-    "sources": [
-     "hn"
-    ],
-    "term": "riemann hypothesis",
-    "voices": 26,
-    "z": 8.25
    },
    {
     "baseline": 1,
@@ -279,6 +279,37 @@
     "z": 4.74
    },
    {
+    "baseline": 25,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My"
+     },
+     {
+      "source": "media",
+      "title": "Wall Street ends higher as battered AI stocks gain in volatile week"
+     },
+     {
+      "source": "media",
+      "title": "Gold Slumps on Rate Hike Outlook, AI Stocks Selloff"
+     }
+    ],
+    "expected": 1.94,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 8,
+    "score": 7.06,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "ai stocks",
+    "voices": 7,
+    "z": 3.53
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -297,7 +328,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 10,
+    "rank": 11,
     "recent": 7,
     "score": 7.0,
     "sources": [
@@ -326,7 +357,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 12,
     "recent": 5,
     "score": 6.44,
     "sources": [
@@ -356,7 +387,7 @@
     "expected": 0.7,
     "field": "ai",
     "is_new": false,
-    "rank": 12,
+    "rank": 13,
     "recent": 6,
     "score": 6.1,
     "sources": [
@@ -386,7 +417,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 13,
+    "rank": 14,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -401,46 +432,16 @@
     "baseline": 0,
     "examples": [
      {
+      "source": "media",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+     },
+     {
       "source": "hn",
-      "title": "Artex: CIA – ODNI unclassified intelligence system hacked"
+      "title": "Anthropic delays AI model training to address safety,\"self improvement\" concerns"
      },
      {
-      "source": "news",
-      "title": "US intelligence agencies CIA , ODNI hit by apparent cyberattack : Report"
-     },
-     {
-      "source": "news",
-      "title": "US intelligence agencies CIA , ODNI hit by apparent cyberattack : Report"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 14,
-    "recent": 4,
-    "score": 6.0,
-    "sources": [
-     "hn",
-     "news"
-    ],
-    "term": "cia odni",
-    "voices": 4,
-    "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Everything Coming To Netflix In December 2026 — The Best New Movies And TV Shows From ‘Ray Gunn’ To ‘The Further Mis-Adventures Of Cliff Booth’"
-     },
-     {
-      "source": "media",
-      "title": "Fincher Doubles Down On Digital And AI As Cliff Booth Sequel Hits IMAX"
-     },
-     {
-      "source": "media",
-      "title": "Tarantino-Fincher collaboration 'Cliff Booth' came with pressure and fun, cast say"
+      "source": "hn",
+      "title": "Anthropic delays next AI model pretraining until January"
      }
     ],
     "expected": 0.0,
@@ -453,8 +454,8 @@
      "hn",
      "media"
     ],
-    "term": "cliff booth",
-    "voices": 3,
+    "term": "anthropic delays",
+    "voices": 4,
     "z": 4.0
    }
   ],
@@ -479,15 +480,15 @@
     "field": "other",
     "is_new": false,
     "rank": 1,
-    "recent": 19,
-    "score": 10.96,
+    "recent": 21,
+    "score": 12.37,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gta vi",
-    "voices": 15,
-    "z": 7.31
+    "voices": 17,
+    "z": 8.25
    },
    {
     "baseline": 2,
@@ -550,6 +551,36 @@
     "z": 5.0
    },
    {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Situational Awareness Lost 65% in Wild Third Quarter, WSJ Says"
+     },
+     {
+      "source": "hn",
+      "title": "Situational Awareness letter. We found 20 numbers that don't reconcile"
+     },
+     {
+      "source": "hn",
+      "title": "Situational Awareness Letter 5 [pdf]"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 6.33,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "situational awareness",
+    "voices": 6,
+    "z": 4.22
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -568,7 +599,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 4,
+    "rank": 5,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -598,7 +629,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 5,
+    "rank": 6,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -608,6 +639,35 @@
     "term": "army detonates",
     "voices": 4,
     "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The Usaid Files Show an Agency Bending over Backwards to Avoid Censorship"
+     },
+     {
+      "source": "hn",
+      "title": "Usaid Files: The Inclusion List the State Department Opposed"
+     },
+     {
+      "source": "hn",
+      "title": "Usaid files reveal how officials 'weaponized' agency"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "usaid files",
+    "voices": 6,
+    "z": 6.0
    },
    {
     "baseline": 2,
@@ -628,7 +688,7 @@
     "expected": 0.16,
     "field": "other",
     "is_new": false,
-    "rank": 6,
+    "rank": 8,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -640,34 +700,92 @@
     "z": 3.58
    },
    {
-    "baseline": 8,
+    "baseline": 3,
     "examples": [
      {
       "source": "media",
-      "title": "Situational Awareness Lost 65% in Wild Third Quarter, WSJ Says"
+      "title": "7 Cloud Computing Trends That Could Reshape Your Business In 2027"
      },
      {
       "source": "hn",
-      "title": "Situational Awareness Letter 5 [pdf]"
+      "title": "Cryptographically Verifiable Carbon Emissions Reporting for Cloud Computing"
      },
      {
       "source": "hn",
-      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
+      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
      }
     ],
-    "expected": 0.62,
+    "expected": 0.23,
     "field": "other",
     "is_new": false,
-    "rank": 7,
-    "recent": 5,
-    "score": 5.16,
+    "rank": 9,
+    "recent": 4,
+    "score": 5.09,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "situational awareness",
+    "term": "cloud computing",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Cryptography Incident Review Group Review Group"
+     },
+     {
+      "source": "hn",
+      "title": "Cryptography Incident Review Group Review Group"
+     },
+     {
+      "source": "hn",
+      "title": "Cryptography Incident Review Groups Parody"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "cryptography incident",
     "voices": 5,
-    "z": 3.44
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The math behind retail sales' price guarantees"
+     },
+     {
+      "source": "hn",
+      "title": "The math behind large language models"
+     },
+     {
+      "source": "hn",
+      "title": "The math behind one labor hour in a lawn care business"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "math behind",
+    "voices": 5,
+    "z": 5.0
    },
    {
     "baseline": 0,
@@ -688,7 +806,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 12,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -699,33 +817,34 @@
     "z": 5.0
    },
    {
-    "baseline": 0,
+    "baseline": 9,
     "examples": [
      {
-      "source": "hn",
-      "title": "Usaid Files: The Inclusion List the State Department Opposed"
+      "source": "media",
+      "title": "US county court is now paper-only following cybersecurity incident"
+     },
+     {
+      "source": "media",
+      "title": "US financial crimes bureau discloses ‘cybersecurity incident’"
      },
      {
       "source": "hn",
-      "title": "Usaid files reveal how officials 'weaponized' agency"
-     },
-     {
-      "source": "hn",
-      "title": "The USAID Files"
+      "title": "Vanderbilt University: Active Cybersecurity Incident Updates"
      }
     ],
-    "expected": 0.0,
+    "expected": 0.7,
     "field": "other",
-    "is_new": true,
-    "rank": 9,
+    "is_new": false,
+    "rank": 13,
     "recent": 5,
-    "score": 5.0,
+    "score": 4.95,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "usaid files",
-    "voices": 5,
-    "z": 5.0
+    "term": "cybersecurity incident",
+    "voices": 4,
+    "z": 3.3
    },
    {
     "baseline": 0,
@@ -746,7 +865,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 10,
+    "rank": 14,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -776,7 +895,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 11,
+    "rank": 15,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -786,125 +905,6 @@
     "term": "mike love",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Why the US Army is about to blow up nearly 10,000 pounds of unstable explosives in Iowa"
-     },
-     {
-      "source": "hn",
-      "title": "(Update) Army Detonates Tons of Toxic Lead Explosives in Iowa"
-     },
-     {
-      "source": "hn",
-      "title": "Army says detonation of lead explosives in Iowa will proceed on Wednesday"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 12,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "explosives in iowa",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
-     },
-     {
-      "source": "media",
-      "title": "Trump-backed crypto token takes another dive"
-     },
-     {
-      "source": "hn",
-      "title": "Trump-backed World Liberty crypto token falls around 50% overnight"
-     }
-    ],
-    "expected": 0.08,
-    "field": "other",
-    "is_new": false,
-    "rank": 13,
-    "recent": 3,
-    "score": 4.22,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "crypto token",
-    "voices": 3,
-    "z": 2.81
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "The Best Black Friday Deals On HBO Max, Peacock, Hulu, Disney+ And Other Streaming Services"
-     },
-     {
-      "source": "hn",
-      "title": "Users in UK to pay £180 licensing fee to use streaming services"
-     },
-     {
-      "source": "hn",
-      "title": "UK Govt may apply TV licence fee to streaming services to fund the BBC"
-     }
-    ],
-    "expected": 0.08,
-    "field": "other",
-    "is_new": false,
-    "rank": 14,
-    "recent": 3,
-    "score": 4.22,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "streaming services",
-    "voices": 3,
-    "z": 2.81
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "The Last Boring Slide"
-     },
-     {
-      "source": "hn",
-      "title": "The Last Boring Slide"
-     },
-     {
-      "source": "hn",
-      "title": "The Last Boring Slide [video]"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 15,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "boring slide",
-    "voices": 4,
-    "z": 4.0
    }
   ],
   "power": [
@@ -1206,6 +1206,66 @@
     "z": 2.81
    },
    {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "A systems theoretic look at the Riemann zeta function"
+     },
+     {
+      "source": "hn",
+      "title": "Consteval Riemann zeta function and plot"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Music of the Primes – hear 1000 zeros of the Riemann zeta function"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 11,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "riemann zeta function",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Europe Power Prices Surge as UK Issues Another Margin Warning"
+     },
+     {
+      "source": "hn",
+      "title": "Copper thieves target Japan's temples and shrines as metal prices surge"
+     },
+     {
+      "source": "hn",
+      "title": "Inflation Hits Highest Since May as Energy Prices Surge"
+     }
+    ],
+    "expected": 0.47,
+    "field": "power",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 3.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "prices surge",
+    "voices": 3,
+    "z": 2.09
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -1224,7 +1284,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 11,
+    "rank": 13,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1253,7 +1313,7 @@
     "expected": 1.71,
     "field": "power",
     "is_new": false,
-    "rank": 12,
+    "rank": 14,
     "recent": 5,
     "score": 3.0,
     "sources": [
@@ -1283,7 +1343,7 @@
     "expected": 0.54,
     "field": "power",
     "is_new": false,
-    "rank": 13,
+    "rank": 15,
     "recent": 4,
     "score": 2.78,
     "sources": [
@@ -1295,37 +1355,6 @@
    }
   ],
   "semiconductor": [
-   {
-    "baseline": 17,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Jensen Huang’s Return Exposes The Hidden Cost Of America’s AI Strategy"
-     },
-     {
-      "source": "media",
-      "title": "Analysts comment on market impact of Huang's return as Nvidia CEO"
-     },
-     {
-      "source": "media",
-      "title": "After Jensen Huang’s Return, Where Does Corporate Governance Go?"
-     }
-    ],
-    "expected": 1.32,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 1,
-    "recent": 13,
-    "score": 15.33,
-    "sources": [
-     "hn",
-     "media",
-     "news"
-    ],
-    "term": "huang return",
-    "voices": 12,
-    "z": 7.66
-   },
    {
     "baseline": 367,
     "examples": [
@@ -1345,17 +1374,48 @@
     "expected": 28.54,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 2,
-    "recent": 68,
-    "score": 14.52,
+    "rank": 1,
+    "recent": 74,
+    "score": 16.73,
     "sources": [
      "hn",
      "media",
      "news"
     ],
     "term": "jensen huang",
-    "voices": 49,
-    "z": 7.26
+    "voices": 55,
+    "z": 8.36
+   },
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Jensen Huang’s Return Exposes The Hidden Cost Of America’s AI Strategy"
+     },
+     {
+      "source": "media",
+      "title": "Analysts comment on market impact of Huang's return as Nvidia CEO"
+     },
+     {
+      "source": "media",
+      "title": "After Jensen Huang’s Return, Where Does Corporate Governance Go?"
+     }
+    ],
+    "expected": 1.32,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 14,
+    "score": 16.64,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "huang return",
+    "voices": 13,
+    "z": 8.32
    },
    {
     "baseline": 24,
@@ -1389,6 +1449,37 @@
     "z": 3.62
    },
    {
+    "baseline": 37,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Board’s Stunning Reversal Raises Questions On Governance"
+     },
+     {
+      "source": "media",
+      "title": "Huang reportedly admitted to more than two affairs to Nvidia’s board"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Admits He Lied to Nvidia Board About Jensen Huang"
+     }
+    ],
+    "expected": 2.88,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 8,
+    "score": 5.2,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "nvidia board",
+    "voices": 8,
+    "z": 2.6
+   },
+   {
     "baseline": 4,
     "examples": [
      {
@@ -1407,7 +1498,7 @@
     "expected": 0.31,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 4,
+    "rank": 5,
     "recent": 4,
     "score": 4.83,
     "sources": [
@@ -1437,7 +1528,7 @@
     "expected": 0.39,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 4,
     "score": 4.6,
     "sources": [
@@ -1467,7 +1558,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 6,
+    "rank": 7,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -1497,7 +1588,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 7,
+    "rank": 8,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -1527,7 +1618,7 @@
     "expected": 0.23,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 5,
     "score": 4.29,
     "sources": [
@@ -1536,37 +1627,6 @@
     "term": "nvidia blackwell",
     "voices": 5,
     "z": 4.29
-   },
-   {
-    "baseline": 37,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia Board’s Stunning Reversal Raises Questions On Governance"
-     },
-     {
-      "source": "media",
-      "title": "Huang reportedly admitted to more than two affairs to Nvidia’s board"
-     },
-     {
-      "source": "hn",
-      "title": "S&P Warns Nvidia's Board May Be Compromised"
-     }
-    ],
-    "expected": 2.88,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 9,
-    "recent": 7,
-    "score": 4.19,
-    "sources": [
-     "hn",
-     "media",
-     "news"
-    ],
-    "term": "nvidia board",
-    "voices": 7,
-    "z": 2.09
    },
    {
     "baseline": 7,
@@ -1599,6 +1659,66 @@
     "z": 2.78
    },
    {
+    "baseline": 24,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EU joins Dutch in urging US not to impose export controls law"
+     },
+     {
+      "source": "media",
+      "title": "Opinion | Nvidia and Failing U.S. Export Controls"
+     },
+     {
+      "source": "hn",
+      "title": "China Put Export Controls on Robot Dogs: How Unitree Prices Could Be Affected"
+     }
+    ],
+    "expected": 1.87,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 3.66,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "export controls",
+    "voices": 6,
+    "z": 2.44
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "There's never been a better time to bring back MySpace"
+     },
+     {
+      "source": "hn",
+      "title": "Bring back 4 TV channels"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo"
+     }
+    ],
+    "expected": 1.01,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 3.16,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "bring back",
+    "voices": 4,
+    "z": 2.11
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -1617,7 +1737,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 11,
+    "rank": 13,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1646,7 +1766,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 12,
+    "rank": 14,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1675,7 +1795,7 @@
     "expected": 0.7,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 13,
+    "rank": 15,
     "recent": 4,
     "score": 2.53,
     "sources": [
@@ -1684,36 +1804,6 @@
     "term": "effective altruism",
     "voices": 3,
     "z": 2.53
-   },
-   {
-    "baseline": 13,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Bring back 4 TV channels"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo"
-     },
-     {
-      "source": "news",
-      "title": "Trump Fought To Bring Back NVIDIA Boss Jensen Huang ; Fox Host Jesse Watters Warns It Could Get Him Impeached"
-     }
-    ],
-    "expected": 1.01,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 14,
-    "recent": 3,
-    "score": 2.1,
-    "sources": [
-     "hn",
-     "news"
-    ],
-    "term": "bring back",
-    "voices": 3,
-    "z": 1.4
    }
   ]
  },

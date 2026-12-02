@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-01",
  "docs_baseline": 114702,
- "docs_recent": 7272,
+ "docs_recent": 9110,
  "fields": {
   "ai": [
    {
@@ -135,27 +135,27 @@
      },
      {
       "source": "hn",
-      "title": "Hackers breach Erlang and Elixir package manager"
+      "title": "Hackers breach Air Force's \"Cloud One\" computing environment"
      },
      {
       "source": "hn",
-      "title": "Literal Hacker News: Hackers breach Pentagon"
+      "title": "Hackers breach Erlang and Elixir package manager"
      }
     ],
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
     "rank": 5,
-    "recent": 5,
-    "score": 9.48,
+    "recent": 6,
+    "score": 11.41,
     "sources": [
      "hn",
      "media",
      "news"
     ],
     "term": "hackers breach",
-    "voices": 5,
-    "z": 4.74
+    "voices": 6,
+    "z": 5.7
    },
    {
     "baseline": 0,
@@ -188,6 +188,35 @@
     "z": 6.0
    },
    {
+    "baseline": 77,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "A.I. Cracked the Riemann Hypothesis. The Proof Is 17M Lines Long"
+     },
+     {
+      "source": "hn",
+      "title": "Chipping Away at the Extended Riemann Hypothesis"
+     },
+     {
+      "source": "hn",
+      "title": "Mathematicians astounded by AI and human-written proofs of Riemann Hypothesis"
+     }
+    ],
+    "expected": 5.99,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 27,
+    "score": 7.95,
+    "sources": [
+     "hn"
+    ],
+    "term": "riemann hypothesis",
+    "voices": 26,
+    "z": 7.95
+   },
+   {
     "baseline": 22,
     "examples": [
      {
@@ -206,7 +235,7 @@
     "expected": 1.71,
     "field": "ai",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 8,
     "score": 7.64,
     "sources": [
@@ -237,7 +266,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 8,
+    "rank": 9,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -267,7 +296,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 9,
+    "rank": 10,
     "recent": 5,
     "score": 7.11,
     "sources": [
@@ -297,7 +326,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 10,
+    "rank": 11,
     "recent": 7,
     "score": 7.0,
     "sources": [
@@ -308,33 +337,34 @@
     "z": 7.0
    },
    {
-    "baseline": 77,
+    "baseline": 7,
     "examples": [
      {
-      "source": "hn",
-      "title": "Deterministic informalization of Riemann Hypothesis and other proofs"
+      "source": "media",
+      "title": "Meta’s Muse Charm is officially on sale"
      },
      {
       "source": "hn",
-      "title": "Interactive Map of the Generalized Riemann Hypothesis"
+      "title": "Meta's Muse Charm is on sale now, but you have to ask your agent to buy one"
      },
      {
       "source": "hn",
-      "title": "Explore the Riemann Hypothesis"
+      "title": "Muse Charm: Meta's $299 AI agent pendant"
      }
     ],
-    "expected": 5.99,
+    "expected": 0.54,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
-    "recent": 24,
-    "score": 6.81,
+    "rank": 12,
+    "recent": 6,
+    "score": 6.58,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "riemann hypothesis",
-    "voices": 23,
-    "z": 6.81
+    "term": "muse charm",
+    "voices": 6,
+    "z": 4.39
    },
    {
     "baseline": 4,
@@ -355,7 +385,7 @@
     "expected": 0.31,
     "field": "ai",
     "is_new": false,
-    "rank": 12,
+    "rank": 13,
     "recent": 4,
     "score": 6.44,
     "sources": [
@@ -366,6 +396,36 @@
     "term": "due diligence",
     "voices": 4,
     "z": 3.22
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "What Anthropic's quantum algorithms mean for lattice-based proof systems, Jolt"
+     },
+     {
+      "source": "arxiv",
+      "title": "On Benchmarking Quantum Algorithms Without Quantum Computers"
+     },
+     {
+      "source": "hn",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 5,
+    "score": 6.44,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "quantum algorithms",
+    "voices": 5,
+    "z": 4.29
    },
    {
     "baseline": 0,
@@ -386,7 +446,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 13,
+    "rank": 15,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -396,98 +456,68 @@
     "term": "cliff booth",
     "voices": 3,
     "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "news",
-      "title": "Miss Universe 2026 : Jennifer Barreto of Puerto Rico wins crown at 75th annual competition in San Juan"
-     },
-     {
-      "source": "news",
-      "title": "The Miss Universe Winner Is Miss Puerto Rico Jennifer Barreto"
-     },
-     {
-      "source": "news",
-      "title": "Puerto Rico Jennifer Barreto first mom to be crowned Miss Universe"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 14,
-    "recent": 6,
-    "score": 6.0,
-    "sources": [
-     "news"
-    ],
-    "term": "jennifer barreto",
-    "voices": 6,
-    "z": 6.0
-   },
-   {
-    "baseline": 25,
-    "examples": [
-     {
-      "source": "media",
-      "title": "South Africa's water rationing squeezes Western Cape citrus farmers"
-     },
-     {
-      "source": "media",
-      "title": "Explainer: Has organised crime penetrated South Africa's police and justice system?"
-     },
-     {
-      "source": "hn",
-      "title": "South Africa Launches $5.9M AI Startup Fund"
-     }
-    ],
-    "expected": 1.94,
-    "field": "ai",
-    "is_new": false,
-    "rank": 15,
-    "recent": 7,
-    "score": 5.89,
-    "sources": [
-     "hn",
-     "media",
-     "news"
-    ],
-    "term": "south africa",
-    "voices": 6,
-    "z": 2.95
    }
   ],
   "other": [
    {
-    "baseline": 2,
+    "baseline": 0,
     "examples": [
      {
       "source": "media",
-      "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs"
+      "title": "Reaction to the death of British actor Michael Caine"
      },
      {
-      "source": "media",
-      "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended"
+      "source": "hn",
+      "title": "Michael Caine (14 March 1933 – 1 December 2026)"
      },
      {
-      "source": "media",
-      "title": "Pakistan's PIA to shift UK flights to own fleet after Norse Atlantic suspension"
+      "source": "hn",
+      "title": "Michael Caine Has Died"
      }
     ],
-    "expected": 0.16,
+    "expected": 0.0,
     "field": "other",
-    "is_new": false,
+    "is_new": true,
     "rank": 1,
-    "recent": 7,
-    "score": 9.55,
+    "recent": 10,
+    "score": 15.0,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "norse atlantic",
-    "voices": 4,
-    "z": 6.37
+    "term": "michael caine",
+    "voices": 10,
+    "z": 10.0
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96"
+     },
+     {
+      "source": "media",
+      "title": "Tributes pour in for Warren Buffett after legendary investor dies"
+     },
+     {
+      "source": "hn",
+      "title": "Legendary investor Warren Buffett dies"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 11,
+    "score": 11.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "warren buffett",
+    "voices": 11,
+    "z": 7.67
    },
    {
     "baseline": 49,
@@ -508,16 +538,135 @@
     "expected": 3.81,
     "field": "other",
     "is_new": false,
-    "rank": 2,
-    "recent": 17,
-    "score": 9.02,
+    "rank": 3,
+    "recent": 19,
+    "score": 10.39,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gta vi",
-    "voices": 14,
-    "z": 6.01
+    "voices": 16,
+    "z": 6.92
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs"
+     },
+     {
+      "source": "media",
+      "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended"
+     },
+     {
+      "source": "media",
+      "title": "Pakistan's PIA to shift UK flights to own fleet after Norse Atlantic suspension"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 7,
+    "score": 9.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "norse atlantic",
+    "voices": 4,
+    "z": 6.37
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The Perl Advent Calendar Season 27"
+     },
+     {
+      "source": "hn",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles"
+     },
+     {
+      "source": "hn",
+      "title": "Advent of Hack: A Cybersecurity Advent Calendar"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 5,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "advent calendar",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Situational Awareness Lost 65% in Wild Third Quarter, WSJ Says"
+     },
+     {
+      "source": "hn",
+      "title": "Situational Awareness Q3 Letter – 167 pages"
+     },
+     {
+      "source": "hn",
+      "title": "Situational Awareness letter. We found 20 numbers that don't reconcile"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 6,
+    "recent": 7,
+    "score": 7.51,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "situational awareness",
+    "voices": 7,
+    "z": 5.01
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers breach Air Force's \"Cloud One\" computing environment"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "air force cloud",
+    "voices": 5,
+    "z": 5.0
    },
    {
     "baseline": 0,
@@ -538,7 +687,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 3,
+    "rank": 8,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -550,36 +699,6 @@
     "z": 5.0
    },
    {
-    "baseline": 8,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Situational Awareness Lost 65% in Wild Third Quarter, WSJ Says"
-     },
-     {
-      "source": "hn",
-      "title": "Situational Awareness letter. We found 20 numbers that don't reconcile"
-     },
-     {
-      "source": "hn",
-      "title": "Situational Awareness Letter 5 [pdf]"
-     }
-    ],
-    "expected": 0.62,
-    "field": "other",
-    "is_new": false,
-    "rank": 4,
-    "recent": 6,
-    "score": 6.33,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "situational awareness",
-    "voices": 6,
-    "z": 4.22
-   },
-   {
     "baseline": 4,
     "examples": [
      {
@@ -588,56 +707,84 @@
      },
      {
       "source": "hn",
-      "title": "Telegram Issues Security warning to update iOS for iPhone users"
+      "title": "Google Authenticator update is crashing,locking iPhone users out of the accounts"
      },
      {
       "source": "hn",
-      "title": "iPhone users are getting hacked, Telegram Warns"
+      "title": "Telegram Issues Security warning to update iOS for iPhone users"
      }
     ],
     "expected": 0.31,
     "field": "other",
     "is_new": false,
-    "rank": 5,
-    "recent": 5,
-    "score": 6.14,
+    "rank": 9,
+    "recent": 6,
+    "score": 7.45,
     "sources": [
      "hn",
      "media"
     ],
     "term": "iphone users",
-    "voices": 4,
-    "z": 4.09
+    "voices": 5,
+    "z": 4.97
    },
    {
     "baseline": 0,
     "examples": [
      {
-      "source": "media",
-      "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack"
+      "source": "hn",
+      "title": "Amazon Ergo"
      },
      {
       "source": "hn",
-      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
+      "title": "Amazon Ergo Open-Weights License"
      },
      {
       "source": "hn",
-      "title": "US Air Force's cloud computing platform hacked"
+      "title": "Amazon Ergo Open Source"
      }
     ],
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 6,
-    "recent": 4,
-    "score": 6.0,
+    "rank": 10,
+    "recent": 7,
+    "score": 7.0,
     "sources": [
-     "hn",
-     "media"
+     "hn"
     ],
-    "term": "air force cloud",
-    "voices": 4,
-    "z": 4.0
+    "term": "amazon ergo",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Philipp Emanuel Weidmann (p-e-w), creator of Heretic, has died at 41"
+     },
+     {
+      "source": "hn",
+      "title": "Creator of Heretic uncensored models, Philipp Emanuel Weidmann, is dead"
+     },
+     {
+      "source": "hn",
+      "title": "Philip Emanuel Weidmann, author of Heretic, was found dead"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "emanuel weidmann",
+    "voices": 7,
+    "z": 7.0
    },
    {
     "baseline": 0,
@@ -658,7 +805,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 7,
+    "rank": 12,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -674,21 +821,50 @@
     "examples": [
      {
       "source": "hn",
-      "title": "The Usaid Files Show an Agency Bending over Backwards to Avoid Censorship"
+      "title": "Cryptography Incident Review Group Review Group Review Group Review Group"
      },
      {
       "source": "hn",
-      "title": "Usaid Files: The Inclusion List the State Department Opposed"
+      "title": "Cryptography Incident Review Group Review Group Review Group Review Group"
      },
      {
       "source": "hn",
-      "title": "Usaid files reveal how officials 'weaponized' agency"
+      "title": "Cryptography Incident Review Group Review Group"
      }
     ],
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 13,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "cryptography incident",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "USAID Files: Transparency and Accountability"
+     },
+     {
+      "source": "hn",
+      "title": "The Usaid Files Show an Agency Bending over Backwards to Avoid Censorship"
+     },
+     {
+      "source": "hn",
+      "title": "Usaid Files: The Inclusion List the State Department Opposed"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -699,212 +875,33 @@
     "z": 6.0
    },
    {
-    "baseline": 2,
+    "baseline": 1,
     "examples": [
      {
-      "source": "media",
-      "title": "7 Cloud Computing Trends That Could Reshape Your Business In 2027"
+      "source": "hn",
+      "title": "Laravel Rust"
      },
      {
       "source": "hn",
-      "title": "Cryptographically Verifiable Carbon Emissions Reporting for Cloud Computing"
+      "title": "Laravel Rust"
      },
      {
       "source": "hn",
-      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
+      "title": "Ask HN: Laravel Rust – legitimate launch or potential compromise?"
      }
     ],
-    "expected": 0.16,
+    "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 9,
-    "recent": 4,
-    "score": 5.36,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "cloud computing",
-    "voices": 4,
-    "z": 3.58
-   },
-   {
-    "baseline": 2,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Allstate’s tech outage enters second week as some systems come back online"
-     },
-     {
-      "source": "media",
-      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving"
-     },
-     {
-      "source": "hn",
-      "title": "Tech's outage problem needs maintenance, not conspiracy theories"
-     }
-    ],
-    "expected": 0.16,
-    "field": "other",
-    "is_new": false,
-    "rank": 10,
-    "recent": 4,
-    "score": 5.36,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "tech outage",
-    "voices": 3,
-    "z": 3.58
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Cryptography Incident Review Group Review Group"
-     },
-     {
-      "source": "hn",
-      "title": "Cryptography Incident Review Group Review Group"
-     },
-     {
-      "source": "hn",
-      "title": "Cryptography Incident Review Groups Parody"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 11,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "cryptography incident",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "The math behind retail sales' price guarantees"
-     },
-     {
-      "source": "hn",
-      "title": "The math behind large language models"
-     },
-     {
-      "source": "hn",
-      "title": "The math behind one labor hour in a lawn care business"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 12,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "math behind",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 9,
-    "examples": [
-     {
-      "source": "media",
-      "title": "US county court is now paper-only following cybersecurity incident"
-     },
-     {
-      "source": "media",
-      "title": "US financial crimes bureau discloses ‘cybersecurity incident’"
-     },
-     {
-      "source": "hn",
-      "title": "Vanderbilt University: Active Cybersecurity Incident Updates"
-     }
-    ],
-    "expected": 0.7,
-    "field": "other",
-    "is_new": false,
-    "rank": 13,
-    "recent": 5,
-    "score": 4.95,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "cybersecurity incident",
-    "voices": 4,
-    "z": 3.3
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
-     },
-     {
-      "source": "hn",
-      "title": "Beach Boys – God Only Knows (Vocals Only – Pet Sounds Sessions) [video]"
-     },
-     {
-      "source": "hn",
-      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "beach boys",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
-     },
-     {
-      "source": "hn",
-      "title": "RIP Mike Love, the Beach Boy Who Sometimes Brought Bad Vibrations"
-     },
-     {
-      "source": "hn",
-      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
     "rank": 15,
-    "recent": 3,
-    "score": 4.5,
+    "recent": 6,
+    "score": 5.7,
     "sources": [
-     "hn",
-     "media"
+     "hn"
     ],
-    "term": "mike love",
-    "voices": 3,
-    "z": 3.0
+    "term": "laravel rust",
+    "voices": 6,
+    "z": 5.7
    }
   ],
   "power": [
@@ -1000,6 +997,36 @@
     "baseline": 0,
     "examples": [
      {
+      "source": "hn",
+      "title": "British ambassador's Kyiv residence damaged by 'reckless Russian attack', UK PM"
+     },
+     {
+      "source": "news",
+      "title": "Zelensky warns of major Russian attack on Ukraine power grid"
+     },
+     {
+      "source": "news",
+      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine power grid"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 4,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "russian attack",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
       "source": "media",
       "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
      },
@@ -1015,7 +1042,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 4,
+    "rank": 5,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -1045,7 +1072,7 @@
     "expected": 0.08,
     "field": "power",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 4,
     "score": 5.67,
     "sources": [
@@ -1055,6 +1082,37 @@
     "term": "major russian",
     "voices": 4,
     "z": 3.78
+   },
+   {
+    "baseline": 20,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory"
+     },
+     {
+      "source": "media",
+      "title": "Europe Has Too Much Wind, Not Enough Power Grid"
+     },
+     {
+      "source": "arxiv",
+      "title": "What sets the depth of a graph neural network on a power grid: topology, line weights and their arrangement"
+     }
+    ],
+    "expected": 1.56,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 6,
+    "score": 5.56,
+    "sources": [
+     "arxiv",
+     "media",
+     "news"
+    ],
+    "term": "power grid",
+    "voices": 6,
+    "z": 2.78
    },
    {
     "baseline": 0,
@@ -1075,7 +1133,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 6,
+    "rank": 8,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -1084,6 +1142,36 @@
     "term": "sensex nifty",
     "voices": 5,
     "z": 5.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia debuts supercomputer for space data centers amid scrutiny of CEO"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk's Space Data Centers Are a Bunch of Bullshit"
+     }
+    ],
+    "expected": 0.39,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "space data",
+    "voices": 4,
+    "z": 3.06
    },
    {
     "baseline": 0,
@@ -1104,7 +1192,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 7,
+    "rank": 10,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -1114,6 +1202,66 @@
     "term": "spacex to deploy",
     "voices": 3,
     "z": 3.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator"
+     },
+     {
+      "source": "hn",
+      "title": "What Is Ultra-Low Latency Streaming? Use Cases and Real-Time Delivery"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Ultra-Low Latency C++23 HFT Engine and Lock-Free Ring Buffers"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 11,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "ultra-low latency",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Spatiotemporally Robust Motion Planning for STL Tasks using Mixed-Integer Linear Programming"
+     },
+     {
+      "source": "hn",
+      "title": "Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming"
+     },
+     {
+      "source": "hn",
+      "title": "Strongly Polynomial Linear Programming"
+     }
+    ],
+    "expected": 0.78,
+    "field": "power",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 3.63,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "linear programming",
+    "voices": 4,
+    "z": 2.42
    },
    {
     "baseline": 4,
@@ -1134,7 +1282,7 @@
     "expected": 0.31,
     "field": "power",
     "is_new": false,
-    "rank": 8,
+    "rank": 13,
     "recent": 3,
     "score": 3.52,
     "sources": [
@@ -1164,7 +1312,7 @@
     "expected": 0.31,
     "field": "power",
     "is_new": false,
-    "rank": 9,
+    "rank": 14,
     "recent": 3,
     "score": 3.52,
     "sources": [
@@ -1176,156 +1324,12 @@
     "z": 2.35
    },
    {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO"
-     },
-     {
-      "source": "hn",
-      "title": "Elon Musk's Space Data Centers Are a Bunch of Bullshit"
-     },
-     {
-      "source": "hn",
-      "title": "ESO statement on approval of launch of one million space data centres"
-     }
-    ],
-    "expected": 0.39,
-    "field": "power",
-    "is_new": false,
-    "rank": 10,
-    "recent": 3,
-    "score": 3.32,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "space data",
-    "voices": 3,
-    "z": 2.22
-   },
-   {
     "baseline": 20,
     "examples": [
      {
-      "source": "media",
-      "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory"
-     },
-     {
-      "source": "media",
-      "title": "Europe Has Too Much Wind, Not Enough Power Grid"
-     },
-     {
-      "source": "news",
-      "title": "Zelensky warns of major Russian attack on Ukraine power grid"
-     }
-    ],
-    "expected": 1.56,
-    "field": "power",
-    "is_new": false,
-    "rank": 11,
-    "recent": 5,
-    "score": 3.23,
-    "sources": [
-     "media",
-     "news"
-    ],
-    "term": "power grid",
-    "voices": 5,
-    "z": 2.15
-   },
-   {
-    "baseline": 6,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Europe Power Prices Surge as UK Issues Another Margin Warning"
-     },
-     {
       "source": "hn",
-      "title": "Copper thieves target Japan's temples and shrines as metal prices surge"
+      "title": "Granular mass perturbations on the pulsar – supermassive black hole system"
      },
-     {
-      "source": "hn",
-      "title": "Inflation Hits Highest Since May as Energy Prices Surge"
-     }
-    ],
-    "expected": 0.47,
-    "field": "power",
-    "is_new": false,
-    "rank": 12,
-    "recent": 3,
-    "score": 3.14,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "prices surge",
-    "voices": 3,
-    "z": 2.09
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "AAS on FCC Approval of SpaceX's Orbital Data Center System"
-     },
-     {
-      "source": "hn",
-      "title": "SpaceX gets FCC approval for 1M satellites to build data centers in space"
-     },
-     {
-      "source": "hn",
-      "title": "SpaceX wins FCC approval to deploy 1M orbital data center satellites"
-     }
-    ],
-    "expected": 0.0,
-    "field": "power",
-    "is_new": true,
-    "rank": 13,
-    "recent": 3,
-    "score": 3.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "fcc approval",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 6,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Orbital Data Centers: Spacecraft Constraints and Economic Viability"
-     },
-     {
-      "source": "hn",
-      "title": "AAS on FCC Approval of SpaceX's Orbital Data Center System"
-     },
-     {
-      "source": "hn",
-      "title": "Corporate 'orbital data centre' proposals are dangerous for humanity"
-     }
-    ],
-    "expected": 0.47,
-    "field": "power",
-    "is_new": false,
-    "rank": 14,
-    "recent": 4,
-    "score": 2.92,
-    "sources": [
-     "hn"
-    ],
-    "term": "orbital data",
-    "voices": 4,
-    "z": 2.92
-   },
-   {
-    "baseline": 20,
-    "examples": [
      {
       "source": "hn",
       "title": "Discovery of a quasar at z = 8.13 hosting a 360M-solar-mass black hole"
@@ -1333,25 +1337,21 @@
      {
       "source": "hn",
       "title": "Show HN: Resolving the black hole singularity with a pure-P(X) khronon bounce"
-     },
-     {
-      "source": "hn",
-      "title": "Physicists Determine Cause of \"Runaway\" Supermassive Black Hole"
      }
     ],
     "expected": 1.56,
     "field": "power",
     "is_new": false,
     "rank": 15,
-    "recent": 4,
-    "score": 2.29,
+    "recent": 5,
+    "score": 3.23,
     "sources": [
      "arxiv",
      "hn"
     ],
     "term": "black hole",
-    "voices": 4,
-    "z": 1.53
+    "voices": 5,
+    "z": 2.15
    }
   ],
   "semiconductor": [
@@ -1375,16 +1375,16 @@
     "field": "semiconductor",
     "is_new": false,
     "rank": 1,
-    "recent": 54,
-    "score": 8.49,
+    "recent": 60,
+    "score": 10.64,
     "sources": [
      "hn",
      "media",
      "news"
     ],
     "term": "jensen huang",
-    "voices": 41,
-    "z": 4.25
+    "voices": 46,
+    "z": 5.32
    },
    {
     "baseline": 24,
@@ -1395,27 +1395,86 @@
      },
      {
       "source": "hn",
-      "title": "Nvidia Blackwell chips turn up at China site tied to Alice Huang"
+      "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang"
      },
      {
       "source": "hn",
-      "title": "Restricted Nvidia Chips Installed at a Chinese Data Center Linked to Alice Huang"
+      "title": "Jensen Huang Says He Didn't Give Sensitive Nvidia Information to Alice Huang"
      }
     ],
     "expected": 1.87,
     "field": "semiconductor",
     "is_new": false,
     "rank": 2,
-    "recent": 8,
-    "score": 7.24,
+    "recent": 10,
+    "score": 9.61,
     "sources": [
      "hn",
      "media",
      "news"
     ],
     "term": "alice huang",
+    "voices": 8,
+    "z": 4.8
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Huawei Ascend vs. Nvidia Blackwell: DeepSeek sees only a 2× revenue/capex gap"
+     },
+     {
+      "source": "hn",
+      "title": "DeepSeek real world data on Ascend-950DT compared to Nvidia Blackwell"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 6.09,
+    "sources": [
+     "hn"
+    ],
+    "term": "nvidia blackwell",
     "voices": 7,
-    "z": 3.62
+    "z": 6.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Toyflation? US holiday shoppers face rare price rises for playthings"
+     },
+     {
+      "source": "media",
+      "title": "Higher Prices Test Holiday Shoppers"
+     },
+     {
+      "source": "media",
+      "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 4,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "holiday shoppers",
+    "voices": 4,
+    "z": 4.0
    },
    {
     "baseline": 25,
@@ -1436,7 +1495,7 @@
     "expected": 1.94,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 3,
+    "rank": 5,
     "recent": 7,
     "score": 5.89,
     "sources": [
@@ -1467,7 +1526,7 @@
     "expected": 0.23,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 4,
+    "rank": 6,
     "recent": 3,
     "score": 4.98,
     "sources": [
@@ -1478,6 +1537,36 @@
     "term": "china chip",
     "voices": 3,
     "z": 2.49
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia: Letting Models Manage Their Own Context"
+     },
+     {
+      "source": "hn",
+      "title": "Letting Models Manage Their Own Context"
+     },
+     {
+      "source": "arxiv",
+      "title": "Letting Models Manage Their Own Context: Where We Stand"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "letting models manage",
+    "voices": 3,
+    "z": 3.0
    },
    {
     "baseline": 0,
@@ -1498,7 +1587,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 5,
+    "rank": 8,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -1528,7 +1617,7 @@
     "expected": 2.02,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 9,
     "recent": 7,
     "score": 4.3,
     "sources": [
@@ -1538,35 +1627,6 @@
     "term": "export controls",
     "voices": 5,
     "z": 2.86
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia Blackwell chips turn up at China site tied to Alice Huang"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang"
-     }
-    ],
-    "expected": 0.23,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 7,
-    "recent": 5,
-    "score": 4.29,
-    "sources": [
-     "hn"
-    ],
-    "term": "nvidia blackwell",
-    "voices": 5,
-    "z": 4.29
    },
    {
     "baseline": 7,
@@ -1587,7 +1647,7 @@
     "expected": 0.54,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 8,
+    "rank": 10,
     "recent": 4,
     "score": 4.17,
     "sources": [
@@ -1597,6 +1657,65 @@
     "term": "code of conduct",
     "voices": 4,
     "z": 2.78
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia Launches Vera Rubin NVL72 Space Computing Platform"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers attack and penetrate Air Force's computing platform"
+     },
+     {
+      "source": "hn",
+      "title": "US Air Force's cloud computing platform hacked"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 3.58,
+    "sources": [
+     "hn"
+    ],
+    "term": "computing platform",
+    "voices": 4,
+    "z": 3.58
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The unfolding Jensen Huang scandal: a timeline"
+     },
+     {
+      "source": "hn",
+      "title": "Huang's scandal forces Nvidia to pivot on chip restrictions"
+     },
+     {
+      "source": "hn",
+      "title": "After Jensen Huang's Scandal, Top Executive Jay Puri's Affair Comes Under Fire"
+     }
+    ],
+    "expected": 0.93,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 3.31,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang scandal",
+    "voices": 4,
+    "z": 2.21
    },
    {
     "baseline": 13,
@@ -1617,7 +1736,7 @@
     "expected": 1.01,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 9,
+    "rank": 13,
     "recent": 4,
     "score": 3.16,
     "sources": [
@@ -1647,7 +1766,7 @@
     "expected": 0.47,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 14,
     "recent": 3,
     "score": 3.14,
     "sources": [
@@ -1677,42 +1796,13 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 11,
+    "rank": 15,
     "recent": 3,
     "score": 3.0,
     "sources": [
      "hn"
     ],
     "term": "p warns nvidia",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Toyflation? US holiday shoppers face rare price rises for playthings"
-     },
-     {
-      "source": "media",
-      "title": "Higher Prices Test Holiday Shoppers"
-     },
-     {
-      "source": "media",
-      "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers"
-     }
-    ],
-    "expected": 0.0,
-    "field": "semiconductor",
-    "is_new": true,
-    "rank": 12,
-    "recent": 3,
-    "score": 3.0,
-    "sources": [
-     "media"
-    ],
-    "term": "holiday shoppers",
     "voices": 3,
     "z": 3.0
    }

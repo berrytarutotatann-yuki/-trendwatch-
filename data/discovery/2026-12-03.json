@@ -2,8 +2,8 @@
  "baseline_days_available": 90,
  "baseline_days_wanted": 90,
  "date": "2026-12-03",
- "docs_baseline": 114586,
- "docs_recent": 10051,
+ "docs_baseline": 114585,
+ "docs_recent": 10054,
  "fields": {
   "ai": [
    {
@@ -844,6 +844,36 @@
     "z": 4.0
    },
    {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ford to end car production in Germany after nearly a century"
+     },
+     {
+      "source": "hn",
+      "title": "Ford to end German car production after nearly a century"
+     },
+     {
+      "source": "hn",
+      "title": "Ford stops German car production – Most expensive place to build a car"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "car production",
+    "voices": 4,
+    "z": 3.78
+   },
+   {
     "baseline": 11,
     "examples": [
      {
@@ -862,7 +892,7 @@
     "expected": 0.86,
     "field": "other",
     "is_new": false,
-    "rank": 14,
+    "rank": 15,
     "recent": 6,
     "score": 5.66,
     "sources": [
@@ -872,36 +902,6 @@
     "term": "cybersecurity incident",
     "voices": 6,
     "z": 3.78
-   },
-   {
-    "baseline": 2,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump"
-     },
-     {
-      "source": "media",
-      "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite"
-     },
-     {
-      "source": "hn",
-      "title": "The slow armoured train that took Kim Jong Un to Beijing"
-     }
-    ],
-    "expected": 0.16,
-    "field": "other",
-    "is_new": false,
-    "rank": 15,
-    "recent": 4,
-    "score": 5.36,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "kim jong un",
-    "voices": 4,
-    "z": 3.58
    }
   ],
   "power": [
@@ -1147,36 +1147,6 @@
     "z": 2.49
    },
    {
-    "baseline": 4,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms"
-     },
-     {
-      "source": "hn",
-      "title": "House sends permitting bill that's split environmentalists to Trump"
-     },
-     {
-      "source": "hn",
-      "title": "House passes BAAJA permitting bill sought by energy, tech sectors"
-     }
-    ],
-    "expected": 0.31,
-    "field": "power",
-    "is_new": false,
-    "rank": 9,
-    "recent": 3,
-    "score": 3.52,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "permitting bill",
-    "voices": 3,
-    "z": 2.35
-   },
-   {
     "baseline": 14,
     "examples": [
      {
@@ -1195,7 +1165,7 @@
     "expected": 1.09,
     "field": "power",
     "is_new": false,
-    "rank": 10,
+    "rank": 9,
     "recent": 6,
     "score": 3.4,
     "sources": [
@@ -1224,7 +1194,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 11,
+    "rank": 10,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1233,6 +1203,36 @@
     "term": "floating data center",
     "voices": 3,
     "z": 3.0
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "France making plans for eight new nuclear reactors, says Macron"
+     },
+     {
+      "source": "media",
+      "title": "New York Unveils Plan for Advanced Nuclear Reactors To Add 5 GW Upstate"
+     },
+     {
+      "source": "hn",
+      "title": "Macron to announce 8 more nuclear reactors \"within days\""
+     }
+    ],
+    "expected": 0.54,
+    "field": "power",
+    "is_new": false,
+    "rank": 11,
+    "recent": 3,
+    "score": 2.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nuclear reactors",
+    "voices": 3,
+    "z": 1.98
    },
    {
     "baseline": 8,

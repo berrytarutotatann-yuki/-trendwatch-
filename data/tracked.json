@@ -1,4 +1,10 @@
 {
+ "advent calendar": {
+  "added": "2026-12-04",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 18.0
+ },
  "ai brings": {
   "added": "2026-11-11",
   "field": "ai",
@@ -59,11 +65,11 @@
   "origin": "auto",
   "score_at_add": 10.57
  },
- "chip stocks": {
-  "added": "2026-11-07",
+ "chip smuggling": {
+  "added": "2026-12-04",
   "field": "semiconductor",
   "origin": "auto",
-  "score_at_add": 4.45
+  "score_at_add": 7.14
  },
  "claude fable": {
   "added": "2026-11-12",
@@ -82,18 +88,6 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 6.0
- },
- "data centers": {
-  "added": "2026-11-07",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 8.62
- },
- "democratic sweep": {
-  "added": "2026-11-09",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 9.0
  },
  "gathers pace": {
   "added": "2026-11-28",
@@ -137,29 +131,35 @@
   "origin": "auto",
   "score_at_add": 7.14
  },
- "jensen huang": {
-  "added": "2026-11-09",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 9.24
- },
  "microsoft data": {
   "added": "2026-11-13",
   "field": "power",
   "origin": "auto",
   "score_at_add": 5.0
  },
- "midterm results": {
-  "added": "2026-11-07",
-  "field": "ai",
+ "nvidia blackwell": {
+  "added": "2026-12-04",
+  "field": "semiconductor",
   "origin": "auto",
-  "score_at_add": 12.0
+  "score_at_add": 6.09
  },
  "nvidia ceo": {
   "added": "2026-11-13",
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 66.26
+ },
+ "post-quantum cryptography": {
+  "added": "2026-12-04",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 26.12
+ },
+ "power grid": {
+  "added": "2026-12-04",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 7.23
  },
  "riemann hypothesis": {
   "added": "2026-11-22",

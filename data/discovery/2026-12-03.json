@@ -1,0 +1,1331 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-03",
+ "docs_baseline": 114586,
+ "docs_recent": 6851,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments"
+     },
+     {
+      "source": "hn",
+      "title": "UK DWP(Welfare and Pensions) services offline after cyber attack"
+     },
+     {
+      "source": "hn",
+      "title": "British social security system techies yank services offline"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 1,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "services offline",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Post-Quantum Cryptography: What Finance Leaders Need To Know"
+     },
+     {
+      "source": "media",
+      "title": "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings"
+     },
+     {
+      "source": "hn",
+      "title": "Transition to Post-Quantum Cryptography Standards"
+     }
+    ],
+    "expected": 0.78,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 8,
+    "score": 8.12,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "post-quantum cryptography",
+    "voices": 8,
+    "z": 5.42
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic Delays Model as Google Edges Forward"
+     },
+     {
+      "source": "media",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic delays AI model training to address safety,\"self improvement\" concerns"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 3,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "anthropic delays",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Malaysia’s Gas Dilemma Pits U.S. Allies Against U.S. AI Giants"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S."
+     },
+     {
+      "source": "media",
+      "title": "Iran reportedly used Starlink in military operations against U.S."
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "against u.s",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Meta’s Muse Charm is officially on sale"
+     },
+     {
+      "source": "hn",
+      "title": "Meta's Muse Charm is on sale now, but you have to ask your agent to buy one"
+     },
+     {
+      "source": "hn",
+      "title": "Muse Charm: Meta's $299 AI agent pendant"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 6,
+    "score": 6.58,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "muse charm",
+    "voices": 6,
+    "z": 4.39
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "What Anthropic's quantum algorithms mean for lattice-based proof systems, Jolt"
+     },
+     {
+      "source": "arxiv",
+      "title": "On Benchmarking Quantum Algorithms Without Quantum Computers"
+     },
+     {
+      "source": "hn",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 5,
+    "score": 6.44,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "quantum algorithms",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI Countersues Apple In Trade Secrets Battle"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI countersues Apple for stealing trade secrets"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 7,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai countersues apple",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards"
+     },
+     {
+      "source": "media",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards"
+     },
+     {
+      "source": "media",
+      "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 8,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "encryption standards",
+    "voices": 3,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic CEO outlines plan to put 'speed limit' on AI improving itself"
+     },
+     {
+      "source": "arxiv",
+      "title": "Can Self-Play Keep Improving Itself? One Step of Memory Raises Its Error Tolerance"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 9,
+    "recent": 3,
+    "score": 6.0,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "improving itself",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+     },
+     {
+      "source": "hn",
+      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model"
+     },
+     {
+      "source": "hn",
+      "title": "AWS Reveals Open-Weight Model Ergo"
+     }
+    ],
+    "expected": 0.93,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 5.85,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "open-weight model",
+    "voices": 5,
+    "z": 2.92
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Demo Fest: a free indie demo festival for the canceled Steam Next Fest week"
+     },
+     {
+      "source": "hn",
+      "title": "Valve cancels Steam Next Fest due to AI slop"
+     },
+     {
+      "source": "hn",
+      "title": "Valve Is Canceling the February 2027 Steam Next Fest"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 5.7,
+    "sources": [
+     "hn"
+    ],
+    "term": "steam next fest",
+    "voices": 6,
+    "z": 5.7
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Gemini Neon finds 9-year-old sign-flip bug in popular bioinformatics tool DESeq2"
+     },
+     {
+      "source": "hn",
+      "title": "I worked with Gemini Neon to set a new prime number world record"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: Has anyone noticed Gemini Neon being overly enthusiastic?"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 12,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "gemini neon",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build"
+     },
+     {
+      "source": "hn",
+      "title": "Grok Build Instead of Cursor"
+     }
+    ],
+    "expected": 0.31,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "grok build",
+    "voices": 4,
+    "z": 3.22
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The most important indicator in AI hasn’t turned red yet"
+     },
+     {
+      "source": "media",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards"
+     },
+     {
+      "source": "hn",
+      "title": "Phew AI hasn't broken encryption and thrown the world into chaos"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai hasn't",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
+     },
+     {
+      "source": "media",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon unveils word processor, spreadsheet apps to challenge Microsoft"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 15,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "challenge microsoft",
+    "voices": 3,
+    "z": 3.0
+   }
+  ],
+  "other": [
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "How Warren Buffett made philanthropy the billionaire endgame"
+     },
+     {
+      "source": "media",
+      "title": "Warren Buffett Dies at 96"
+     },
+     {
+      "source": "media",
+      "title": "Warren Buffett Made Investing Look Easy, Micklethwait Says"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 16,
+    "score": 17.12,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "warren buffett",
+    "voices": 11,
+    "z": 11.42
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Reaction to the death of British actor Michael Caine"
+     },
+     {
+      "source": "hn",
+      "title": "Michael Caine (14 March 1933 – 1 December 2026)"
+     },
+     {
+      "source": "hn",
+      "title": "Michael Caine Has Died"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 2,
+    "recent": 10,
+    "score": 15.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "michael caine",
+    "voices": 10,
+    "z": 10.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The Perl Advent Calendar Season 27"
+     },
+     {
+      "source": "hn",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles"
+     },
+     {
+      "source": "hn",
+      "title": "Advent of Hack: A Cybersecurity Advent Calendar"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "advent calendar",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers breach Air Force's \"Cloud One\" computing environment"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 4,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "air force cloud",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts"
+     },
+     {
+      "source": "hn",
+      "title": "Google Authenticator update is crashing,locking iPhone users out of the accounts"
+     },
+     {
+      "source": "hn",
+      "title": "Telegram Issues Security warning to update iOS for iPhone users"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 6,
+    "score": 7.45,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "iphone users",
+    "voices": 5,
+    "z": 4.97
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Amazon Ergo"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon Ergo Open-Weights License"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon Ergo Open Source"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "amazon ergo",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Philipp Emanuel Weidmann (p-e-w), creator of Heretic, has died at 41"
+     },
+     {
+      "source": "hn",
+      "title": "Creator of Heretic uncensored models, Philipp Emanuel Weidmann, is dead"
+     },
+     {
+      "source": "hn",
+      "title": "Philip Emanuel Weidmann, author of Heretic, was found dead"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "emanuel weidmann",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers breach Air Force's \"Cloud One\" computing environment"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers breach Erlang and Elixir package manager"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 6.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "hackers breach",
+    "voices": 5,
+    "z": 4.51
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs"
+     },
+     {
+      "source": "hn",
+      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe"
+     },
+     {
+      "source": "hn",
+      "title": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "norse atlantic",
+    "voices": 4,
+    "z": 4.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Cryptography Incident Review Group Review Group Review Group Review Group"
+     },
+     {
+      "source": "hn",
+      "title": "Cryptography Incident Review Group Review Group Review Group Review Group"
+     },
+     {
+      "source": "hn",
+      "title": "Cryptography Incident Review Group Review Group"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "cryptography incident",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Laravel Rust"
+     },
+     {
+      "source": "hn",
+      "title": "Laravel Rust"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: Laravel Rust – legitimate launch or potential compromise?"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 5.7,
+    "sources": [
+     "hn"
+    ],
+    "term": "laravel rust",
+    "voices": 6,
+    "z": 5.7
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ford to end car production in Germany after nearly a century"
+     },
+     {
+      "source": "hn",
+      "title": "Ford to end German car production after nearly a century"
+     },
+     {
+      "source": "hn",
+      "title": "Ford stops German car production – Most expensive place to build a car"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "car production",
+    "voices": 4,
+    "z": 3.78
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "7 Cloud Computing Trends That Could Reshape Your Business In 2027"
+     },
+     {
+      "source": "hn",
+      "title": "Cryptographically Verifiable Carbon Emissions Reporting for Cloud Computing"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers broke into the U.S. Air Force's cloud computing and control platform"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cloud computing",
+    "voices": 4,
+    "z": 3.58
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+     },
+     {
+      "source": "hn",
+      "title": "Beach Boys – God Only Knows (Vocals Only – Pet Sounds Sessions) [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "beach boys",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+     },
+     {
+      "source": "hn",
+      "title": "RIP Mike Love, the Beach Boy Who Sometimes Brought Bad Vibrations"
+     },
+     {
+      "source": "hn",
+      "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 15,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "mike love",
+    "voices": 3,
+    "z": 3.0
+   }
+  ],
+  "power": [
+   {
+    "baseline": 18,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EU countries, European Parliament strike deal to revise power grid rules"
+     },
+     {
+      "source": "media",
+      "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory"
+     },
+     {
+      "source": "media",
+      "title": "Europe Has Too Much Wind, Not Enough Power Grid"
+     }
+    ],
+    "expected": 1.4,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 7,
+    "score": 7.23,
+    "sources": [
+     "arxiv",
+     "media",
+     "news"
+    ],
+    "term": "power grid",
+    "voices": 6,
+    "z": 3.61
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Budget 2026 : B . C . MPs at odds over investments"
+     },
+     {
+      "source": "news",
+      "title": "Budget 2026 : B . C . MPs at odds over investments | The Interior News"
+     },
+     {
+      "source": "news",
+      "title": "Budget 2026 : B . C . MPs at odds over investments | North Island Gazette"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 2,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "news"
+    ],
+    "term": "b c mps",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "British ambassador's Kyiv residence damaged by 'reckless Russian attack', UK PM"
+     },
+     {
+      "source": "news",
+      "title": "Zelensky warns of major Russian attack on Ukraine power grid"
+     },
+     {
+      "source": "news",
+      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine power grid"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 3,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "russian attack",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia debuts supercomputer for space data centers amid scrutiny of CEO"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk's Space Data Centers Are a Bunch of Bullshit"
+     }
+    ],
+    "expected": 0.39,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "space data",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator"
+     },
+     {
+      "source": "hn",
+      "title": "What Is Ultra-Low Latency Streaming? Use Cases and Real-Time Delivery"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Ultra-Low Latency C++23 HFT Engine and Lock-Free Ring Buffers"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "ultra-low latency",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast"
+     },
+     {
+      "source": "media",
+      "title": "Power Outages, Flood Risks Linger as Storm Leaves East Coast"
+     },
+     {
+      "source": "hn",
+      "title": "New York declares emergency as Thanksgiving storm threatens East Coast"
+     }
+    ],
+    "expected": 0.23,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 3,
+    "score": 3.74,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "east coast",
+    "voices": 3,
+    "z": 2.49
+   },
+   {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Recovery-Aware Energy-Limiting Control Barrier Functions for Input-Constrained Quadrotors"
+     },
+     {
+      "source": "arxiv",
+      "title": "Robust and Nonsmooth Control Barrier Functions Based on Captivity-Escape Games"
+     },
+     {
+      "source": "arxiv",
+      "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems"
+     }
+    ],
+    "expected": 1.09,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 4,
+    "score": 2.01,
+    "sources": [
+     "arxiv"
+    ],
+    "term": "control barrier",
+    "voices": 4,
+    "z": 2.01
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Huawei Ascend vs. Nvidia Blackwell: DeepSeek sees only a 2× revenue/capex gap"
+     },
+     {
+      "source": "hn",
+      "title": "DeepSeek real world data on Ascend-950DT compared to Nvidia Blackwell"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 1,
+    "recent": 7,
+    "score": 6.09,
+    "sources": [
+     "hn"
+    ],
+    "term": "nvidia blackwell",
+    "voices": 7,
+    "z": 6.09
+   },
+   {
+    "baseline": 28,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Alice Huang Asked Nvidia CEO for Government Relations Job, Lawmaker Says"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO ‘Did Not Recall Basic Facts’ About Alice Huang’s Chip Business, U.S. Reps Said"
+     }
+    ],
+    "expected": 2.18,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 8,
+    "score": 4.9,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "alice huang",
+    "voices": 7,
+    "z": 3.27
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+     },
+     {
+      "source": "media",
+      "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip smuggling",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 26,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia CFO: Export Controls Won’t Affect Revenue Growth Projection"
+     },
+     {
+      "source": "media",
+      "title": "China Imposes Export Controls on Advanced Robots"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs"
+     }
+    ],
+    "expected": 2.02,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 7,
+    "score": 4.3,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "export controls",
+    "voices": 5,
+    "z": 2.86
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia Launches Vera Rubin NVL72 Space Computing Platform"
+     },
+     {
+      "source": "hn",
+      "title": "Hackers attack and penetrate Air Force's computing platform"
+     },
+     {
+      "source": "hn",
+      "title": "US Air Force's cloud computing platform hacked"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 3.58,
+    "sources": [
+     "hn"
+    ],
+    "term": "computing platform",
+    "voices": 4,
+    "z": 3.58
+   },
+   {
+    "baseline": 30,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+     }
+    ],
+    "expected": 2.33,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 5,
+    "score": 2.19,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia ceo jensen",
+    "voices": 3,
+    "z": 1.46
+   },
+   {
+    "baseline": 27,
+    "examples": [
+     {
+      "source": "media",
+      "title": "What It Will Take To Trust AI In Chip Design"
+     },
+     {
+      "source": "arxiv",
+      "title": "VeriPower: A Spiral Approach to Agentic Chip Design and Verification"
+     },
+     {
+      "source": "hn",
+      "title": "TSMC's A14 1.4nm-class node is ready for chip design"
+     }
+    ],
+    "expected": 2.1,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 7,
+    "recent": 4,
+    "score": 2.16,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "chip design",
+    "voices": 4,
+    "z": 1.08
+   }
+  ]
+ },
+ "recent_days": 7
+}

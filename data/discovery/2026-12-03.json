@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-03",
  "docs_baseline": 114586,
- "docs_recent": 10050,
+ "docs_recent": 10051,
  "fields": {
   "ai": [
    {
@@ -844,36 +844,6 @@
     "z": 4.0
    },
    {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Ford to end car production in Germany after nearly a century"
-     },
-     {
-      "source": "hn",
-      "title": "Ford to end German car production after nearly a century"
-     },
-     {
-      "source": "hn",
-      "title": "Ford stops German car production – Most expensive place to build a car"
-     }
-    ],
-    "expected": 0.08,
-    "field": "other",
-    "is_new": false,
-    "rank": 14,
-    "recent": 4,
-    "score": 5.67,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "car production",
-    "voices": 4,
-    "z": 3.78
-   },
-   {
     "baseline": 11,
     "examples": [
      {
@@ -892,7 +862,7 @@
     "expected": 0.86,
     "field": "other",
     "is_new": false,
-    "rank": 15,
+    "rank": 14,
     "recent": 6,
     "score": 5.66,
     "sources": [
@@ -902,6 +872,36 @@
     "term": "cybersecurity incident",
     "voices": 6,
     "z": 3.78
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump"
+     },
+     {
+      "source": "media",
+      "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite"
+     },
+     {
+      "source": "hn",
+      "title": "The slow armoured train that took Kim Jong Un to Beijing"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "kim jong un",
+    "voices": 4,
+    "z": 3.58
    }
   ],
   "power": [

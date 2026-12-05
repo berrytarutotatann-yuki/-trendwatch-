@@ -5,12 +5,6 @@
   "origin": "auto",
   "score_at_add": 18.0
  },
- "ai brings": {
-  "added": "2026-11-11",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 11.45
- },
  "ai copyright cave": {
   "added": "2026-11-26",
   "field": "ai",
@@ -59,12 +53,6 @@
   "origin": "auto",
   "score_at_add": 6.14
  },
- "chinese spy": {
-  "added": "2026-11-09",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 10.57
- },
  "chip smuggling": {
   "added": "2026-12-04",
   "field": "semiconductor",
@@ -83,11 +71,11 @@
   "origin": "auto",
   "score_at_add": 4.22
  },
- "data center site": {
-  "added": "2026-11-12",
+ "energy storage": {
+  "added": "2026-12-05",
   "field": "power",
   "origin": "auto",
-  "score_at_add": 6.0
+  "score_at_add": 4.31
  },
  "gathers pace": {
   "added": "2026-11-28",
@@ -131,6 +119,12 @@
   "origin": "auto",
   "score_at_add": 7.14
  },
+ "jensen huang": {
+  "added": "2026-12-05",
+  "field": "semiconductor",
+  "origin": "auto",
+  "score_at_add": 8.12
+ },
  "microsoft data": {
   "added": "2026-11-13",
   "field": "power",
@@ -166,6 +160,12 @@
   "field": "ai",
   "origin": "auto",
   "score_at_add": 45.2
+ },
+ "space data centers": {
+  "added": "2026-12-05",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.6
  },
  "tech outages": {
   "added": "2026-11-25",

@@ -20623,14 +20623,14 @@
      "voices": 1
     },
     "2026-12-02": {
-     "count": 1,
+     "count": 0,
      "partial": true,
-     "voices": 1
+     "voices": 0
     },
     "2026-12-03": {
-     "count": 1,
+     "count": 2,
      "partial": true,
-     "voices": 1
+     "voices": 2
     },
     "2026-12-04": {
      "count": 0,
@@ -30165,14 +30165,14 @@
      "voices": 3
     },
     "2026-12-03": {
-     "count": 3,
-     "partial": true,
-     "voices": 2
-    },
-    "2026-12-04": {
-     "count": 3,
+     "count": 4,
      "partial": true,
      "voices": 3
+    },
+    "2026-12-04": {
+     "count": 2,
+     "partial": true,
+     "voices": 2
     }
    },
    "fetched_from": "2026-07-16",

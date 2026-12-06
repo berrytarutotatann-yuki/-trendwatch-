@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-05",
  "docs_baseline": 114521,
- "docs_recent": 9732,
+ "docs_recent": 10454,
  "fields": {
   "ai": [
    {
@@ -19,22 +19,22 @@
      },
      {
       "source": "hn",
-      "title": "When can regulated systems move to post-quantum cryptography?"
+      "title": "Post-quantum cryptography TLS adoption"
      }
     ],
     "expected": 0.86,
     "field": "ai",
     "is_new": false,
     "rank": 1,
-    "recent": 32,
-    "score": 34.3,
+    "recent": 39,
+    "score": 42.0,
     "sources": [
      "hn",
      "media"
     ],
     "term": "post-quantum cryptography",
-    "voices": 30,
-    "z": 22.86
+    "voices": 37,
+    "z": 28.0
    },
    {
     "baseline": 0,
@@ -66,35 +66,6 @@
     "z": 19.0
    },
    {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Claude Max vs. Amazon Ergo pricing: when cheaper AI costs more"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec"
-     },
-     {
-      "source": "hn",
-      "title": "Amazon Ergo 1.0 Code Review Benchmark"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 3,
-    "recent": 12,
-    "score": 12.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "amazon ergo",
-    "voices": 12,
-    "z": 12.0
-   },
-   {
     "baseline": 8,
     "examples": [
      {
@@ -103,27 +74,56 @@
      },
      {
       "source": "hn",
-      "title": "Joint statement from large companies on transition to post-quantum cryptography"
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
      },
      {
       "source": "hn",
-      "title": "Joint statement from Anthropic et al. on transition to post-quantum cryptography"
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
      }
     ],
     "expected": 0.62,
     "field": "ai",
     "is_new": false,
-    "rank": 4,
-    "recent": 7,
-    "score": 10.01,
+    "rank": 3,
+    "recent": 9,
+    "score": 13.16,
     "sources": [
      "arxiv",
      "hn",
      "media"
     ],
     "term": "joint statement",
-    "voices": 7,
-    "z": 5.01
+    "voices": 9,
+    "z": 6.58
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Post Quantum Security Transition with DSPy and GEPA"
+     },
+     {
+      "source": "hn",
+      "title": "A Post Quantum Cryptographic Overlay Network"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Free Post Quantum Verification Check"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 12,
+    "score": 11.02,
+    "sources": [
+     "hn"
+    ],
+    "term": "post quantum",
+    "voices": 12,
+    "z": 11.02
    },
    {
     "baseline": 3,
@@ -186,37 +186,41 @@
     "z": 6.0
    },
    {
-    "baseline": 2,
+    "baseline": 6,
     "examples": [
      {
       "source": "hn",
-      "title": "I made a SOTA post quantum encryption in 2 hours"
+      "title": "No Fire Yet, but Plenty of Smoke Around NIST's P-256 Elliptic Curve"
      },
      {
       "source": "hn",
-      "title": "Post‑Quantum Cryptography"
+      "title": "Elliptic Curve Keys Can Be Broken with Less Than $25M of Compute – CEO"
      },
      {
       "source": "hn",
-      "title": "Post Quantum Cryptography: AI merely moved the deadline"
+      "title": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem"
      }
     ],
-    "expected": 0.16,
+    "expected": 0.47,
     "field": "ai",
     "is_new": false,
     "rank": 7,
-    "recent": 9,
-    "score": 8.23,
+    "recent": 10,
+    "score": 7.87,
     "sources": [
      "hn"
     ],
-    "term": "post quantum",
-    "voices": 9,
-    "z": 8.23
+    "term": "elliptic curve",
+    "voices": 10,
+    "z": 7.87
    },
    {
     "baseline": 7,
     "examples": [
+     {
+      "source": "hn",
+      "title": "The relationship between NSA and quantum computers"
+     },
      {
       "source": "hn",
       "title": "Getting my home IT ready for quantum computers"
@@ -224,10 +228,6 @@
      {
       "source": "hn",
       "title": "Quantum computers made of superconducting qubits reach milestone"
-     },
-     {
-      "source": "hn",
-      "title": "The relationship between NSA and quantum computers"
      }
     ],
     "expected": 0.54,
@@ -243,6 +243,95 @@
     "term": "quantum computers",
     "voices": 6,
     "z": 5.19
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 6,
+    "score": 7.79,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "recent advances",
+    "voices": 6,
+    "z": 5.19
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "OpenAI hasn't proved P=BQP"
+     },
+     {
+      "source": "hn",
+      "title": "P=BQP?"
+     },
+     {
+      "source": "hn",
+      "title": "Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 8,
+    "score": 7.63,
+    "sources": [
+     "hn"
+    ],
+    "term": "p bqp",
+    "voices": 8,
+    "z": 7.63
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4 Exoplanets"
+     },
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4: 2.8B sources from 66 months of observations"
+     },
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4 the Milky Way"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 11,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "gaia data release",
+    "voices": 5,
+    "z": 5.0
    },
    {
     "baseline": 0,
@@ -263,7 +352,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 9,
+    "rank": 12,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -293,7 +382,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 10,
+    "rank": 13,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -323,7 +412,7 @@
     "expected": 0.31,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 14,
     "recent": 6,
     "score": 7.45,
     "sources": [
@@ -335,37 +424,6 @@
     "z": 4.97
    },
    {
-    "baseline": 194,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
-     },
-     {
-      "source": "arxiv",
-      "title": "A Pareto Front of Control Targets for the Learning Dynamics of Recurrent Neural Networks"
-     },
-     {
-      "source": "arxiv",
-      "title": "Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes"
-     }
-    ],
-    "expected": 15.09,
-    "field": "ai",
-    "is_new": false,
-    "rank": 12,
-    "recent": 29,
-    "score": 6.94,
-    "sources": [
-     "arxiv",
-     "hn",
-     "media"
-    ],
-    "term": "neural networks",
-    "voices": 29,
-    "z": 3.47
-   },
-   {
     "baseline": 173,
     "examples": [
      {
@@ -374,7 +432,7 @@
      },
      {
       "source": "hn",
-      "title": "The Brain-LLM: a language model that reads EEG"
+      "title": "Multi-large language model systems exhibit robust semantic collapse"
      },
      {
       "source": "hn",
@@ -384,77 +442,17 @@
     "expected": 13.46,
     "field": "ai",
     "is_new": false,
-    "rank": 13,
-    "recent": 26,
-    "score": 6.6,
+    "rank": 15,
+    "recent": 27,
+    "score": 7.12,
     "sources": [
      "arxiv",
      "hn",
      "media"
     ],
     "term": "language model",
-    "voices": 26,
-    "z": 3.3
-   },
-   {
-    "baseline": 35,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Why 2027 Could Be The Breakthrough Year For Quantum Computing"
-     },
-     {
-      "source": "media",
-      "title": "Why Qubit Count Isn't Enough: The Case For Distributed Quantum Computing"
-     },
-     {
-      "source": "media",
-      "title": "​Key Lessons Learned From Embarking On A Quantum Computing Journey"
-     }
-    ],
-    "expected": 2.72,
-    "field": "ai",
-    "is_new": false,
-    "rank": 14,
-    "recent": 9,
-    "score": 6.51,
-    "sources": [
-     "arxiv",
-     "hn",
-     "media"
-    ],
-    "term": "quantum computing",
-    "voices": 7,
-    "z": 3.25
-   },
-   {
-    "baseline": 6,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Advent of Code 2026 day 3 as a 4-hyperclique counting problem [pdf]"
-     },
-     {
-      "source": "hn",
-      "title": "Advent of Code 2026 in Dylan"
-     },
-     {
-      "source": "hn",
-      "title": "The Perfect Storm: Advent of Code, AI and Formal Methods"
-     }
-    ],
-    "expected": 0.47,
-    "field": "ai",
-    "is_new": false,
-    "rank": 15,
-    "recent": 8,
-    "score": 6.22,
-    "sources": [
-     "hn"
-    ],
-    "term": "advent of code",
-    "voices": 8,
-    "z": 6.22
+    "voices": 27,
+    "z": 3.56
    }
   ],
   "other": [
@@ -478,15 +476,15 @@
     "field": "other",
     "is_new": false,
     "rank": 1,
-    "recent": 38,
-    "score": 41.88,
+    "recent": 39,
+    "score": 43.0,
     "sources": [
      "hn",
      "media"
     ],
     "term": "warren buffett",
-    "voices": 31,
-    "z": 27.92
+    "voices": 32,
+    "z": 28.67
    },
    {
     "baseline": 0,
@@ -497,30 +495,34 @@
      },
      {
       "source": "hn",
-      "title": "Michael Caine Passed Away at Age 93"
+      "title": "Michael Caine: 15 Essential Movies"
      },
      {
       "source": "hn",
-      "title": "Michael Caine (14 March 1933 – 1 December 2026)"
+      "title": "Michael Caine Passed Away at Age 93"
      }
     ],
     "expected": 0.0,
     "field": "other",
     "is_new": true,
     "rank": 2,
-    "recent": 10,
-    "score": 15.0,
+    "recent": 11,
+    "score": 16.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "michael caine",
-    "voices": 10,
-    "z": 10.0
+    "voices": 11,
+    "z": 11.0
    },
    {
     "baseline": 1,
     "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: I benchmarked Larust against Laravel Rust (~27x faster)"
+     },
      {
       "source": "hn",
       "title": "Laravel Rust"
@@ -528,24 +530,20 @@
      {
       "source": "hn",
       "title": "Laravel Rust: 18× the throughput of Laravel PHP"
-     },
-     {
-      "source": "hn",
-      "title": "Why Laravel Rust, and why Laravel PHP isn't going anywhere"
      }
     ],
     "expected": 0.08,
     "field": "other",
     "is_new": false,
     "rank": 3,
-    "recent": 9,
-    "score": 8.59,
+    "recent": 10,
+    "score": 9.56,
     "sources": [
      "hn"
     ],
     "term": "laravel rust",
-    "voices": 9,
-    "z": 8.59
+    "voices": 10,
+    "z": 9.56
    },
    {
     "baseline": 1,
@@ -582,11 +580,11 @@
     "examples": [
      {
       "source": "hn",
-      "title": "Philipp Emanuel Weidmann, developer of Heretic, is dead"
+      "title": "Heretic developer Philipp Emanuel Weidmann has died"
      },
      {
       "source": "hn",
-      "title": "Philipp Emanuel Weidmann (p-e-w) passed away"
+      "title": "Philipp Emanuel Weidmann, developer of Heretic, is dead"
      },
      {
       "source": "hn",
@@ -607,6 +605,66 @@
     "z": 8.0
    },
    {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’"
+     },
+     {
+      "source": "hn",
+      "title": "GameStop's Game Informer Auction Hits eBay's $100M Limit"
+     },
+     {
+      "source": "hn",
+      "title": "GameStop is selling Game Informer's vault and its former editor is angry"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "game informer",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say"
+     },
+     {
+      "source": "hn",
+      "title": "US official: China tested a new kind of space weapon nobody else has"
+     },
+     {
+      "source": "hn",
+      "title": "What we know about China's recent test of a space weapon"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "space weapon",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
     "baseline": 1,
     "examples": [
      {
@@ -625,7 +683,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 6,
+    "rank": 8,
     "recent": 7,
     "score": 6.67,
     "sources": [
@@ -654,7 +712,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 7,
+    "rank": 9,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -674,26 +732,55 @@
      },
      {
       "source": "hn",
-      "title": "What we know about China's recent test of a space weapon"
+      "title": "US official: China tested a new kind of space weapon nobody else has"
      },
      {
       "source": "hn",
-      "title": "Pentagon says China recently tested space weapon in Earth's orbit"
+      "title": "China tested a new space-based weapon, Pentagon says"
      }
     ],
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 10,
     "recent": 4,
     "score": 6.0,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "space weapon",
+    "term": "china tested",
     "voices": 4,
     "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Do cryptographers trust they can prevent \"Harvest Now, Decrypt Later\"?"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: What are we talking about when we talk about Harvest Now, Decrypt Later?"
+     },
+     {
+      "source": "hn",
+      "title": "Harvest Now, Decrypt Later"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "decrypt later",
+    "voices": 6,
+    "z": 6.0
    },
    {
     "baseline": 1,
@@ -714,7 +801,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 9,
+    "rank": 12,
     "recent": 4,
     "score": 5.67,
     "sources": [
@@ -744,7 +831,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 10,
+    "rank": 13,
     "recent": 4,
     "score": 5.67,
     "sources": [
@@ -756,6 +843,36 @@
     "z": 3.78
    },
    {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US county court is now paper-only following cybersecurity incident"
+     },
+     {
+      "source": "hn",
+      "title": "Pipedream Cybersecurity Incident"
+     },
+     {
+      "source": "hn",
+      "title": "DoorDash Cybersecurity Incident"
+     }
+    ],
+    "expected": 0.93,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 6,
+    "score": 5.47,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cybersecurity incident",
+    "voices": 6,
+    "z": 3.64
+   },
+   {
     "baseline": 2,
     "examples": [
      {
@@ -764,7 +881,7 @@
      },
      {
       "source": "hn",
-      "title": "Jeff Dean: we built our own version control system"
+      "title": "Jeff Dean on creating a new VCS"
      },
      {
       "source": "hn",
@@ -774,7 +891,7 @@
     "expected": 0.16,
     "field": "other",
     "is_new": false,
-    "rank": 11,
+    "rank": 15,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -784,123 +901,6 @@
     "term": "jeff dean",
     "voices": 4,
     "z": 3.58
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Ask HN: What are we talking about when we talk about Harvest Now, Decrypt Later?"
-     },
-     {
-      "source": "hn",
-      "title": "Harvest Now, Decrypt Later"
-     },
-     {
-      "source": "hn",
-      "title": "Harvest now, decrypt later: what post-quantum means for encrypted messaging"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 12,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "decrypt later",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Minimax M4 Benchmarks on Artificial Analysis"
-     },
-     {
-      "source": "hn",
-      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints"
-     },
-     {
-      "source": "hn",
-      "title": "MiniMax M4 Flagship Released"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 13,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "minimax m4",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Oxford Word of the Year 2026: Slopaganda"
-     },
-     {
-      "source": "hn",
-      "title": "'Slopaganda' Is Oxford's Word of the Year, and You'll Know It When You See It"
-     },
-     {
-      "source": "hn",
-      "title": "Slopaganda is the Oxford Word of the Year 2026"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "oxford word",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 11,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Big Take: The Future of Berkshire Hathaway and Buffett’s Billions"
-     },
-     {
-      "source": "hn",
-      "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffet Died"
-     },
-     {
-      "source": "hn",
-      "title": "Warren Buffett, Berkshire Hathaway's 'Oracle of Omaha' Dies at 96"
-     }
-    ],
-    "expected": 0.86,
-    "field": "other",
-    "is_new": false,
-    "rank": 15,
-    "recent": 5,
-    "score": 4.56,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "berkshire hathaway",
-    "voices": 5,
-    "z": 3.04
    }
   ],
   "power": [
@@ -1141,38 +1141,68 @@
     "term": "russian nuclear",
     "voices": 3,
     "z": 2.81
+   },
+   {
+    "baseline": 174,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Elon Musk Teases Launch Date For Optimus Orders In Shareholder Meeting"
+     },
+     {
+      "source": "media",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks"
+     },
+     {
+      "source": "media",
+      "title": "Elon Musk’s Biggest Billionaire Fanboy Is Back And He Wants SpaceX And Tesla Merged"
+     }
+    ],
+    "expected": 13.53,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 18,
+    "score": 2.34,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "elon musk",
+    "voices": 17,
+    "z": 1.17
    }
   ],
   "semiconductor": [
    {
-    "baseline": 5,
+    "baseline": 0,
     "examples": [
      {
-      "source": "media",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+      "source": "hn",
+      "title": "Amazon Ergo 1.1T Moe Model Running on the 8x Nvidia GB10 Cluster"
      },
      {
-      "source": "media",
-      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+      "source": "hn",
+      "title": "Claude Max vs. Amazon Ergo pricing: when cheaper AI costs more"
      },
      {
-      "source": "media",
-      "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says"
+      "source": "hn",
+      "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec"
      }
     ],
-    "expected": 0.39,
+    "expected": 0.0,
     "field": "semiconductor",
-    "is_new": false,
+    "is_new": true,
     "rank": 1,
-    "recent": 7,
-    "score": 8.41,
+    "recent": 13,
+    "score": 13.0,
     "sources": [
-     "hn",
-     "media"
+     "hn"
     ],
-    "term": "chip smuggling",
-    "voices": 7,
-    "z": 5.61
+    "term": "amazon ergo",
+    "voices": 13,
+    "z": 13.0
    },
    {
     "baseline": 428,
@@ -1194,15 +1224,15 @@
     "field": "semiconductor",
     "is_new": false,
     "rank": 2,
-    "recent": 65,
-    "score": 8.12,
+    "recent": 76,
+    "score": 10.94,
     "sources": [
      "hn",
      "media"
     ],
     "term": "jensen huang",
-    "voices": 30,
-    "z": 5.42
+    "voices": 40,
+    "z": 7.29
    },
    {
     "baseline": 0,
@@ -1224,15 +1254,45 @@
     "field": "semiconductor",
     "is_new": true,
     "rank": 3,
-    "recent": 5,
-    "score": 7.5,
+    "recent": 6,
+    "score": 9.0,
     "sources": [
      "hn",
      "media"
     ],
     "term": "nvidia delays",
-    "voices": 4,
-    "z": 5.0
+    "voices": 5,
+    "z": 6.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+     },
+     {
+      "source": "media",
+      "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 7,
+    "score": 8.41,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip smuggling",
+    "voices": 7,
+    "z": 5.61
    },
    {
     "baseline": 7,
@@ -1253,7 +1313,7 @@
     "expected": 0.54,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 4,
+    "rank": 5,
     "recent": 6,
     "score": 6.58,
     "sources": [
@@ -1283,16 +1343,76 @@
     "expected": 7.47,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 5,
-    "recent": 19,
-    "score": 5.95,
+    "rank": 6,
+    "recent": 20,
+    "score": 6.46,
     "sources": [
      "hn",
      "media"
     ],
     "term": "nvidia ceo",
-    "voices": 12,
-    "z": 3.96
+    "voices": 13,
+    "z": 4.31
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia CEO statement ahead of congressional testimony"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang’s Congressional Testimony Dominates Busy Week"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang's congressional testimony on Nvidia, China and AI chip exports"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "congressional testimony",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia finds 'material weaknesses' in controls over financial reporting"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 8,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "material weaknesses",
+    "voices": 3,
+    "z": 4.0
    },
    {
     "baseline": 8,
@@ -1313,7 +1433,7 @@
     "expected": 0.62,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 9,
     "recent": 5,
     "score": 5.16,
     "sources": [
@@ -1343,7 +1463,7 @@
     "expected": 0.31,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 7,
+    "rank": 10,
     "recent": 4,
     "score": 4.83,
     "sources": [
@@ -1373,7 +1493,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 8,
+    "rank": 11,
     "recent": 5,
     "score": 4.56,
     "sources": [
@@ -1383,36 +1503,6 @@
     "term": "huang says",
     "voices": 5,
     "z": 3.04
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia CEO statement ahead of congressional testimony"
-     },
-     {
-      "source": "media",
-      "title": "Jensen Huang’s Congressional Testimony Dominates Busy Week"
-     },
-     {
-      "source": "hn",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
-     }
-    ],
-    "expected": 0.0,
-    "field": "semiconductor",
-    "is_new": true,
-    "rank": 9,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "congressional testimony",
-    "voices": 3,
-    "z": 3.0
    },
    {
     "baseline": 6,
@@ -1433,7 +1523,7 @@
     "expected": 0.47,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 12,
     "recent": 4,
     "score": 4.38,
     "sources": [
@@ -1463,7 +1553,7 @@
     "expected": 0.08,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 11,
+    "rank": 13,
     "recent": 3,
     "score": 4.22,
     "sources": [
@@ -1493,7 +1583,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 12,
+    "rank": 14,
     "recent": 4,
     "score": 4.0,
     "sources": [
@@ -1522,7 +1612,7 @@
     "expected": 0.16,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 13,
+    "rank": 15,
     "recent": 3,
     "score": 3.97,
     "sources": [
@@ -1532,66 +1622,6 @@
     "term": "memory bandwidth",
     "voices": 3,
     "z": 2.65
-   },
-   {
-    "baseline": 27,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia CFO: Export Controls Won’t Affect Revenue Growth Projection"
-     },
-     {
-      "source": "media",
-      "title": "China Imposes Export Controls on Advanced Robots"
-     },
-     {
-      "source": "media",
-      "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs"
-     }
-    ],
-    "expected": 2.1,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 14,
-    "recent": 6,
-    "score": 3.32,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "export controls",
-    "voices": 5,
-    "z": 2.22
-   },
-   {
-    "baseline": 45,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Huang defends China chip strategy, denies national security violations"
-     },
-     {
-      "source": "media",
-      "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs"
-     },
-     {
-      "source": "hn",
-      "title": "Moolenaar: Nvidia's Top Lawyer Deepens National Security Concerns"
-     }
-    ],
-    "expected": 3.5,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 15,
-    "recent": 8,
-    "score": 3.18,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "national security",
-    "voices": 8,
-    "z": 2.12
    }
   ]
  },

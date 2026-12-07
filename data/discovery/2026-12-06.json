@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-06",
  "docs_baseline": 113792,
- "docs_recent": 9746,
+ "docs_recent": 10437,
  "fields": {
   "ai": [
    {
@@ -19,22 +19,22 @@
      },
      {
       "source": "hn",
-      "title": "Post-quantum cryptography TLS adoption"
+      "title": "SSH has moved to post-quantum cryptography. JWT mostly has not"
      }
     ],
     "expected": 0.93,
     "field": "ai",
     "is_new": false,
     "rank": 1,
-    "recent": 39,
-    "score": 41.07,
+    "recent": 40,
+    "score": 42.14,
     "sources": [
      "hn",
      "media"
     ],
     "term": "post-quantum cryptography",
-    "voices": 37,
-    "z": 27.38
+    "voices": 38,
+    "z": 28.1
    },
    {
     "baseline": 0,
@@ -101,29 +101,29 @@
     "examples": [
      {
       "source": "hn",
+      "title": "PqSniff – Evaluated Post Quantum connection share across my home network"
+     },
+     {
+      "source": "hn",
       "title": "Post Quantum Security Transition with DSPy and GEPA"
      },
      {
       "source": "hn",
       "title": "A Post Quantum Cryptographic Overlay Network"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Free Post Quantum Verification Check"
      }
     ],
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
     "rank": 4,
-    "recent": 12,
-    "score": 11.02,
+    "recent": 13,
+    "score": 11.95,
     "sources": [
      "hn"
     ],
     "term": "post quantum",
-    "voices": 12,
-    "z": 11.02
+    "voices": 13,
+    "z": 11.95
    },
    {
     "baseline": 2,
@@ -156,6 +156,36 @@
     "z": 6.37
    },
    {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple Loop: iPhone 18 Release Date, iPhone Duo Shortages, Apple’s Christmas Tree Contest"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Decorate My Tree Online – Zero-login Christmas tree locked until Dec 25"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Site Christmas Tree – Add a Christmas tree to your website"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 6,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "christmas tree",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
     "baseline": 7,
     "examples": [
      {
@@ -174,7 +204,7 @@
     "expected": 0.54,
     "field": "ai",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 8,
     "score": 9.0,
     "sources": [
@@ -184,6 +214,35 @@
     "term": "muse charm",
     "voices": 8,
     "z": 6.0
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "How fast can you break an elliptic curve?"
+     },
+     {
+      "source": "hn",
+      "title": "No Fire Yet, but Plenty of Smoke Around NIST's P-256 Elliptic Curve"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 11,
+    "score": 8.41,
+    "sources": [
+     "hn"
+    ],
+    "term": "elliptic curve",
+    "voices": 11,
+    "z": 8.41
    },
    {
     "baseline": 7,
@@ -204,7 +263,7 @@
     "expected": 0.54,
     "field": "ai",
     "is_new": false,
-    "rank": 7,
+    "rank": 9,
     "recent": 7,
     "score": 7.79,
     "sources": [
@@ -234,7 +293,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 8,
+    "rank": 10,
     "recent": 6,
     "score": 7.79,
     "sources": [
@@ -264,7 +323,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 9,
+    "rank": 11,
     "recent": 8,
     "score": 7.63,
     "sources": [
@@ -293,7 +352,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 10,
+    "rank": 12,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -323,7 +382,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 11,
+    "rank": 13,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -331,36 +390,6 @@
      "media"
     ],
     "term": "anthropic delays",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Apple Loop: iPhone 18 Release Date, iPhone Duo Shortages, Apple’s Christmas Tree Contest"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Site Christmas Tree – Add a Christmas tree to your website"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Fishoid has an underwater Christmas tree to decorate and Advent games"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 12,
-    "recent": 5,
-    "score": 7.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "christmas tree",
     "voices": 5,
     "z": 5.0
    },
@@ -383,7 +412,7 @@
     "expected": 0.31,
     "field": "ai",
     "is_new": false,
-    "rank": 13,
+    "rank": 14,
     "recent": 6,
     "score": 7.45,
     "sources": [
@@ -395,64 +424,35 @@
     "z": 4.97
    },
    {
-    "baseline": 188,
+    "baseline": 170,
     "examples": [
      {
       "source": "media",
-      "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
+      "title": "From Large Language Model To Large Liability Model?"
      },
      {
-      "source": "arxiv",
-      "title": "A Pareto Front of Control Targets for the Learning Dynamics of Recurrent Neural Networks"
+      "source": "hn",
+      "title": "RubyLLM – one Ruby API for every language model"
      },
      {
-      "source": "arxiv",
-      "title": "Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes"
+      "source": "hn",
+      "title": "Multi-large language model systems exhibit robust semantic collapse"
      }
     ],
-    "expected": 14.62,
+    "expected": 13.22,
     "field": "ai",
     "is_new": false,
-    "rank": 14,
-    "recent": 29,
-    "score": 7.28,
+    "rank": 15,
+    "recent": 27,
+    "score": 7.31,
     "sources": [
      "arxiv",
      "hn",
      "media"
     ],
-    "term": "neural networks",
-    "voices": 29,
-    "z": 3.64
-   },
-   {
-    "baseline": 7,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "No Fire Yet, but Plenty of Smoke Around NIST's P-256 Elliptic Curve"
-     },
-     {
-      "source": "hn",
-      "title": "Elliptic Curve Keys Can Be Broken with Less Than $25M of Compute – CEO"
-     },
-     {
-      "source": "hn",
-      "title": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem"
-     }
-    ],
-    "expected": 0.54,
-    "field": "ai",
-    "is_new": false,
-    "rank": 15,
-    "recent": 9,
-    "score": 6.8,
-    "sources": [
-     "hn"
-    ],
-    "term": "elliptic curve",
-    "voices": 9,
-    "z": 6.8
+    "term": "language model",
+    "voices": 27,
+    "z": 3.65
    }
   ],
   "other": [
@@ -914,26 +914,26 @@
      },
      {
       "source": "hn",
-      "title": "A Radio Licence for a Million Space Data Centers"
+      "title": "Space Data Centers – Environmental impact of 77,000 starship launches"
      },
      {
       "source": "hn",
-      "title": "Nvidia debuts supercomputer for space data centers amid scrutiny of CEO"
+      "title": "A Radio Licence for a Million Space Data Centers"
      }
     ],
     "expected": 0.39,
     "field": "power",
     "is_new": false,
     "rank": 1,
-    "recent": 4,
-    "score": 4.6,
+    "recent": 5,
+    "score": 5.87,
     "sources": [
      "hn",
      "media"
     ],
     "term": "space data centers",
-    "voices": 4,
-    "z": 3.06
+    "voices": 5,
+    "z": 3.91
    },
    {
     "baseline": 20,
@@ -1194,15 +1194,15 @@
     "field": "semiconductor",
     "is_new": false,
     "rank": 2,
-    "recent": 76,
-    "score": 10.84,
+    "recent": 80,
+    "score": 11.87,
     "sources": [
      "hn",
      "media"
     ],
     "term": "jensen huang",
-    "voices": 40,
-    "z": 7.23
+    "voices": 41,
+    "z": 7.91
    },
    {
     "baseline": 0,
@@ -1224,15 +1224,15 @@
     "field": "semiconductor",
     "is_new": true,
     "rank": 3,
-    "recent": 6,
-    "score": 9.0,
+    "recent": 7,
+    "score": 10.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "nvidia delays",
-    "voices": 5,
-    "z": 6.0
+    "voices": 6,
+    "z": 7.0
    },
    {
     "baseline": 5,
@@ -1265,6 +1265,36 @@
     "z": 5.61
    },
    {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 5,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang senate",
+    "voices": 4,
+    "z": 5.0
+   },
+   {
     "baseline": 96,
     "examples": [
      {
@@ -1283,7 +1313,7 @@
     "expected": 7.47,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 21,
     "score": 6.98,
     "sources": [
@@ -1313,7 +1343,7 @@
     "expected": 0.54,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 6,
     "score": 6.58,
     "sources": [
@@ -1323,6 +1353,36 @@
     "term": "gpu kernels",
     "voices": 4,
     "z": 4.39
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "media",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+     },
+     {
+      "source": "media",
+      "title": "Huang defends China chip strategy, denies national security violations"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "china chip",
+    "voices": 4,
+    "z": 4.09
    },
    {
     "baseline": 0,
@@ -1343,7 +1403,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 7,
+    "rank": 9,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -1373,7 +1433,7 @@
     "expected": 3.19,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 8,
+    "rank": 10,
     "recent": 9,
     "score": 5.68,
     "sources": [
@@ -1384,6 +1444,36 @@
     "term": "need to know",
     "voices": 8,
     "z": 2.84
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Kernel Optimization in Pictures"
+     },
+     {
+      "source": "hn",
+      "title": "Advent of Kernel Optimization: What Loop Unrolling and Inlining Cost on a GPU"
+     },
+     {
+      "source": "hn",
+      "title": "Advent of Kernel Optimization: Signed vs. Unsigned Loop Counters"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 5,
+    "score": 5.61,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "kernel optimization",
+    "voices": 3,
+    "z": 3.74
    },
    {
     "baseline": 8,
@@ -1404,7 +1494,7 @@
     "expected": 0.62,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 9,
+    "rank": 12,
     "recent": 5,
     "score": 5.16,
     "sources": [
@@ -1414,36 +1504,6 @@
     "term": "nvidia huang",
     "voices": 4,
     "z": 3.44
-   },
-   {
-    "baseline": 4,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
-     },
-     {
-      "source": "media",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
-     },
-     {
-      "source": "media",
-      "title": "Huang defends China chip strategy, denies national security violations"
-     }
-    ],
-    "expected": 0.31,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 10,
-    "recent": 4,
-    "score": 4.83,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "china chip",
-    "voices": 3,
-    "z": 3.22
    },
    {
     "baseline": 11,
@@ -1464,7 +1524,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 11,
+    "rank": 13,
     "recent": 5,
     "score": 4.56,
     "sources": [
@@ -1476,123 +1536,64 @@
     "z": 3.04
    },
    {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
+     },
+     {
+      "source": "hn",
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities"
+     },
+     {
+      "source": "hn",
+      "title": "Wall Street's Biggest Stock Markets Introduce Round-the-Clock Trading"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "round-the-clock trading",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
     "baseline": 6,
     "examples": [
      {
       "source": "media",
-      "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral"
-     },
-     {
-      "source": "media",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia"
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
      },
      {
       "source": "hn",
-      "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials"
+      "title": "Trump Initially Demanded 50% of Nvidia's China Chip Sales, CEO Says"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang's congressional testimony on Nvidia, China and AI chip exports"
      }
     ],
     "expected": 0.47,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 12,
+    "rank": 15,
     "recent": 4,
     "score": 4.38,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "says nvidia",
+    "term": "nvidia china",
     "voices": 4,
     "z": 2.92
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia’s Top Lawyer Has His Day in Washington"
-     },
-     {
-      "source": "hn",
-      "title": "Moolenaar: Nvidia's Top Lawyer Deepens National Security Concerns"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia's Top Lawyer Confirms Trump Put Our National Security for Sale"
-     }
-    ],
-    "expected": 0.08,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 13,
-    "recent": 3,
-    "score": 4.22,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia top lawyer",
-    "voices": 3,
-    "z": 2.81
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia CEO statement ahead of congressional testimony"
-     },
-     {
-      "source": "hn",
-      "title": "Jensen Huang's congressional testimony on Nvidia, China and AI chip exports"
-     },
-     {
-      "source": "hn",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
-     }
-    ],
-    "expected": 0.08,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 14,
-    "recent": 3,
-    "score": 4.22,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "congressional testimony",
-    "voices": 3,
-    "z": 2.81
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China"
-     },
-     {
-      "source": "hn",
-      "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials"
-     },
-     {
-      "source": "hn",
-      "title": "Meeks: Mr. Huang now agrees that some Nvidia chips had been diverted to China"
-     }
-    ],
-    "expected": 0.0,
-    "field": "semiconductor",
-    "is_new": true,
-    "rank": 15,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "diverted to china",
-    "voices": 4,
-    "z": 4.0
    }
   ]
  },

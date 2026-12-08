@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-07",
  "docs_baseline": 113945,
- "docs_recent": 8900,
+ "docs_recent": 10425,
  "fields": {
   "ai": [
    {
@@ -26,19 +26,23 @@
     "field": "ai",
     "is_new": false,
     "rank": 1,
-    "recent": 40,
-    "score": 42.14,
+    "recent": 42,
+    "score": 44.3,
     "sources": [
      "hn",
      "media"
     ],
     "term": "post-quantum cryptography",
-    "voices": 37,
-    "z": 28.1
+    "voices": 39,
+    "z": 29.53
    },
    {
     "baseline": 0,
     "examples": [
+     {
+      "source": "hn",
+      "title": "An advent calendar your friends fill, one note per door"
+     },
      {
       "source": "hn",
       "title": "Show HN: FreeAdventWithFriends – A 24-door plain-text advent calendar, one link"
@@ -46,53 +50,167 @@
      {
       "source": "hn",
       "title": "The Science Works Advent Calendar"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Advent Calendar filled by your friends"
      }
     ],
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
     "rank": 2,
-    "recent": 19,
-    "score": 19.0,
+    "recent": 20,
+    "score": 20.0,
     "sources": [
      "hn"
     ],
     "term": "advent calendar",
-    "voices": 19,
-    "z": 19.0
+    "voices": 20,
+    "z": 20.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Amazon Ergo 1.1T Moe Model Running on the 8x Nvidia GB10 Cluster – ServeTheHome"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon Ergo 1.1T MoE at 26.09 tok/s on 1x 96GB RTX PRO 6000 Blackwell"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon Ergo vs. Claude: A Code Review Benchmark"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 3,
+    "recent": 15,
+    "score": 15.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "amazon ergo",
+    "voices": 14,
+    "z": 15.0
    },
    {
     "baseline": 3,
     "examples": [
      {
       "source": "hn",
-      "title": "PqSniff – Evaluated Post Quantum connection share across my home network"
+      "title": "SSH and Post Quantum Cryptography"
      },
      {
       "source": "hn",
-      "title": "Post Quantum Security Transition with DSPy and GEPA"
+      "title": "Post‑Quantum Cryptography 101"
      },
      {
       "source": "hn",
-      "title": "A Post Quantum Cryptographic Overlay Network"
+      "title": "Post Quantum Security with DSPy and GEPA"
      }
     ],
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
-    "recent": 12,
-    "score": 10.6,
+    "rank": 4,
+    "recent": 13,
+    "score": 11.5,
     "sources": [
      "hn"
     ],
     "term": "post quantum",
-    "voices": 12,
-    "z": 10.6
+    "voices": 13,
+    "z": 11.5
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm"
+     },
+     {
+      "source": "hn",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29"
+     },
+     {
+      "source": "hn",
+      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 13,
+    "score": 10.02,
+    "sources": [
+     "hn"
+    ],
+    "term": "elliptic curve",
+    "voices": 13,
+    "z": 10.02
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Joint Statement: Loss of U.S. Measles Elimination Status"
+     },
+     {
+      "source": "hn",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 9,
+    "score": 9.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "joint statement",
+    "voices": 9,
+    "z": 6.37
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Recovering the missing $γ$ Doradus stars in $\\textit{Gaia}$ Data Release 4"
+     },
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4 Exoplanets"
+     },
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4: 2.8B sources from 66 months of observations"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 7,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "gaia data release",
+    "voices": 5,
+    "z": 6.0
    },
    {
     "baseline": 0,
@@ -113,7 +231,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 4,
+    "rank": 8,
     "recent": 6,
     "score": 9.0,
     "sources": [
@@ -143,7 +261,7 @@
     "expected": 0.54,
     "field": "ai",
     "is_new": false,
-    "rank": 5,
+    "rank": 9,
     "recent": 8,
     "score": 9.0,
     "sources": [
@@ -153,65 +271,6 @@
     "term": "muse charm",
     "voices": 8,
     "z": 6.0
-   },
-   {
-    "baseline": 7,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography"
-     },
-     {
-      "source": "hn",
-      "title": "How fast can you break an elliptic curve?"
-     },
-     {
-      "source": "hn",
-      "title": "No Fire Yet, but Plenty of Smoke Around NIST's P-256 Elliptic Curve"
-     }
-    ],
-    "expected": 0.54,
-    "field": "ai",
-    "is_new": false,
-    "rank": 6,
-    "recent": 11,
-    "score": 8.41,
-    "sources": [
-     "hn"
-    ],
-    "term": "elliptic curve",
-    "voices": 11,
-    "z": 8.41
-   },
-   {
-    "baseline": 9,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography"
-     },
-     {
-      "source": "hn",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-     },
-     {
-      "source": "hn",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
-     }
-    ],
-    "expected": 0.7,
-    "field": "ai",
-    "is_new": false,
-    "rank": 7,
-    "recent": 8,
-    "score": 8.4,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "joint statement",
-    "voices": 8,
-    "z": 5.6
    },
    {
     "baseline": 3,
@@ -232,7 +291,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 8,
+    "rank": 10,
     "recent": 6,
     "score": 7.79,
     "sources": [
@@ -262,7 +321,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 9,
+    "rank": 11,
     "recent": 8,
     "score": 7.63,
     "sources": [
@@ -273,36 +332,6 @@
     "z": 7.63
    },
    {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Gaia Data Release 4 Exoplanets"
-     },
-     {
-      "source": "hn",
-      "title": "Gaia Data Release 4: 2.8B sources from 66 months of observations"
-     },
-     {
-      "source": "hn",
-      "title": "Gaia Data Release 4 the Milky Way"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 10,
-    "recent": 5,
-    "score": 7.5,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "gaia data release",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
     "baseline": 52,
     "examples": [
      {
@@ -310,28 +339,58 @@
       "title": "Speculative Decoding In AI Chips"
      },
      {
-      "source": "hn",
-      "title": "A100 vLLM speculative decoding runs: highest acceptance was slowest"
+      "source": "arxiv",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers"
      },
      {
-      "source": "arxiv",
-      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding"
+      "source": "hn",
+      "title": "A100 vLLM speculative decoding runs: highest acceptance was slowest"
      }
     ],
     "expected": 4.04,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
-    "recent": 11,
-    "score": 6.19,
+    "rank": 12,
+    "recent": 12,
+    "score": 7.08,
     "sources": [
      "arxiv",
      "hn",
      "media"
     ],
     "term": "speculative decoding",
-    "voices": 11,
-    "z": 3.1
+    "voices": 12,
+    "z": 3.54
+   },
+   {
+    "baseline": 32,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+     },
+     {
+      "source": "media",
+      "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers"
+     }
+    ],
+    "expected": 2.49,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 10,
+    "score": 6.03,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai and anthropic",
+    "voices": 9,
+    "z": 4.02
    },
    {
     "baseline": 0,
@@ -352,7 +411,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 12,
+    "rank": 14,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -382,7 +441,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 13,
+    "rank": 15,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -392,65 +451,6 @@
     "term": "says customer data",
     "voices": 4,
     "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack"
-     },
-     {
-      "source": "media",
-      "title": "DoorDash says AI-powered attack exposed user contact information"
-     },
-     {
-      "source": "hn",
-      "title": "DoorDash says customer data exposed in AI-assisted breach"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 14,
-    "recent": 4,
-    "score": 6.0,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "doordash says",
-    "voices": 4,
-    "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Forge v2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4"
-     },
-     {
-      "source": "hn",
-      "title": "Minimax M4 Benchmarks on Artificial Analysis"
-     },
-     {
-      "source": "hn",
-      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 15,
-    "recent": 6,
-    "score": 6.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "minimax m4",
-    "voices": 6,
-    "z": 6.0
    }
   ],
   "other": [
@@ -474,15 +474,15 @@
     "field": "other",
     "is_new": false,
     "rank": 1,
-    "recent": 39,
-    "score": 43.0,
+    "recent": 40,
+    "score": 44.12,
     "sources": [
      "hn",
      "media"
     ],
     "term": "warren buffett",
-    "voices": 32,
-    "z": 28.67
+    "voices": 33,
+    "z": 29.42
    },
    {
     "baseline": 0,
@@ -515,6 +515,36 @@
     "z": 11.0
    },
    {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX and Tesla Call Off Merger Talks"
+     },
+     {
+      "source": "media",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 3,
+    "recent": 10,
+    "score": 13.74,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "merger talks",
+    "voices": 9,
+    "z": 9.16
+   },
+   {
     "baseline": 1,
     "examples": [
      {
@@ -533,27 +563,57 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 3,
-    "recent": 7,
-    "score": 10.0,
+    "rank": 4,
+    "recent": 8,
+    "score": 11.45,
     "sources": [
      "hn",
      "media"
     ],
     "term": "spotify wrapped",
-    "voices": 4,
-    "z": 6.67
+    "voices": 5,
+    "z": 7.63
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla and SpaceX give up on their mega merger"
+     },
+     {
+      "source": "media",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk's Tesla and SpaceX end merger talks"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 10,
+    "score": 11.04,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tesla and spacex",
+    "voices": 9,
+    "z": 7.36
    },
    {
     "baseline": 1,
     "examples": [
      {
       "source": "hn",
-      "title": "Show HN: I benchmarked Larust against Laravel Rust (~27x faster)"
+      "title": "Laravel Rust"
      },
      {
       "source": "hn",
-      "title": "Laravel Rust"
+      "title": "Show HN: I benchmarked Larust against Laravel Rust (~27x faster)"
      },
      {
       "source": "hn",
@@ -563,7 +623,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 4,
+    "rank": 6,
     "recent": 10,
     "score": 9.56,
     "sources": [
@@ -592,7 +652,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 5,
+    "rank": 7,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -622,7 +682,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 6,
+    "rank": 8,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -632,6 +692,66 @@
     "term": "space weapon",
     "voices": 5,
     "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off talks for history's biggest corporate merger"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 9,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex call",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tesla spacex",
+    "voices": 4,
+    "z": 4.74
    },
    {
     "baseline": 0,
@@ -652,7 +772,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 7,
+    "rank": 11,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -682,7 +802,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 12,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -712,7 +832,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 9,
+    "rank": 13,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -723,183 +843,64 @@
     "z": 6.0
    },
    {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Ford to end car production in Germany after nearly a century"
-     },
-     {
-      "source": "hn",
-      "title": "Ford to end German car production after nearly a century"
-     },
-     {
-      "source": "hn",
-      "title": "Ford stops German car production – Most expensive place to build a car"
-     }
-    ],
-    "expected": 0.08,
-    "field": "other",
-    "is_new": false,
-    "rank": 10,
-    "recent": 4,
-    "score": 5.67,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "car production",
-    "voices": 4,
-    "z": 3.78
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "How A McDonald’s McRib Lab Test Fueled An Online Conspiracy Theory"
-     },
-     {
-      "source": "hn",
-      "title": "Your Cryptography Conspiracy Theory Is Wrong"
-     },
-     {
-      "source": "hn",
-      "title": "Conspiracy theory: rumor that MIT proved P=BQP"
-     }
-    ],
-    "expected": 0.08,
-    "field": "other",
-    "is_new": false,
-    "rank": 11,
-    "recent": 4,
-    "score": 5.67,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "conspiracy theory",
-    "voices": 3,
-    "z": 3.78
-   },
-   {
-    "baseline": 2,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed"
-     },
-     {
-      "source": "hn",
-      "title": "Jeff Dean on creating a new VCS"
-     },
-     {
-      "source": "hn",
-      "title": "Jeff Dean's startup raises $1.2B"
-     }
-    ],
-    "expected": 0.16,
-    "field": "other",
-    "is_new": false,
-    "rank": 12,
-    "recent": 4,
-    "score": 5.36,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "jeff dean",
-    "voices": 4,
-    "z": 3.58
-   },
-   {
-    "baseline": 2,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
-     },
-     {
-      "source": "media",
-      "title": "SpaceX and Tesla Call Off Merger Talks"
-     },
-     {
-      "source": "media",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks"
-     }
-    ],
-    "expected": 0.16,
-    "field": "other",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 5.36,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "merger talks",
-    "voices": 4,
-    "z": 3.58
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump"
-     },
-     {
-      "source": "media",
-      "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite"
-     },
-     {
-      "source": "hn",
-      "title": "Pomp and symbolism mark Kim Jong Un's first state visit to China"
-     }
-    ],
-    "expected": 0.23,
-    "field": "other",
-    "is_new": false,
-    "rank": 14,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "kim jong un",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
     "baseline": 0,
     "examples": [
      {
-      "source": "hn",
-      "title": "Show HN: Laravel-go-tenancy – Configurable multitenancy for Laravel Go"
+      "source": "media",
+      "title": "The New York Times is acquiring Letterboxd for $330M"
      },
      {
       "source": "hn",
-      "title": "Comparing Laravel Go and Arkoren"
+      "title": "New York Times agrees to acquire film platform Letterboxd for $330M"
      },
      {
       "source": "hn",
-      "title": "Laravel Go"
+      "title": "New York Times to Buy Letterboxd for $330M"
      }
     ],
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 15,
-    "recent": 5,
-    "score": 5.0,
+    "rank": 14,
+    "recent": 4,
+    "score": 6.0,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "laravel go",
-    "voices": 5,
-    "z": 5.0
+    "term": "letterboxd for 330m",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "NASA’s New Space Telescope Just Showed Us What Hubble Couldn’t"
+     },
+     {
+      "source": "media",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "First Images from NASA's Roman Space Telescope"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 6,
+    "score": 5.88,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "space telescope",
+    "voices": 6,
+    "z": 3.92
    }
   ],
   "power": [
@@ -912,26 +913,26 @@
      },
      {
       "source": "hn",
-      "title": "Space Data Centers – Environmental impact of 77,000 starship launches"
+      "title": "Why space data centers can't fuel the AI boom"
      },
      {
       "source": "hn",
-      "title": "A Radio Licence for a Million Space Data Centers"
+      "title": "Space Data Centers – Environmental impact of 77,000 starship launches"
      }
     ],
     "expected": 0.47,
     "field": "power",
     "is_new": false,
     "rank": 1,
-    "recent": 4,
-    "score": 4.38,
+    "recent": 5,
+    "score": 5.61,
     "sources": [
      "hn",
      "media"
     ],
     "term": "space data centers",
-    "voices": 4,
-    "z": 2.92
+    "voices": 5,
+    "z": 3.74
    },
    {
     "baseline": 20,
@@ -995,6 +996,36 @@
     "z": 2.35
    },
    {
+    "baseline": 18,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Doomsday Digital Twin"
+     },
+     {
+      "source": "arxiv",
+      "title": "Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems"
+     },
+     {
+      "source": "arxiv",
+      "title": "Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing"
+     }
+    ],
+    "expected": 1.4,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 3.49,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "digital twin",
+    "voices": 5,
+    "z": 2.32
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -1013,7 +1044,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 4,
+    "rank": 5,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1022,6 +1053,37 @@
     "term": "floating data center",
     "voices": 3,
     "z": 3.0
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "What the permitting reform bill could do for renewable energy"
+     },
+     {
+      "source": "arxiv",
+      "title": "Impact of Renewable Energy Penetration on Data Center Reliability: A Coupled Electrical and Thermal Simulation Framework"
+     },
+     {
+      "source": "hn",
+      "title": "What if excess renewable energy could power new industrial processes?"
+     }
+    ],
+    "expected": 0.93,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 3,
+    "score": 2.97,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "renewable energy",
+    "voices": 3,
+    "z": 1.49
    },
    {
     "baseline": 7,
@@ -1042,7 +1104,7 @@
     "expected": 0.54,
     "field": "power",
     "is_new": false,
-    "rank": 5,
+    "rank": 7,
     "recent": 3,
     "score": 2.96,
     "sources": [
@@ -1072,7 +1134,7 @@
     "expected": 0.08,
     "field": "power",
     "is_new": false,
-    "rank": 6,
+    "rank": 8,
     "recent": 3,
     "score": 2.81,
     "sources": [
@@ -1081,6 +1143,125 @@
     "term": "russian nuclear",
     "voices": 3,
     "z": 2.81
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors"
+     },
+     {
+      "source": "hn",
+      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Look – Minimalistic CSS Framework"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 3,
+    "score": 2.65,
+    "sources": [
+     "hn"
+    ],
+    "term": "css framework",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Robust MPC Design for Uncertain Systems: A Game Theory Approach"
+     },
+     {
+      "source": "hn",
+      "title": "A game theory advent calendar as an alternative to the advent of slop"
+     },
+     {
+      "source": "hn",
+      "title": "The Game Theory of We're Doomed"
+     }
+    ],
+    "expected": 0.78,
+    "field": "power",
+    "is_new": false,
+    "rank": 10,
+    "recent": 3,
+    "score": 2.5,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "game theory",
+    "voices": 3,
+    "z": 1.67
+   },
+   {
+    "baseline": 21,
+    "examples": [
+     {
+      "source": "media",
+      "title": "ISO-NE aims at market reforms that enable power plant investment"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years"
+     },
+     {
+      "source": "hn",
+      "title": "Why an AI data centre builds its own power plant first"
+     }
+    ],
+    "expected": 1.63,
+    "field": "power",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 2.19,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power plant",
+    "voices": 4,
+    "z": 1.46
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Data Center Power Systems Become A Cybersecurity Battleground"
+     },
+     {
+      "source": "arxiv",
+      "title": "VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems"
+     },
+     {
+      "source": "arxiv",
+      "title": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration"
+     }
+    ],
+    "expected": 1.01,
+    "field": "power",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 2.1,
+    "sources": [
+     "arxiv",
+     "media"
+    ],
+    "term": "power systems",
+    "voices": 3,
+    "z": 1.4
    }
   ],
   "semiconductor": [
@@ -1088,30 +1269,31 @@
     "baseline": 0,
     "examples": [
      {
-      "source": "hn",
-      "title": "Amazon Ergo 1.1T Moe Model Running on the 8x Nvidia GB10 Cluster"
+      "source": "media",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
      },
      {
-      "source": "hn",
-      "title": "Claude Max vs. Amazon Ergo pricing: when cheaper AI costs more"
+      "source": "media",
+      "title": "Jensen Huang’s testimony does not compute"
      },
      {
-      "source": "hn",
-      "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec"
+      "source": "media",
+      "title": "Jensen Huang’s Testimony Was A Disaster For Nvidia. What’s Next?"
      }
     ],
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
     "rank": 1,
-    "recent": 13,
-    "score": 13.0,
+    "recent": 8,
+    "score": 12.0,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "amazon ergo",
-    "voices": 13,
-    "z": 13.0
+    "term": "huang testimony",
+    "voices": 8,
+    "z": 8.0
    },
    {
     "baseline": 0,
@@ -1144,36 +1326,6 @@
     "z": 7.0
    },
    {
-    "baseline": 437,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Jensen Huang’s Case Signals A Global Race For AI Sovereignty"
-     },
-     {
-      "source": "media",
-      "title": "Jensen Huang in the Hot Seat"
-     },
-     {
-      "source": "media",
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing"
-     }
-    ],
-    "expected": 33.99,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 3,
-    "recent": 73,
-    "score": 9.89,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "jensen huang",
-    "voices": 37,
-    "z": 6.6
-   },
-   {
     "baseline": 5,
     "examples": [
      {
@@ -1192,7 +1344,7 @@
     "expected": 0.39,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 4,
+    "rank": 3,
     "recent": 7,
     "score": 8.41,
     "sources": [
@@ -1202,6 +1354,36 @@
     "term": "chip smuggling",
     "voices": 7,
     "z": 5.61
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 8.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "senate hearing",
+    "voices": 6,
+    "z": 5.44
    },
    {
     "baseline": 0,
@@ -1253,15 +1435,44 @@
     "field": "semiconductor",
     "is_new": false,
     "rank": 6,
-    "recent": 21,
-    "score": 6.98,
+    "recent": 22,
+    "score": 7.49,
     "sources": [
      "hn",
      "media"
     ],
     "term": "nvidia ceo",
     "voices": 14,
-    "z": 4.65
+    "z": 4.99
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs"
+     },
+     {
+      "source": "hn",
+      "title": "Forge v2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4"
+     },
+     {
+      "source": "hn",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "minimax m4",
+    "voices": 7,
+    "z": 7.0
    },
    {
     "baseline": 7,
@@ -1282,7 +1493,7 @@
     "expected": 0.54,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 6,
     "score": 6.58,
     "sources": [
@@ -1292,6 +1503,66 @@
     "term": "gpu kernels",
     "voices": 4,
     "z": 4.39
+   },
+   {
+    "baseline": 32,
+    "examples": [
+     {
+      "source": "media",
+      "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports"
+     },
+     {
+      "source": "media",
+      "title": "Alice Huang Asked Nvidia CEO for Government Relations Job, Lawmaker Says"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information"
+     }
+    ],
+    "expected": 2.49,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 10,
+    "score": 6.03,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "alice huang",
+    "voices": 9,
+    "z": 4.02
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "media",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+     },
+     {
+      "source": "hn",
+      "title": "Trump demanded 50% cut of Nvidia China chip sales"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 10,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "china chip sales",
+    "voices": 4,
+    "z": 4.0
    },
    {
     "baseline": 0,
@@ -1312,7 +1583,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 8,
+    "rank": 11,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -1322,6 +1593,66 @@
     "term": "material weaknesses",
     "voices": 3,
     "z": 4.0
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "media",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 6,
+    "score": 5.66,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang says",
+    "voices": 6,
+    "z": 3.78
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "hn",
+      "title": "Trump demanded 50% cut of Nvidia China chip sales"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Initially Demanded 50% of Nvidia's China Chip Sales, CEO Says"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 5,
+    "score": 5.61,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia china",
+    "voices": 5,
+    "z": 3.74
    },
    {
     "baseline": 8,
@@ -1342,7 +1673,7 @@
     "expected": 0.62,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 9,
+    "rank": 14,
     "recent": 5,
     "score": 5.16,
     "sources": [
@@ -1354,184 +1685,34 @@
     "z": 3.44
    },
    {
-    "baseline": 5,
+    "baseline": 17,
     "examples": [
      {
       "source": "media",
-      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+      "title": "CIA Director Flags China Risks in Nvidia Scandal"
      },
-     {
-      "source": "media",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
-     },
-     {
-      "source": "media",
-      "title": "Huang defends China chip strategy, denies national security violations"
-     }
-    ],
-    "expected": 0.39,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 10,
-    "recent": 4,
-    "score": 4.6,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "china chip",
-    "voices": 3,
-    "z": 3.06
-   },
-   {
-    "baseline": 11,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
-     },
-     {
-      "source": "media",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling"
-     }
-    ],
-    "expected": 0.86,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 11,
-    "recent": 5,
-    "score": 4.56,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "huang says",
-    "voices": 5,
-    "z": 3.04
-   },
-   {
-    "baseline": 0,
-    "examples": [
      {
       "source": "media",
       "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
      },
      {
-      "source": "hn",
-      "title": "Round-the-clock trading looms, bringing headaches and opportunities"
-     },
-     {
-      "source": "hn",
-      "title": "Wall Street's Biggest Stock Markets Introduce Round-the-Clock Trading"
-     }
-    ],
-    "expected": 0.0,
-    "field": "semiconductor",
-    "is_new": true,
-    "rank": 12,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "round-the-clock trading",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 6,
-    "examples": [
-     {
       "source": "media",
-      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
-     },
-     {
-      "source": "hn",
-      "title": "Trump Initially Demanded 50% of Nvidia's China Chip Sales, CEO Says"
-     },
-     {
-      "source": "hn",
-      "title": "Jensen Huang's congressional testimony on Nvidia, China and AI chip exports"
+      "title": "Opinion | The Key Question of the Nvidia Scandal"
      }
     ],
-    "expected": 0.47,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 4.38,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia china",
-    "voices": 4,
-    "z": 2.92
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia’s Top Lawyer Has His Day in Washington"
-     },
-     {
-      "source": "hn",
-      "title": "Moolenaar: Nvidia's Top Lawyer Deepens National Security Concerns"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia's Top Lawyer Confirms Trump Put Our National Security for Sale"
-     }
-    ],
-    "expected": 0.08,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 14,
-    "recent": 3,
-    "score": 4.22,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia top lawyer",
-    "voices": 3,
-    "z": 2.81
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia CEO statement ahead of congressional testimony"
-     },
-     {
-      "source": "hn",
-      "title": "Jensen Huang's congressional testimony on Nvidia, China and AI chip exports"
-     },
-     {
-      "source": "hn",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
-     }
-    ],
-    "expected": 0.08,
+    "expected": 1.32,
     "field": "semiconductor",
     "is_new": false,
     "rank": 15,
-    "recent": 3,
-    "score": 4.22,
+    "recent": 6,
+    "score": 4.6,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "congressional testimony",
-    "voices": 3,
-    "z": 2.81
+    "term": "nvidia scandal",
+    "voices": 5,
+    "z": 3.07
    }
   ]
  },

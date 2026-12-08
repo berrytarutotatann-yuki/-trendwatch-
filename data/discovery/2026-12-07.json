@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-07",
  "docs_baseline": 113945,
- "docs_recent": 10425,
+ "docs_recent": 10424,
  "fields": {
   "ai": [
    {
@@ -724,36 +724,6 @@
     "z": 5.0
    },
    {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
-     },
-     {
-      "source": "media",
-      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock"
-     },
-     {
-      "source": "media",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
-     }
-    ],
-    "expected": 0.08,
-    "field": "other",
-    "is_new": false,
-    "rank": 10,
-    "recent": 5,
-    "score": 7.11,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "tesla spacex",
-    "voices": 4,
-    "z": 4.74
-   },
-   {
     "baseline": 0,
     "examples": [
      {
@@ -772,7 +742,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 11,
+    "rank": 10,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -802,7 +772,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 12,
+    "rank": 11,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -832,7 +802,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 13,
+    "rank": 12,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -861,7 +831,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 14,
+    "rank": 13,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -891,7 +861,7 @@
     "expected": 0.78,
     "field": "other",
     "is_new": false,
-    "rank": 15,
+    "rank": 14,
     "recent": 6,
     "score": 5.88,
     "sources": [
@@ -901,6 +871,36 @@
     "term": "space telescope",
     "voices": 6,
     "z": 3.92
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ford to end car production in Germany after nearly a century"
+     },
+     {
+      "source": "hn",
+      "title": "Ford to end German car production after nearly a century"
+     },
+     {
+      "source": "hn",
+      "title": "Ford stops German car production – Most expensive place to build a car"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "car production",
+    "voices": 4,
+    "z": 3.78
    }
   ],
   "power": [

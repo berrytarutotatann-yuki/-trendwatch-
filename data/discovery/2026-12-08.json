@@ -2,8 +2,8 @@
  "baseline_days_available": 90,
  "baseline_days_wanted": 90,
  "date": "2026-12-08",
- "docs_baseline": 114529,
- "docs_recent": 10243,
+ "docs_baseline": 114528,
+ "docs_recent": 10251,
  "fields": {
   "ai": [
    {
@@ -911,19 +911,19 @@
      },
      {
       "source": "media",
-      "title": "Amazon expected to build UK data center, ITV News reports"
+      "title": "US data center builders lured by Midwest land and speed to power"
      },
      {
       "source": "media",
-      "title": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm"
+      "title": "Amazon expected to build UK data center, ITV News reports"
      }
     ],
     "expected": 27.3,
     "field": "power",
     "is_new": false,
     "rank": 1,
-    "recent": 37,
-    "score": 4.56,
+    "recent": 38,
+    "score": 5.03,
     "sources": [
      "arxiv",
      "hn",
@@ -932,7 +932,7 @@
     ],
     "term": "data center",
     "voices": 32,
-    "z": 1.82
+    "z": 2.01
    },
    {
     "baseline": 10,
@@ -1084,6 +1084,36 @@
     "z": 2.65
    },
    {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Carbon capture not financially viable without strict regulation, stakeholders say"
+     },
+     {
+      "source": "media",
+      "title": "Britain awards five carbon capture and storage licences"
+     },
+     {
+      "source": "hn",
+      "title": "Carbon capture project triggering earthquakes in Alberta, study finds"
+     }
+    ],
+    "expected": 0.86,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 3,
+    "score": 2.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "carbon capture",
+    "voices": 3,
+    "z": 1.57
+   },
+   {
     "baseline": 12,
     "examples": [
      {
@@ -1102,7 +1132,7 @@
     "expected": 0.93,
     "field": "power",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 3,
     "score": 2.23,
     "sources": [
@@ -1132,7 +1162,7 @@
     "expected": 1.63,
     "field": "power",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 4,
     "score": 2.19,
     "sources": [
@@ -1162,7 +1192,7 @@
     "expected": 1.63,
     "field": "power",
     "is_new": false,
-    "rank": 9,
+    "rank": 10,
     "recent": 4,
     "score": 2.19,
     "sources": [

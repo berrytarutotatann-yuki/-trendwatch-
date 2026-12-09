@@ -47,12 +47,6 @@
   "origin": "auto",
   "score_at_add": 16.5
  },
- "california sues openai": {
-  "added": "2026-11-17",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 12.0
- },
  "centers in space": {
   "added": "2026-11-26",
   "field": "power",
@@ -70,6 +64,12 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.22
+ },
+ "data center": {
+  "added": "2026-12-09",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.56
  },
  "energy storage": {
   "added": "2026-12-05",
@@ -94,12 +94,6 @@
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 23.87
- },
- "ground stop": {
-  "added": "2026-11-15",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 43.5
  },
  "huang exit": {
   "added": "2026-11-19",
@@ -142,6 +136,12 @@
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 10.5
+ },
+ "post quantum": {
+  "added": "2026-12-09",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 12.4
  },
  "post-quantum cryptography": {
   "added": "2026-12-04",

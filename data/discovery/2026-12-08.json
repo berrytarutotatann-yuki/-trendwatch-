@@ -1,0 +1,1630 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-08",
+ "docs_baseline": 114529,
+ "docs_recent": 10243,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 16,
+    "examples": [
+     {
+      "source": "media",
+      "title": "What Failed Post-Quantum Cryptography Algorithms Can Teach CISOs About Security"
+     },
+     {
+      "source": "media",
+      "title": "Post-Quantum Cryptography: What Finance Leaders Need To Know"
+     },
+     {
+      "source": "media",
+      "title": "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings"
+     }
+    ],
+    "expected": 1.24,
+    "field": "ai",
+    "is_new": false,
+    "rank": 1,
+    "recent": 39,
+    "score": 37.8,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "post-quantum cryptography",
+    "voices": 36,
+    "z": 25.2
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Pq-doctor, check a server from the inside for post quantum readiness"
+     },
+     {
+      "source": "hn",
+      "title": "SSH and Post Quantum Cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Post‑Quantum Cryptography 101"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 14,
+    "score": 12.4,
+    "sources": [
+     "hn"
+    ],
+    "term": "post quantum",
+    "voices": 14,
+    "z": 12.4
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm"
+     },
+     {
+      "source": "hn",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29"
+     },
+     {
+      "source": "hn",
+      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 13,
+    "score": 10.02,
+    "sources": [
+     "hn"
+    ],
+    "term": "elliptic curve",
+    "voices": 13,
+    "z": 10.02
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Joint Statement: Loss of U.S. Measles Elimination Status"
+     },
+     {
+      "source": "hn",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 9,
+    "score": 9.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "joint statement",
+    "voices": 9,
+    "z": 6.37
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Recovering the missing $γ$ Doradus stars in $\\textit{Gaia}$ Data Release 4"
+     },
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4 Exoplanets"
+     },
+     {
+      "source": "hn",
+      "title": "Gaia Data Release 4: 2.8B sources from 66 months of observations"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 5,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "gaia data release",
+    "voices": 5,
+    "z": 6.0
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "An advent calendar your friends fill, one note per door"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: FreeAdventWithFriends – A 24-door plain-text advent calendar, one link"
+     },
+     {
+      "source": "hn",
+      "title": "The Science Works Advent Calendar"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 12,
+    "score": 8.93,
+    "sources": [
+     "hn"
+    ],
+    "term": "advent calendar",
+    "voices": 12,
+    "z": 8.93
+   },
+   {
+    "baseline": 27,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+     },
+     {
+      "source": "media",
+      "title": "The New York Times is buying Letterboxd for $330 million"
+     },
+     {
+      "source": "media",
+      "title": "The New York Times is acquiring Letterboxd for $330M"
+     }
+    ],
+    "expected": 2.1,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 12,
+    "score": 8.43,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "york times",
+    "voices": 11,
+    "z": 5.62
+   },
+   {
+    "baseline": 37,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Why 2027 Could Be The Breakthrough Year For Quantum Computing"
+     },
+     {
+      "source": "media",
+      "title": "Why Qubit Count Isn't Enough: The Case For Distributed Quantum Computing"
+     },
+     {
+      "source": "media",
+      "title": "​Key Lessons Learned From Embarking On A Quantum Computing Journey"
+     }
+    ],
+    "expected": 2.88,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 11,
+    "score": 8.25,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "quantum computing",
+    "voices": 9,
+    "z": 4.12
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "OpenAI hasn't proved P=BQP"
+     },
+     {
+      "source": "hn",
+      "title": "P=BQP?"
+     },
+     {
+      "source": "hn",
+      "title": "Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 8,
+    "score": 7.63,
+    "sources": [
+     "hn"
+    ],
+    "term": "p bqp",
+    "voices": 8,
+    "z": 7.63
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "How good is Amazon Ergo 1.0 for knowledge work?"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon Ergo 1.1T Moe Model Running on the 8x Nvidia GB10 Cluster – ServeTheHome"
+     },
+     {
+      "source": "hn",
+      "title": "Amazon Ergo 1.1T MoE at 26.09 tok/s on 1x 96GB RTX PRO 6000 Blackwell"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 10,
+    "score": 7.61,
+    "sources": [
+     "hn"
+    ],
+    "term": "amazon ergo",
+    "voices": 9,
+    "z": 7.61
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic bans cryptography research using Claude"
+     },
+     {
+      "source": "hn",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cryptography research",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 1208,
+    "examples": [
+     {
+      "source": "media",
+      "title": "AI Agents Nearing Super-Forecaster Accuracy, Says Mauboussin"
+     },
+     {
+      "source": "media",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+     },
+     {
+      "source": "media",
+      "title": "LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors"
+     }
+    ],
+    "expected": 93.96,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 125,
+    "score": 6.37,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "ai agents",
+    "voices": 117,
+    "z": 3.19
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction"
+     },
+     {
+      "source": "arxiv",
+      "title": "PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition"
+     },
+     {
+      "source": "arxiv",
+      "title": "Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning"
+     }
+    ],
+    "expected": 0.47,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 8,
+    "score": 6.22,
+    "sources": [
+     "arxiv"
+    ],
+    "term": "visual token",
+    "voices": 8,
+    "z": 6.22
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Australia's Woolworths says customer data sample published online after cyber attack"
+     },
+     {
+      "source": "media",
+      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "DoorDash says customer data exposed in AI-assisted breach"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 14,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "says customer data",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack"
+     },
+     {
+      "source": "media",
+      "title": "DoorDash says AI-powered attack exposed user contact information"
+     },
+     {
+      "source": "hn",
+      "title": "DoorDash says customer data exposed in AI-assisted breach"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 15,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "doordash says",
+    "voices": 4,
+    "z": 4.0
+   }
+  ],
+  "other": [
+   {
+    "baseline": 21,
+    "examples": [
+     {
+      "source": "media",
+      "title": "How Warren Buffett Forced a Rethink Within Japan’s Trading Houses"
+     },
+     {
+      "source": "media",
+      "title": "How Warren Buffett made philanthropy the billionaire endgame"
+     },
+     {
+      "source": "media",
+      "title": "Warren Buffett Dies at 96"
+     }
+    ],
+    "expected": 1.63,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 31,
+    "score": 27.15,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "warren buffett",
+    "voices": 26,
+    "z": 18.1
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX and Tesla Call Off Merger Talks"
+     },
+     {
+      "source": "media",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 10,
+    "score": 13.74,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "merger talks",
+    "voices": 9,
+    "z": 9.16
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats"
+     },
+     {
+      "source": "media",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
+     },
+     {
+      "source": "media",
+      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 3,
+    "recent": 8,
+    "score": 11.45,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spotify wrapped",
+    "voices": 5,
+    "z": 7.63
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla and SpaceX give up on their mega merger"
+     },
+     {
+      "source": "media",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk's Tesla and SpaceX end merger talks"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 10,
+    "score": 11.04,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tesla and spacex",
+    "voices": 9,
+    "z": 7.36
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "NASA’s New Space Telescope Just Showed Us What Hubble Couldn’t"
+     },
+     {
+      "source": "media",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "NASA unveils \"first light\" images from the Roman Space Telescope"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 9,
+    "score": 9.25,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "space telescope",
+    "voices": 9,
+    "z": 6.17
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’"
+     },
+     {
+      "source": "hn",
+      "title": "eBay Shuts Down GameStop's $100M Auction of the Game Informer Vault"
+     },
+     {
+      "source": "hn",
+      "title": "GameStop's Game Informer Auction Hits eBay's $100M Limit"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "game informer",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features"
+     },
+     {
+      "source": "hn",
+      "title": "Britain's social media ban for under-16s to begin in May 2027"
+     },
+     {
+      "source": "hn",
+      "title": "UK social media ban for under-16s to start on May 2027"
+     }
+    ],
+    "expected": 0.86,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 8,
+    "score": 7.87,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "social media ban",
+    "voices": 7,
+    "z": 5.24
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off talks for history's biggest corporate merger"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 8,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex call",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple Loop: iPhone 18 Release Date, iPhone Duo Shortages, Apple’s Christmas Tree Contest"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Decorate My Tree Online – Zero-login Christmas tree locked until Dec 25"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Site Christmas Tree – Add a Christmas tree to your website"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "christmas tree",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tesla spacex",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex"
+     },
+     {
+      "source": "hn",
+      "title": "NASA's Roman Telescope captures first images"
+     },
+     {
+      "source": "hn",
+      "title": "NASA's Roman Reveals Milky Way Heart"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 7,
+    "score": 6.67,
+    "sources": [
+     "hn"
+    ],
+    "term": "nasa roman",
+    "voices": 7,
+    "z": 6.67
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Rosenpass: Open-source post-quantum preshared key exchange"
+     },
+     {
+      "source": "hn",
+      "title": "Steam updated to support post-quantum ML-KEM key exchange for client connections"
+     },
+     {
+      "source": "hn",
+      "title": "Adding Post-Quantum Key Exchange to Swift-nio-SSH"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 7,
+    "score": 6.09,
+    "sources": [
+     "hn"
+    ],
+    "term": "key exchange",
+    "voices": 7,
+    "z": 6.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
+     },
+     {
+      "source": "media",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Audio Siblings – Find your Spotify audio twin and siblings"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "audio twin",
+    "voices": 3,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Do cryptographers trust they can prevent \"Harvest Now, Decrypt Later\"?"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: What are we talking about when we talk about Harvest Now, Decrypt Later?"
+     },
+     {
+      "source": "hn",
+      "title": "Harvest Now, Decrypt Later"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "decrypt later",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Keyanchor – link SSH key to a post-quantum key, anchored in Bitcoin"
+     },
+     {
+      "source": "hn",
+      "title": "Visualizing post-quantum key sizes"
+     },
+     {
+      "source": "hn",
+      "title": "Adding Post-Quantum Key Exchange to Swift-nio-SSH"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 15,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "post-quantum key",
+    "voices": 6,
+    "z": 6.0
+   }
+  ],
+  "power": [
+   {
+    "baseline": 351,
+    "examples": [
+     {
+      "source": "media",
+      "title": "A data center trade group set new standards for companies"
+     },
+     {
+      "source": "media",
+      "title": "Amazon expected to build UK data center, ITV News reports"
+     },
+     {
+      "source": "media",
+      "title": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm"
+     }
+    ],
+    "expected": 27.3,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 37,
+    "score": 4.56,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "data center",
+    "voices": 32,
+    "z": 1.82
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The Hunger Games and game theory: is there a best arena strategy?"
+     },
+     {
+      "source": "arxiv",
+      "title": "Robust MPC Design for Uncertain Systems: A Game Theory Approach"
+     },
+     {
+      "source": "hn",
+      "title": "A game theory advent calendar as an alternative to the advent of slop"
+     }
+    ],
+    "expected": 0.78,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 4,
+    "score": 3.63,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "game theory",
+    "voices": 4,
+    "z": 2.42
+   },
+   {
+    "baseline": 18,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Doomsday Digital Twin"
+     },
+     {
+      "source": "arxiv",
+      "title": "Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems"
+     },
+     {
+      "source": "arxiv",
+      "title": "Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing"
+     }
+    ],
+    "expected": 1.4,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 5,
+    "score": 3.49,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "digital twin",
+    "voices": 5,
+    "z": 2.32
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "What the permitting reform bill could do for renewable energy"
+     },
+     {
+      "source": "arxiv",
+      "title": "Impact of Renewable Energy Penetration on Data Center Reliability: A Coupled Electrical and Thermal Simulation Framework"
+     },
+     {
+      "source": "hn",
+      "title": "What if excess renewable energy could power new industrial processes?"
+     }
+    ],
+    "expected": 0.93,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 3,
+    "score": 2.97,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "renewable energy",
+    "voices": 3,
+    "z": 1.49
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Five dead after incident at Russian nuclear R&D centre, emergencies min. says"
+     },
+     {
+      "source": "hn",
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say"
+     },
+     {
+      "source": "hn",
+      "title": "Five killed in incident at secretive Russian nuclear research facility"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 3,
+    "score": 2.81,
+    "sources": [
+     "hn"
+    ],
+    "term": "russian nuclear",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors"
+     },
+     {
+      "source": "hn",
+      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Look – Minimalistic CSS Framework"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 3,
+    "score": 2.65,
+    "sources": [
+     "hn"
+    ],
+    "term": "css framework",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Data Center Power Systems Become A Cybersecurity Battleground"
+     },
+     {
+      "source": "arxiv",
+      "title": "VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems"
+     },
+     {
+      "source": "arxiv",
+      "title": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration"
+     }
+    ],
+    "expected": 0.93,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 3,
+    "score": 2.23,
+    "sources": [
+     "arxiv",
+     "media"
+    ],
+    "term": "power systems",
+    "voices": 3,
+    "z": 1.49
+   },
+   {
+    "baseline": 21,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Material capable of photon energy storage"
+     },
+     {
+      "source": "arxiv",
+      "title": "Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite"
+     },
+     {
+      "source": "arxiv",
+      "title": "Activated Cellulose-Enabled Multilayer Fluorinated Polyimide Film for High-Temperature Energy Storage"
+     }
+    ],
+    "expected": 1.63,
+    "field": "power",
+    "is_new": false,
+    "rank": 8,
+    "recent": 4,
+    "score": 2.19,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "energy storage",
+    "voices": 4,
+    "z": 1.46
+   },
+   {
+    "baseline": 21,
+    "examples": [
+     {
+      "source": "media",
+      "title": "ISO-NE aims at market reforms that enable power plant investment"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years"
+     },
+     {
+      "source": "hn",
+      "title": "Why an AI data centre builds its own power plant first"
+     }
+    ],
+    "expected": 1.63,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 2.19,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power plant",
+    "voices": 4,
+    "z": 1.46
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang’s testimony does not compute"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 1,
+    "recent": 9,
+    "score": 13.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang testimony",
+    "voices": 9,
+    "z": 9.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 2,
+    "recent": 7,
+    "score": 10.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia delays",
+    "voices": 6,
+    "z": 7.0
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 8,
+    "score": 9.33,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip smuggling",
+    "voices": 8,
+    "z": 6.22
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Nvidia’s Top Lawyer Faces Congress"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia’s Top Lawyer Has His Day in Washington"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 8.56,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia top lawyer",
+    "voices": 6,
+    "z": 5.7
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 6,
+    "score": 8.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "senate hearing",
+    "voices": 6,
+    "z": 5.44
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 6,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang senate",
+    "voices": 4,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs"
+     },
+     {
+      "source": "hn",
+      "title": "Forge v2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4"
+     },
+     {
+      "source": "hn",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "minimax m4",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 100,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+     }
+    ],
+    "expected": 7.78,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 21,
+    "score": 6.69,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia ceo",
+    "voices": 14,
+    "z": 4.46
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE"
+     },
+     {
+      "source": "hn",
+      "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model"
+     },
+     {
+      "source": "hn",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels"
+     }
+    ],
+    "expected": 0.54,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 6,
+    "score": 6.58,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "gpu kernels",
+    "voices": 4,
+    "z": 4.39
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "media",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+     },
+     {
+      "source": "hn",
+      "title": "Trump demanded 50% cut of Nvidia China chip sales"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 10,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "china chip sales",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "9 big moments from Jensen Huang’s hearing"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+     },
+     {
+      "source": "hn",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 11,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "jensen huang hearing",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia finds 'material weaknesses' in controls over financial reporting"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 12,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "material weaknesses",
+    "voices": 3,
+    "z": 4.0
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "hn",
+      "title": "Trump demanded 50% cut of Nvidia China chip sales"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Initially Demanded 50% of Nvidia's China Chip Sales, CEO Says"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 5,
+    "score": 5.61,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia china",
+    "voices": 5,
+    "z": 3.74
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+     },
+     {
+      "source": "media",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional"
+     }
+    ],
+    "expected": 0.93,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 14,
+    "recent": 6,
+    "score": 5.47,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang says",
+    "voices": 6,
+    "z": 3.64
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill"
+     },
+     {
+      "source": "media",
+      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill"
+     },
+     {
+      "source": "media",
+      "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "capitol hill",
+    "voices": 3,
+    "z": 3.58
+   }
+  ]
+ },
+ "recent_days": 7
+}

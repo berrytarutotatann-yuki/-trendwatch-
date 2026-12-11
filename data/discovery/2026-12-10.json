@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-10",
  "docs_baseline": 115390,
- "docs_recent": 8649,
+ "docs_recent": 10191,
  "fields": {
   "ai": [
    {
@@ -19,26 +19,30 @@
      },
      {
       "source": "hn",
-      "title": "Post-Quantum Cryptography on AWS After the NSA Advisory"
+      "title": "Linux 7.5 TPM Code Preps for Post-Quantum Cryptography"
      }
     ],
     "expected": 2.64,
     "field": "ai",
     "is_new": false,
     "rank": 1,
-    "recent": 25,
-    "score": 17.57,
+    "recent": 29,
+    "score": 20.71,
     "sources": [
      "hn",
      "media"
     ],
     "term": "post-quantum cryptography",
-    "voices": 24,
-    "z": 11.71
+    "voices": 28,
+    "z": 13.81
    },
    {
     "baseline": 5,
     "examples": [
+     {
+      "source": "hn",
+      "title": "Secure file transfer post quantum protocol open source"
+     },
      {
       "source": "hn",
       "title": "Show HN: PureQoin – Post Quantum Cryptocurrency"
@@ -46,24 +50,50 @@
      {
       "source": "hn",
       "title": "Show HN: Pq-doctor, check a server from the inside for post quantum readiness"
-     },
-     {
-      "source": "hn",
-      "title": "SSH and Post Quantum Cryptography"
      }
     ],
     "expected": 0.39,
     "field": "ai",
     "is_new": false,
     "rank": 2,
-    "recent": 13,
-    "score": 10.7,
+    "recent": 14,
+    "score": 11.55,
     "sources": [
      "hn"
     ],
     "term": "post quantum",
-    "voices": 13,
-    "z": 10.7
+    "voices": 14,
+    "z": 11.55
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing"
+     },
+     {
+      "source": "media",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style"
+     },
+     {
+      "source": "hn",
+      "title": "Does anyone tried nano banana 3?"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 9,
+    "score": 10.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nano banana",
+    "voices": 8,
+    "z": 7.31
    },
    {
     "baseline": 9,
@@ -84,7 +114,7 @@
     "expected": 0.7,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
+    "rank": 4,
     "recent": 12,
     "score": 8.67,
     "sources": [
@@ -93,36 +123,6 @@
     "term": "elliptic curve",
     "voices": 12,
     "z": 8.67
-   },
-   {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing"
-     },
-     {
-      "source": "media",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style"
-     },
-     {
-      "source": "hn",
-      "title": "Nano Banana 3: The surprisingly hard task of leaving a product alone"
-     }
-    ],
-    "expected": 0.39,
-    "field": "ai",
-    "is_new": false,
-    "rank": 4,
-    "recent": 7,
-    "score": 8.41,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nano banana",
-    "voices": 6,
-    "z": 5.61
    },
    {
     "baseline": 25,
@@ -214,6 +214,97 @@
     "z": 4.74
    },
    {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+     },
+     {
+      "source": "hn",
+      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch"
+     },
+     {
+      "source": "hn",
+      "title": "Nscale halts construction of $45B Anthropic data centre"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 6.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "anthropic data",
+    "voices": 5,
+    "z": 4.51
+   },
+   {
+    "baseline": 1225,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Microsoft Says AI Agents Make Their Own Private ‘Neuralese’ Language And Could Be Plotting Evil Acts"
+     },
+     {
+      "source": "media",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says"
+     }
+    ],
+    "expected": 95.28,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 128,
+    "score": 6.67,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "ai agents",
+    "voices": 115,
+    "z": 3.33
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "AI can now do your taxes with readable Lean proofs"
+     },
+     {
+      "source": "hn",
+      "title": "Two new independent Lean proofs that the smooth 4D Poincaré conjecture is false"
+     },
+     {
+      "source": "arxiv",
+      "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis"
+     }
+    ],
+    "expected": 0.31,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "lean proofs",
+    "voices": 5,
+    "z": 4.09
+   },
+   {
     "baseline": 1,
     "examples": [
      {
@@ -232,7 +323,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 8,
+    "rank": 11,
     "recent": 4,
     "score": 5.67,
     "sources": [
@@ -248,11 +339,11 @@
     "examples": [
      {
       "source": "hn",
-      "title": "Benchmarking Amazon Ergo and Kimi K3.1 Pro for Code Review"
+      "title": "How good is Amazon Ergo 1.0 for knowledge work?"
      },
      {
       "source": "hn",
-      "title": "How good is Amazon Ergo 1.0 for knowledge work?"
+      "title": "Benchmarking Amazon Ergo and Kimi K3.1 Pro for Code Review"
      },
      {
       "source": "hn",
@@ -262,7 +353,7 @@
     "expected": 0.7,
     "field": "ai",
     "is_new": false,
-    "rank": 9,
+    "rank": 12,
     "recent": 8,
     "score": 5.6,
     "sources": [
@@ -291,7 +382,7 @@
     "expected": 1.01,
     "field": "ai",
     "is_new": false,
-    "rank": 10,
+    "rank": 13,
     "recent": 6,
     "score": 5.28,
     "sources": [
@@ -321,7 +412,7 @@
     "expected": 2.57,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 14,
     "recent": 9,
     "score": 5.11,
     "sources": [
@@ -351,7 +442,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 12,
+    "rank": 15,
     "recent": 4,
     "score": 5.09,
     "sources": [
@@ -361,99 +452,39 @@
     "term": "ceo admits",
     "voices": 4,
     "z": 3.39
-   },
-   {
-    "baseline": 4,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Amazon’s testing delivery robots that will carry packages to your door"
-     },
-     {
-      "source": "hn",
-      "title": "AI delivery robots with guns shoot a door-blocking protester in simulations"
-     },
-     {
-      "source": "hn",
-      "title": "Amazon Delivery Robots Deployed in Austin"
-     }
-    ],
-    "expected": 0.31,
-    "field": "ai",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 4.83,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "delivery robots",
-    "voices": 4,
-    "z": 3.22
-   },
-   {
-    "baseline": 4,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Two new independent Lean proofs that the smooth 4D Poincaré conjecture is false"
-     },
-     {
-      "source": "arxiv",
-      "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis"
-     },
-     {
-      "source": "hn",
-      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs"
-     }
-    ],
-    "expected": 0.31,
-    "field": "ai",
-    "is_new": false,
-    "rank": 14,
-    "recent": 4,
-    "score": 4.83,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "lean proofs",
-    "voices": 4,
-    "z": 3.22
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work"
-     },
-     {
-      "source": "hn",
-      "title": "NSA is weighing restrictions on AI-powered cryptography work"
-     },
-     {
-      "source": "hn",
-      "title": "NSA weighing restrictions on AI-powered cryptography work"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 15,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "ai-powered cryptography work",
-    "voices": 3,
-    "z": 3.0
    }
   ],
   "other": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "Roman Space Telescope wallpaper collection"
+     },
+     {
+      "source": "hn",
+      "title": "Roman Space Telescope – Wallpaper – Kottke.org"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 11,
+    "score": 14.54,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "roman space telescope",
+    "voices": 11,
+    "z": 9.69
+   },
    {
     "baseline": 3,
     "examples": [
@@ -473,7 +504,7 @@
     "expected": 0.23,
     "field": "other",
     "is_new": false,
-    "rank": 1,
+    "rank": 2,
     "recent": 9,
     "score": 11.84,
     "sources": [
@@ -483,36 +514,6 @@
     "term": "merger talks",
     "voices": 9,
     "z": 7.89
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope"
-     },
-     {
-      "source": "hn",
-      "title": "NASA Releases First Images from Nancy Grace Roman Space Telescope"
-     },
-     {
-      "source": "hn",
-      "title": "NASA unveils \"first light\" images from the Roman Space Telescope"
-     }
-    ],
-    "expected": 0.23,
-    "field": "other",
-    "is_new": false,
-    "rank": 2,
-    "recent": 7,
-    "score": 9.14,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "roman space telescope",
-    "voices": 7,
-    "z": 6.09
    },
    {
     "baseline": 11,
@@ -634,6 +635,36 @@
     "z": 5.0
    },
    {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Australia's Woolworths says customer data sample published online after cyber attack"
+     },
+     {
+      "source": "media",
+      "title": "Roche activates security measures after possible cyber attack"
+     },
+     {
+      "source": "hn",
+      "title": "\"Original Whales Club\" announces return from cyber attack"
+     }
+    ],
+    "expected": 1.09,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 8,
+    "score": 7.17,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cyber attack",
+    "voices": 7,
+    "z": 4.78
+   },
+   {
     "baseline": 1,
     "examples": [
      {
@@ -652,7 +683,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 5,
     "score": 7.11,
     "sources": [
@@ -662,6 +693,65 @@
     "term": "tesla spacex",
     "voices": 4,
     "z": 4.74
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042"
+     },
+     {
+      "source": "hn",
+      "title": "House passes bill to curb stock trading by government officials"
+     },
+     {
+      "source": "hn",
+      "title": "House Passes Bill to Ban Chinese Vehicles from the U.S. Until 2042"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 7,
+    "score": 6.37,
+    "sources": [
+     "hn"
+    ],
+    "term": "passes bill",
+    "voices": 6,
+    "z": 6.37
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple Loop: iPhone 18 Release Date, iPhone Duo Shortages, Apple’s Christmas Tree Contest"
+     },
+     {
+      "source": "hn",
+      "title": "Swiss researchers help create smallest Christmas tree"
+     },
+     {
+      "source": "hn",
+      "title": "A Christmas tree you shape with your hands"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "christmas tree",
+    "voices": 5,
+    "z": 4.09
    },
    {
     "baseline": 0,
@@ -682,7 +772,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 11,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -712,7 +802,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 9,
+    "rank": 12,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -721,6 +811,35 @@
     "term": "frank miller",
     "voices": 6,
     "z": 6.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "First images from Nancy Grace Roman space telescope"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "NASA Releases First Images from Nancy Grace Roman Space Telescope"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 13,
+    "recent": 6,
+    "score": 5.7,
+    "sources": [
+     "hn"
+    ],
+    "term": "nancy grace roman",
+    "voices": 6,
+    "z": 5.7
    },
    {
     "baseline": 2,
@@ -741,7 +860,7 @@
     "expected": 0.16,
     "field": "other",
     "is_new": false,
-    "rank": 10,
+    "rank": 14,
     "recent": 6,
     "score": 5.44,
     "sources": [
@@ -770,7 +889,7 @@
     "expected": 0.54,
     "field": "other",
     "is_new": false,
-    "rank": 11,
+    "rank": 15,
     "recent": 5,
     "score": 5.38,
     "sources": [
@@ -780,126 +899,131 @@
     "term": "jobs report",
     "voices": 4,
     "z": 3.59
-   },
+   }
+  ],
+  "power": [
    {
-    "baseline": 11,
+    "baseline": 1,
     "examples": [
      {
       "source": "hn",
-      "title": "Charles O'Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies"
+      "title": "Nthwise: Higher order information theory in Rust (and Python)"
      },
      {
-      "source": "hn",
-      "title": "Charles O'Rear, the photographer behind the Windows XP desktop image, has died"
+      "source": "arxiv",
+      "title": "Higher Order Coverage Control for Generalized Heterogeneous Teams of Mixed Order"
      },
      {
-      "source": "hn",
-      "title": "Chuck O'Rear, Windows XP Bliss photographer, dead at 84"
+      "source": "arxiv",
+      "title": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation"
      }
     ],
-    "expected": 0.86,
-    "field": "other",
+    "expected": 0.08,
+    "field": "power",
     "is_new": false,
-    "rank": 12,
-    "recent": 8,
-    "score": 5.24,
+    "rank": 1,
+    "recent": 3,
+    "score": 4.22,
     "sources": [
+     "arxiv",
      "hn"
     ],
-    "term": "windows xp",
-    "voices": 8,
-    "z": 5.24
+    "term": "higher order",
+    "voices": 3,
+    "z": 2.81
    },
    {
-    "baseline": 14,
+    "baseline": 358,
     "examples": [
      {
       "source": "media",
-      "title": "Australia's Woolworths says customer data sample published online after cyber attack"
+      "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic"
      },
      {
       "source": "media",
-      "title": "Roche activates security measures after possible cyber attack"
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+     },
+     {
+      "source": "media",
+      "title": "New Data Center Demos an Energy-Saving Mode"
+     }
+    ],
+    "expected": 27.84,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 36,
+    "score": 3.8,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "data center",
+    "voices": 28,
+    "z": 1.52
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "How (Not) to Run a Modern Society on Solar and Wind Power Alone"
+     },
+     {
+      "source": "arxiv",
+      "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather"
+     },
+     {
+      "source": "arxiv",
+      "title": "Atmospheric graph for wind power forecasting"
+     }
+    ],
+    "expected": 0.47,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 3,
+    "score": 3.14,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "wind power",
+    "voices": 3,
+    "z": 2.09
+   },
+   {
+    "baseline": 32,
+    "examples": [
+     {
+      "source": "media",
+      "title": "European auto suppliers feel increasingly left behind in EV era, study finds"
+     },
+     {
+      "source": "media",
+      "title": "Benefit of statins lasts decades for people at risk of heart disease, study finds"
      },
      {
       "source": "hn",
-      "title": "Hargreaves Lansdown client data obtained in cyber attack"
+      "title": "Only half of full-time workers can afford to cover basic expenses, study finds"
      }
     ],
-    "expected": 1.09,
-    "field": "other",
+    "expected": 2.49,
+    "field": "power",
     "is_new": false,
-    "rank": 13,
+    "rank": 4,
     "recent": 6,
-    "score": 5.1,
+    "score": 2.82,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "cyber attack",
+    "term": "study finds",
     "voices": 5,
-    "z": 3.4
+    "z": 1.88
    },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Australia Post and Woolworths suffer breaches in same day"
-     },
-     {
-      "source": "hn",
-      "title": "Australia Post hack exposes data of 5M Australians"
-     },
-     {
-      "source": "hn",
-      "title": "Australia Post hacked, data of 5M customers accessed"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "australia post",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Hargreaves Lansdown client data obtained in cyber attack"
-     },
-     {
-      "source": "hn",
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack"
-     },
-     {
-      "source": "hn",
-      "title": "Hackers access Hargreaves Lansdown client data after cyber-attack"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 15,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "hargreaves lansdown",
-    "voices": 5,
-    "z": 5.0
-   }
-  ],
-  "power": [
    {
     "baseline": 1,
     "examples": [
@@ -919,7 +1043,7 @@
     "expected": 0.08,
     "field": "power",
     "is_new": false,
-    "rank": 1,
+    "rank": 5,
     "recent": 3,
     "score": 2.81,
     "sources": [
@@ -930,36 +1054,33 @@
     "z": 2.81
    },
    {
-    "baseline": 358,
+    "baseline": 10,
     "examples": [
      {
-      "source": "media",
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+      "source": "hn",
+      "title": "FreeSCP – a native macOS and Linux port of WinSCP"
      },
      {
-      "source": "media",
-      "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic"
+      "source": "hn",
+      "title": "CrossOver drives management peril in macOS (and Linux)"
      },
      {
-      "source": "media",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+      "source": "hn",
+      "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right"
      }
     ],
-    "expected": 27.84,
+    "expected": 0.78,
     "field": "power",
     "is_new": false,
-    "rank": 2,
-    "recent": 33,
-    "score": 2.4,
+    "rank": 6,
+    "recent": 4,
+    "score": 2.42,
     "sources": [
-     "arxiv",
-     "hn",
-     "media",
-     "news"
+     "hn"
     ],
-    "term": "data center",
-    "voices": 25,
-    "z": 0.96
+    "term": "macos and linux",
+    "voices": 4,
+    "z": 2.42
    },
    {
     "baseline": 21,
@@ -980,7 +1101,7 @@
     "expected": 1.63,
     "field": "power",
     "is_new": false,
-    "rank": 3,
+    "rank": 7,
     "recent": 4,
     "score": 2.19,
     "sources": [
@@ -990,36 +1111,6 @@
     "term": "power plant",
     "voices": 4,
     "z": 1.46
-   },
-   {
-    "baseline": 32,
-    "examples": [
-     {
-      "source": "media",
-      "title": "European auto suppliers feel increasingly left behind in EV era, study finds"
-     },
-     {
-      "source": "media",
-      "title": "Benefit of statins lasts decades for people at risk of heart disease, study finds"
-     },
-     {
-      "source": "hn",
-      "title": "Data centers can produce pollution that is detectable from space, Study finds"
-     }
-    ],
-    "expected": 2.49,
-    "field": "power",
-    "is_new": false,
-    "rank": 4,
-    "recent": 5,
-    "score": 2.02,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "study finds",
-    "voices": 4,
-    "z": 1.34
    }
   ],
   "semiconductor": [
@@ -1043,15 +1134,15 @@
     "field": "semiconductor",
     "is_new": true,
     "rank": 1,
-    "recent": 10,
-    "score": 15.0,
+    "recent": 11,
+    "score": 16.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "huang testimony",
-    "voices": 10,
-    "z": 10.0
+    "voices": 11,
+    "z": 11.0
    },
    {
     "baseline": 0,
@@ -1084,6 +1175,66 @@
     "z": 7.0
    },
    {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "ECB's Lagarde says digital euro accounts will be capped at €3,000"
+     },
+     {
+      "source": "hn",
+      "title": "The offline digital euro: renting space on a chip"
+     },
+     {
+      "source": "hn",
+      "title": "EU secures agreement on digital Euro"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 9.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "digital euro",
+    "voices": 7,
+    "z": 6.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's pay to $1"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 4,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia cuts",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -1102,7 +1253,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 3,
+    "rank": 5,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -1112,6 +1263,66 @@
     "term": "huang senate",
     "voices": 4,
     "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's pay to $1"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 6,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang pay",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang salary",
+    "voices": 4,
+    "z": 4.0
    },
    {
     "baseline": 0,
@@ -1132,7 +1343,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 4,
+    "rank": 8,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -1162,7 +1373,7 @@
     "expected": 0.08,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 5,
+    "rank": 9,
     "recent": 4,
     "score": 5.67,
     "sources": [
@@ -1172,6 +1383,36 @@
     "term": "divert nvidia",
     "voices": 3,
     "z": 3.78
+   },
+   {
+    "baseline": 18,
+    "examples": [
+     {
+      "source": "media",
+      "title": "CIA Director Flags China Risks in Nvidia Scandal"
+     },
+     {
+      "source": "media",
+      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
+     },
+     {
+      "source": "hn",
+      "title": "I Love the Nvidia Scandal"
+     }
+    ],
+    "expected": 1.4,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 7,
+    "score": 5.42,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia scandal",
+    "voices": 6,
+    "z": 3.61
    },
    {
     "baseline": 3,
@@ -1192,7 +1433,7 @@
     "expected": 0.23,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 11,
     "recent": 4,
     "score": 5.09,
     "sources": [
@@ -1222,7 +1463,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 7,
+    "rank": 12,
     "recent": 5,
     "score": 4.56,
     "sources": [
@@ -1231,6 +1472,36 @@
     ],
     "term": "chip smuggling",
     "voices": 4,
+    "z": 3.04
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
+     },
+     {
+      "source": "hn",
+      "title": "I Shared VRAM Between AMD and Nvidia GPUs"
+     },
+     {
+      "source": "hn",
+      "title": "Three Defendants Charged in Indictment to Smuggle Nvidia GPUs"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 5,
+    "score": 4.56,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia gpus",
+    "voices": 5,
     "z": 3.04
    },
    {
@@ -1252,7 +1523,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 8,
+    "rank": 14,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -1282,7 +1553,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 9,
+    "rank": 15,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -1292,186 +1563,6 @@
     "term": "nvidia china chip",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
-     },
-     {
-      "source": "hn",
-      "title": "Round-the-clock trading looms, bringing headaches and opportunities"
-     },
-     {
-      "source": "hn",
-      "title": "Wall Street's Biggest Stock Markets Introduce Round-the-Clock Trading"
-     }
-    ],
-    "expected": 0.0,
-    "field": "semiconductor",
-    "is_new": true,
-    "rank": 10,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "round-the-clock trading",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 18,
-    "examples": [
-     {
-      "source": "media",
-      "title": "CIA Director Flags China Risks in Nvidia Scandal"
-     },
-     {
-      "source": "media",
-      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
-     },
-     {
-      "source": "hn",
-      "title": "The little-known Israeli company caught up in the Nvidia scandal"
-     }
-    ],
-    "expected": 1.4,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 11,
-    "recent": 6,
-    "score": 4.45,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia scandal",
-    "voices": 5,
-    "z": 2.97
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia delays quarterly report, says PwC audit no longer reliable"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
-     }
-    ],
-    "expected": 0.08,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 12,
-    "recent": 3,
-    "score": 4.22,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "quarterly report",
-    "voices": 3,
-    "z": 2.81
-   },
-   {
-    "baseline": 7,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Russia bans power sector data disclosure due to security concerns"
-     },
-     {
-      "source": "media",
-      "title": "CIA Says It Flagged Nvidia Security Concerns"
-     },
-     {
-      "source": "hn",
-      "title": "AARP takes systems offline over AI-related security concerns"
-     }
-    ],
-    "expected": 0.54,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 4.17,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "security concerns",
-    "voices": 4,
-    "z": 2.78
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill"
-     },
-     {
-      "source": "media",
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill"
-     },
-     {
-      "source": "hn",
-      "title": "Anthropic Conquered Capitol Hill"
-     }
-    ],
-    "expected": 0.23,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 14,
-    "recent": 3,
-    "score": 3.74,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "capitol hill",
-    "voices": 3,
-    "z": 2.49
-   },
-   {
-    "baseline": 11,
-    "examples": [
-     {
-      "source": "media",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
-     },
-     {
-      "source": "hn",
-      "title": "Three Defendants Charged in Indictment to Smuggle Nvidia GPUs"
-     },
-     {
-      "source": "hn",
-      "title": "At least 300 companies routed $108M in Nvidia GPUs to Russia"
-     }
-    ],
-    "expected": 0.86,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 15,
-    "recent": 4,
-    "score": 3.46,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia gpus",
-    "voices": 4,
-    "z": 2.31
    }
   ]
  },

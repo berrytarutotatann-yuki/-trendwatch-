@@ -23,12 +23,6 @@
   "origin": "auto",
   "score_at_add": 13.0
  },
- "anthropic ipo": {
-  "added": "2026-11-21",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 27.41
- },
  "b c mps": {
   "added": "2026-11-30",
   "field": "power",
@@ -40,12 +34,6 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.5
- },
- "blue origin": {
-  "added": "2026-11-21",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 4.38
  },
  "centers in space": {
   "added": "2026-11-26",
@@ -59,17 +47,17 @@
   "origin": "auto",
   "score_at_add": 7.14
  },
- "climate talks": {
-  "added": "2026-11-22",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 4.22
- },
  "data center": {
   "added": "2026-12-09",
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.56
+ },
+ "digital euro": {
+  "added": "2026-12-12",
+  "field": "semiconductor",
+  "origin": "auto",
+  "score_at_add": 9.14
  },
  "energy storage": {
   "added": "2026-12-05",
@@ -77,17 +65,17 @@
   "origin": "auto",
   "score_at_add": 4.31
  },
+ "game awards": {
+  "added": "2026-12-12",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 8.56
+ },
  "gathers pace": {
   "added": "2026-11-28",
   "field": "ai",
   "origin": "auto",
   "score_at_add": 28.78
- },
- "grand theft": {
-  "added": "2026-11-20",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 23.78
  },
  "grand theft auto": {
   "added": "2026-11-25",
@@ -113,23 +101,29 @@
   "origin": "auto",
   "score_at_add": 12.0
  },
- "iea says": {
-  "added": "2026-11-20",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 7.14
- },
  "jensen huang": {
   "added": "2026-12-05",
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 8.12
  },
+ "nano banana": {
+  "added": "2026-12-12",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 10.96
+ },
  "nvidia blackwell": {
   "added": "2026-12-04",
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 6.09
+ },
+ "nvidia cuts": {
+  "added": "2026-12-12",
+  "field": "semiconductor",
+  "origin": "auto",
+  "score_at_add": 9.0
  },
  "nvidia delays": {
   "added": "2026-12-08",
@@ -178,5 +172,11 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.83
+ },
+ "wall around": {
+  "added": "2026-12-12",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.5
  }
 }

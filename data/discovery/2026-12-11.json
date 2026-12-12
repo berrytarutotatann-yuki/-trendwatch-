@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-11",
  "docs_baseline": 115783,
- "docs_recent": 10188,
+ "docs_recent": 10189,
  "fields": {
   "ai": [
    {
@@ -911,11 +911,11 @@
      },
      {
       "source": "media",
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+      "title": "Dell shares slide as Nscale financing woes put AI data center project on hold"
      },
      {
       "source": "media",
-      "title": "Dell shares slide as Nscale financing woes put AI data center project on hold"
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
      }
     ],
     "expected": 27.84,
@@ -1479,15 +1479,15 @@
     "examples": [
      {
       "source": "media",
+      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling"
+     },
+     {
+      "source": "media",
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
      },
      {
       "source": "media",
       "title": "Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling"
-     },
-     {
-      "source": "media",
-      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling"
      }
     ],
     "expected": 0.93,

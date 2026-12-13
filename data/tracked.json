@@ -47,6 +47,12 @@
   "origin": "auto",
   "score_at_add": 7.14
  },
+ "cyber incident": {
+  "added": "2026-12-13",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.56
+ },
  "data center": {
   "added": "2026-12-09",
   "field": "power",
@@ -76,6 +82,12 @@
   "field": "ai",
   "origin": "auto",
   "score_at_add": 28.78
+ },
+ "gpt-6.3 astra": {
+  "added": "2026-12-13",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 12.0
  },
  "grand theft auto": {
   "added": "2026-11-25",
@@ -149,12 +161,6 @@
   "origin": "auto",
   "score_at_add": 7.23
  },
- "riemann hypothesis": {
-  "added": "2026-11-22",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 45.2
- },
  "space data centers": {
   "added": "2026-12-05",
   "field": "power",
@@ -166,12 +172,6 @@
   "field": "ai",
   "origin": "auto",
   "score_at_add": 24.0
- },
- "trump threatens": {
-  "added": "2026-11-23",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 4.83
  },
  "wall around": {
   "added": "2026-12-12",

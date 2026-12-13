@@ -3,39 +3,9 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-12",
  "docs_baseline": 115690,
- "docs_recent": 9437,
+ "docs_recent": 10146,
  "fields": {
   "ai": [
-   {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing"
-     },
-     {
-      "source": "media",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style"
-     },
-     {
-      "source": "hn",
-      "title": "Does anyone tried nano banana 3?"
-     }
-    ],
-    "expected": 0.39,
-    "field": "ai",
-    "is_new": false,
-    "rank": 1,
-    "recent": 9,
-    "score": 10.96,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nano banana",
-    "voices": 8,
-    "z": 7.31
-   },
    {
     "baseline": 0,
     "examples": [
@@ -55,16 +25,16 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 2,
-    "recent": 6,
-    "score": 9.0,
+    "rank": 1,
+    "recent": 8,
+    "score": 12.0,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gpt-6.3 astra",
-    "voices": 6,
-    "z": 6.0
+    "voices": 8,
+    "z": 8.0
    },
    {
     "baseline": 1,
@@ -85,20 +55,54 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
-    "recent": 6,
-    "score": 8.56,
+    "rank": 2,
+    "recent": 8,
+    "score": 11.45,
     "sources": [
      "hn",
      "media"
     ],
     "term": "game awards",
-    "voices": 4,
-    "z": 5.7
+    "voices": 6,
+    "z": 7.63
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing"
+     },
+     {
+      "source": "media",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style"
+     },
+     {
+      "source": "hn",
+      "title": "Does anyone tried nano banana 3?"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 9,
+    "score": 10.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nano banana",
+    "voices": 8,
+    "z": 7.31
    },
    {
     "baseline": 0,
     "examples": [
+     {
+      "source": "hn",
+      "title": "Notes on the TRACE Act"
+     },
      {
       "source": "hn",
       "title": "U.S. House of Representatives – Trace Act [pdf]"
@@ -106,24 +110,50 @@
      {
       "source": "hn",
       "title": "KYC for Open-Source AI Models: Trace Act in US Congress"
-     },
-     {
-      "source": "hn",
-      "title": "FIRE's Statement on the Trace Act (1A to the rescue)"
      }
     ],
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
     "rank": 4,
-    "recent": 8,
-    "score": 8.0,
+    "recent": 9,
+    "score": 9.0,
     "sources": [
      "hn"
     ],
     "term": "trace act",
-    "voices": 8,
-    "z": 8.0
+    "voices": 9,
+    "z": 9.0
+   },
+   {
+    "baseline": 51,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach"
+     },
+     {
+      "source": "media",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says"
+     },
+     {
+      "source": "media",
+      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak"
+     }
+    ],
+    "expected": 3.97,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 15,
+    "score": 7.43,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "data breach",
+    "voices": 13,
+    "z": 4.95
    },
    {
     "baseline": 15,
@@ -144,7 +174,7 @@
     "expected": 1.17,
     "field": "ai",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 8,
     "score": 6.96,
     "sources": [
@@ -174,7 +204,7 @@
     "expected": 2.02,
     "field": "ai",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 10,
     "score": 6.88,
     "sources": [
@@ -186,34 +216,34 @@
     "z": 4.59
    },
    {
-    "baseline": 51,
+    "baseline": 61,
     "examples": [
      {
       "source": "media",
-      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach"
+      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
      },
      {
-      "source": "media",
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says"
+      "source": "hn",
+      "title": "Dario Amodei Says He Consults with His Horse to Make Important Decisions"
      },
      {
-      "source": "media",
-      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak"
+      "source": "hn",
+      "title": "Dario Amodei: I don't think we should train Claude to take away people's agency"
      }
     ],
-    "expected": 3.97,
+    "expected": 4.74,
     "field": "ai",
     "is_new": false,
-    "rank": 7,
-    "recent": 13,
-    "score": 6.08,
+    "rank": 8,
+    "recent": 15,
+    "score": 6.42,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "data breach",
-    "voices": 11,
-    "z": 4.05
+    "term": "dario amodei",
+    "voices": 14,
+    "z": 4.28
    },
    {
     "baseline": 0,
@@ -234,7 +264,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 8,
+    "rank": 9,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -264,7 +294,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 9,
+    "rank": 10,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -274,6 +304,37 @@
     "term": "openai microsoft",
     "voices": 4,
     "z": 4.0
+   },
+   {
+    "baseline": 1229,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Microsoft Says AI Agents Make Their Own Private ‘Neuralese’ Language And Could Be Plotting Evil Acts"
+     },
+     {
+      "source": "media",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says"
+     }
+    ],
+    "expected": 95.59,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 122,
+    "score": 5.37,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "ai agents",
+    "voices": 112,
+    "z": 2.69
    },
    {
     "baseline": 2,
@@ -294,7 +355,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 10,
+    "rank": 12,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -324,7 +385,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 13,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -336,123 +397,64 @@
     "z": 3.58
    },
    {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "'Seven minutes to paralysis': UK defence tech chief warns of AI attacks"
-     },
-     {
-      "source": "hn",
-      "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline"
-     },
-     {
-      "source": "hn",
-      "title": "AI attacks government unemployment sites and disrupts opertaions"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 12,
-    "recent": 6,
-    "score": 5.19,
-    "sources": [
-     "hn"
-    ],
-    "term": "ai attacks",
-    "voices": 6,
-    "z": 5.19
-   },
-   {
-    "baseline": 3,
+    "baseline": 2,
     "examples": [
      {
       "source": "media",
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+      "title": "The Red Flags OpenAI Ignored Before a Mass School Shooting"
      },
      {
       "source": "media",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
      },
      {
       "source": "hn",
-      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch"
+      "title": "Canadian province sues OpenAI over Tumbler Ridge school shooting"
      }
     ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "anthropic data",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Ferrari CEO admits wrong colour used for launch of Luce EV model"
-     },
-     {
-      "source": "hn",
-      "title": "Pangram's CEO admits AI detectors just don't work"
-     },
-     {
-      "source": "hn",
-      "title": "Anthropic's CEO admits he never read leaked AI bill – and backs AI speed limits"
-     }
-    ],
-    "expected": 0.23,
+    "expected": 0.16,
     "field": "ai",
     "is_new": false,
     "rank": 14,
     "recent": 4,
-    "score": 5.09,
+    "score": 5.36,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "ceo admits",
+    "term": "school shooting",
     "voices": 4,
-    "z": 3.39
+    "z": 3.58
    },
    {
-    "baseline": 5,
+    "baseline": 32,
     "examples": [
      {
-      "source": "media",
-      "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI"
-     },
-     {
-      "source": "media",
-      "title": "Elizabeth Warren’s Next Target: AI Companies"
+      "source": "hn",
+      "title": "Keal – formal verification of Rust in Lean 4"
      },
      {
       "source": "hn",
-      "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'"
+      "title": "A Reference of Formal Verification Tools"
+     },
+     {
+      "source": "hn",
+      "title": "Formal verification explained through a double-booked cinema seat"
      }
     ],
-    "expected": 0.39,
+    "expected": 2.49,
     "field": "ai",
     "is_new": false,
     "rank": 15,
-    "recent": 4,
-    "score": 4.6,
+    "recent": 9,
+    "score": 5.23,
     "sources": [
-     "hn",
-     "media"
+     "arxiv",
+     "hn"
     ],
-    "term": "elizabeth warren",
-    "voices": 3,
-    "z": 3.06
+    "term": "formal verification",
+    "voices": 9,
+    "z": 3.49
    }
   ],
   "other": [
@@ -577,6 +579,35 @@
     "z": 5.98
    },
    {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Post-quantum TLS for Postgres: measures to take – Neon"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust"
+     },
+     {
+      "source": "hn",
+      "title": "Retiring P-256 and moving to post-quantum TLS"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 9,
+    "score": 8.23,
+    "sources": [
+     "hn"
+    ],
+    "term": "post-quantum tls",
+    "voices": 9,
+    "z": 8.23
+   },
+   {
     "baseline": 10,
     "examples": [
      {
@@ -595,7 +626,7 @@
     "expected": 0.78,
     "field": "other",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 8,
     "score": 8.12,
     "sources": [
@@ -625,7 +656,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 6,
+    "rank": 7,
     "recent": 8,
     "score": 8.0,
     "sources": [
@@ -654,7 +685,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 8,
     "score": 7.63,
     "sources": [
@@ -683,7 +714,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 9,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -713,7 +744,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 9,
+    "rank": 10,
     "recent": 5,
     "score": 7.11,
     "sources": [
@@ -743,7 +774,7 @@
     "expected": 3.81,
     "field": "other",
     "is_new": false,
-    "rank": 10,
+    "rank": 11,
     "recent": 14,
     "score": 6.97,
     "sources": [
@@ -773,7 +804,7 @@
     "expected": 0.23,
     "field": "other",
     "is_new": false,
-    "rank": 11,
+    "rank": 12,
     "recent": 5,
     "score": 6.44,
     "sources": [
@@ -783,35 +814,6 @@
     "term": "gift guide",
     "voices": 3,
     "z": 4.29
-   },
-   {
-    "baseline": 2,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Retiring P-256 and moving to post-quantum TLS"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Warpgate 0.32 – open-source bastion with post-quantum TLS and SSH"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: Scan a public GitHub repo for post-quantum TLS gaps, no signup"
-     }
-    ],
-    "expected": 0.16,
-    "field": "other",
-    "is_new": false,
-    "rank": 12,
-    "recent": 7,
-    "score": 6.37,
-    "sources": [
-     "hn"
-    ],
-    "term": "post-quantum tls",
-    "voices": 7,
-    "z": 6.37
    },
    {
     "baseline": 0,
@@ -922,15 +924,15 @@
     "field": "power",
     "is_new": false,
     "rank": 1,
-    "recent": 9,
-    "score": 4.77,
+    "recent": 10,
+    "score": 5.54,
     "sources": [
      "hn",
      "media"
     ],
     "term": "alice huang",
-    "voices": 7,
-    "z": 3.18
+    "voices": 8,
+    "z": 3.69
    },
    {
     "baseline": 11,
@@ -1020,7 +1022,7 @@
      "media"
     ],
     "term": "data center",
-    "voices": 28,
+    "voices": 29,
     "z": 2.19
    },
    {
@@ -1172,6 +1174,35 @@
     "term": "security concerns",
     "voices": 3,
     "z": 1.87
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Commonwealth Fusion Systems aims for fusion reactor with $1B funding (2026-08)"
+     },
+     {
+      "source": "hn",
+      "title": "Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours"
+     },
+     {
+      "source": "hn",
+      "title": "China's HH70 fusion reactor claims record 11,339-second plasma run"
+     }
+    ],
+    "expected": 0.31,
+    "field": "power",
+    "is_new": false,
+    "rank": 10,
+    "recent": 3,
+    "score": 2.35,
+    "sources": [
+     "hn"
+    ],
+    "term": "fusion reactor",
+    "voices": 3,
+    "z": 2.35
    }
   ],
   "semiconductor": [
@@ -1364,26 +1395,26 @@
      },
      {
       "source": "hn",
-      "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs"
+      "title": "Routine Baidu Bug Report Just Exposed Its Hidden Stash of 6,144 Nvidia GPUs"
      },
      {
       "source": "hn",
-      "title": "I Shared VRAM Between AMD and Nvidia GPUs"
+      "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs"
      }
     ],
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
     "rank": 7,
-    "recent": 5,
-    "score": 4.56,
+    "recent": 6,
+    "score": 5.66,
     "sources": [
      "hn",
      "media"
     ],
     "term": "nvidia gpus",
-    "voices": 5,
-    "z": 3.04
+    "voices": 6,
+    "z": 3.78
    },
    {
     "baseline": 0,

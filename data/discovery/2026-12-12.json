@@ -1,0 +1,1629 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-12",
+ "docs_baseline": 115690,
+ "docs_recent": 9437,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing"
+     },
+     {
+      "source": "media",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style"
+     },
+     {
+      "source": "hn",
+      "title": "Does anyone tried nano banana 3?"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 1,
+    "recent": 9,
+    "score": 10.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nano banana",
+    "voices": 8,
+    "z": 7.31
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 2,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gpt-6.3 astra",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards"
+     },
+     {
+      "source": "media",
+      "title": "The Game Awards Winners List And GOTY With Live Updates"
+     },
+     {
+      "source": "media",
+      "title": "The Game Awards 2026: All the biggest news and trailers"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 6,
+    "score": 8.56,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "game awards",
+    "voices": 4,
+    "z": 5.7
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "U.S. House of Representatives – Trace Act [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "KYC for Open-Source AI Models: Trace Act in US Congress"
+     },
+     {
+      "source": "hn",
+      "title": "FIRE's Statement on the Trace Act (1A to the rescue)"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 4,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "trace act",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 15,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Australia's Woolworths says customer data sample published online after cyber attack"
+     },
+     {
+      "source": "hn",
+      "title": "National Cyber Security Centre dealing with one AI cyber attack daily"
+     },
+     {
+      "source": "hn",
+      "title": "\"Original Whales Club\" announces return from cyber attack"
+     }
+    ],
+    "expected": 1.17,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 8,
+    "score": 6.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cyber attack",
+    "voices": 8,
+    "z": 4.64
+   },
+   {
+    "baseline": 26,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+     },
+     {
+      "source": "media",
+      "title": "The New York Times is buying Letterboxd for $330 million"
+     },
+     {
+      "source": "media",
+      "title": "The New York Times is acquiring Letterboxd for $330M"
+     }
+    ],
+    "expected": 2.02,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 10,
+    "score": 6.88,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "york times",
+    "voices": 9,
+    "z": 4.59
+   },
+   {
+    "baseline": 51,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach"
+     },
+     {
+      "source": "media",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says"
+     },
+     {
+      "source": "media",
+      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak"
+     }
+    ],
+    "expected": 3.97,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 13,
+    "score": 6.08,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "data breach",
+    "voices": 11,
+    "z": 4.05
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup"
+     },
+     {
+      "source": "media",
+      "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic"
+     },
+     {
+      "source": "hn",
+      "title": "Nscale Pauses Construction of a Major Data Center for Anthropic"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 8,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nscale pauses",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia, OpenAI, Microsoft, Notion open letter about open-context"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 9,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai microsoft",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic bans cryptography research using Claude"
+     },
+     {
+      "source": "hn",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cryptography research",
+    "voices": 4,
+    "z": 3.58
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Would a shtuka over Spec(Z) prove effective results in number theory?"
+     },
+     {
+      "source": "arxiv",
+      "title": "LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory"
+     },
+     {
+      "source": "hn",
+      "title": "My trivial, but fun, new finding in number theory"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "number theory",
+    "voices": 4,
+    "z": 3.58
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "'Seven minutes to paralysis': UK defence tech chief warns of AI attacks"
+     },
+     {
+      "source": "hn",
+      "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline"
+     },
+     {
+      "source": "hn",
+      "title": "AI attacks government unemployment sites and disrupts opertaions"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 6,
+    "score": 5.19,
+    "sources": [
+     "hn"
+    ],
+    "term": "ai attacks",
+    "voices": 6,
+    "z": 5.19
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+     },
+     {
+      "source": "media",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+     },
+     {
+      "source": "hn",
+      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "anthropic data",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ferrari CEO admits wrong colour used for launch of Luce EV model"
+     },
+     {
+      "source": "hn",
+      "title": "Pangram's CEO admits AI detectors just don't work"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic's CEO admits he never read leaked AI bill – and backs AI speed limits"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ceo admits",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI"
+     },
+     {
+      "source": "media",
+      "title": "Elizabeth Warren’s Next Target: AI Companies"
+     },
+     {
+      "source": "hn",
+      "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "elizabeth warren",
+    "voices": 3,
+    "z": 3.06
+   }
+  ],
+  "other": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "First images from Roman space telescope unveiled"
+     },
+     {
+      "source": "hn",
+      "title": "NASA Releases First Images from Nancy Grace Roman Space Telescope"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 12,
+    "score": 15.89,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "roman space telescope",
+    "voices": 12,
+    "z": 10.6
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX and Tesla Call Off Merger Talks"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 9,
+    "score": 11.38,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "merger talks",
+    "voices": 9,
+    "z": 7.59
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Germany's lower house passes care reform, fuel price cap"
+     },
+     {
+      "source": "hn",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042"
+     },
+     {
+      "source": "hn",
+      "title": "House passes bill to curb stock trading by government officials"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 9.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "house passes",
+    "voices": 6,
+    "z": 6.09
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features"
+     },
+     {
+      "source": "hn",
+      "title": "Britain's social media ban for under-16s to begin in May 2027"
+     },
+     {
+      "source": "hn",
+      "title": "UK ministers target VPNs in push to enforce upcoming under-16 social media ban"
+     }
+    ],
+    "expected": 0.86,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 9,
+    "score": 8.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "social media ban",
+    "voices": 7,
+    "z": 5.98
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla and SpaceX give up on their mega merger"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk's Tesla and SpaceX end merger talks"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 8,
+    "score": 8.12,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tesla and spacex",
+    "voices": 8,
+    "z": 5.42
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "A resonant farewell to Frank Miller [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Frank Miller"
+     },
+     {
+      "source": "hn",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "frank miller",
+    "voices": 7,
+    "z": 8.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders"
+     },
+     {
+      "source": "hn",
+      "title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex"
+     },
+     {
+      "source": "hn",
+      "title": "NASA's Roman Telescope captures first images"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 8,
+    "score": 7.63,
+    "sources": [
+     "hn"
+    ],
+    "term": "nasa roman",
+    "voices": 8,
+    "z": 7.63
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms"
+     },
+     {
+      "source": "hn",
+      "title": "Tesla and SpaceX call off talks for history's biggest corporate merger"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 8,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex call",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire"
+     },
+     {
+      "source": "media",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tesla spacex",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 49,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Opinion | Post-Quantum Cryptography—Now"
+     },
+     {
+      "source": "media",
+      "title": "What Failed Post-Quantum Cryptography Algorithms Can Teach CISOs About Security"
+     },
+     {
+      "source": "hn",
+      "title": "Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust"
+     }
+    ],
+    "expected": 3.81,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 14,
+    "score": 6.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "post-quantum cryptography",
+    "voices": 14,
+    "z": 4.65
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Verge’s 2026 holiday gift guide"
+     },
+     {
+      "source": "media",
+      "title": "The Verge’s 2026 gift guide for dads"
+     },
+     {
+      "source": "media",
+      "title": "The Verge’s 2026 fitness and wellness gift guide"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 5,
+    "score": 6.44,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gift guide",
+    "voices": 3,
+    "z": 4.29
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Retiring P-256 and moving to post-quantum TLS"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Warpgate 0.32 – open-source bastion with post-quantum TLS and SSH"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Scan a public GitHub repo for post-quantum TLS gaps, no signup"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 7,
+    "score": 6.37,
+    "sources": [
+     "hn"
+    ],
+    "term": "post-quantum tls",
+    "voices": 7,
+    "z": 6.37
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Tell HN: HCP/Terraform Cloud is still down"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative"
+     },
+     {
+      "source": "hn",
+      "title": "I learned about the Terraform Cloud breach from a failed deploy"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "terraform cloud",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "NASA Releases First Images from Nancy Grace Roman Space Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "First images from Nancy Grace Roman space telescope"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 6,
+    "score": 5.7,
+    "sources": [
+     "hn"
+    ],
+    "term": "nancy grace roman",
+    "voices": 6,
+    "z": 5.7
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Australia Post and Woolworths suffer breaches in same day"
+     },
+     {
+      "source": "hn",
+      "title": "Australia Post hack exposes data of 5M Australians"
+     },
+     {
+      "source": "hn",
+      "title": "Australia Post hacked, data of 5M customers accessed"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 15,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "australia post",
+    "voices": 5,
+    "z": 5.0
+   }
+  ],
+  "power": [
+   {
+    "baseline": 36,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports"
+     },
+     {
+      "source": "media",
+      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal"
+     }
+    ],
+    "expected": 2.8,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 9,
+    "score": 4.77,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "alice huang",
+    "voices": 7,
+    "z": 3.18
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "UK Atomic Energy Authority hit by cyber incident"
+     },
+     {
+      "source": "media",
+      "title": "NBC News working to restore an isolated editing environment after cyber incident, company says"
+     },
+     {
+      "source": "hn",
+      "title": "ExamSoft cyber incident and exam platform outage"
+     }
+    ],
+    "expected": 0.86,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 5,
+    "score": 4.56,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cyber incident",
+    "voices": 4,
+    "z": 3.04
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+     },
+     {
+      "source": "media",
+      "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk building 64ft wall around datacentre campus after noise complaints"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 3,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "wall around",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 362,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports"
+     },
+     {
+      "source": "media",
+      "title": "Texas power demand could triple over next six years on data center boom, grid operator says"
+     },
+     {
+      "source": "media",
+      "title": "Dell shares slide as Nscale financing woes put AI data center project on hold"
+     }
+    ],
+    "expected": 28.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 40,
+    "score": 4.39,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "data center",
+    "voices": 28,
+    "z": 2.19
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nthwise: Higher order information theory in Rust (and Python)"
+     },
+     {
+      "source": "arxiv",
+      "title": "Higher Order Coverage Control for Generalized Heterogeneous Teams of Mixed Order"
+     },
+     {
+      "source": "arxiv",
+      "title": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "higher order",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall"
+     },
+     {
+      "source": "media",
+      "title": "US biofuel credit prices fall after farm bill backs year-round E15 gasoline sales"
+     },
+     {
+      "source": "hn",
+      "title": "DDR5 Spot Prices Fall over 7% in 30 Days and DDR4 Drops 11%"
+     }
+    ],
+    "expected": 0.23,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 3,
+    "score": 3.74,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "prices fall",
+    "voices": 3,
+    "z": 2.49
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "How (Not) to Run a Modern Society on Solar and Wind Power Alone"
+     },
+     {
+      "source": "arxiv",
+      "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather"
+     },
+     {
+      "source": "arxiv",
+      "title": "Atmospheric graph for wind power forecasting"
+     }
+    ],
+    "expected": 0.47,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 3,
+    "score": 3.14,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "wind power",
+    "voices": 3,
+    "z": 2.09
+   },
+   {
+    "baseline": 32,
+    "examples": [
+     {
+      "source": "media",
+      "title": "European auto suppliers feel increasingly left behind in EV era, study finds"
+     },
+     {
+      "source": "media",
+      "title": "Benefit of statins lasts decades for people at risk of heart disease, study finds"
+     },
+     {
+      "source": "hn",
+      "title": "Only half of full-time workers can afford to cover basic expenses, study finds"
+     }
+    ],
+    "expected": 2.49,
+    "field": "power",
+    "is_new": false,
+    "rank": 8,
+    "recent": 6,
+    "score": 2.82,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "study finds",
+    "voices": 5,
+    "z": 1.88
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Russia bans power sector data disclosure due to security concerns"
+     },
+     {
+      "source": "media",
+      "title": "CIA Says It Flagged Nvidia Security Concerns"
+     },
+     {
+      "source": "hn",
+      "title": "AARP takes systems offline over AI-related security concerns"
+     }
+    ],
+    "expected": 0.62,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 3,
+    "score": 2.8,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "security concerns",
+    "voices": 3,
+    "z": 1.87
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's pay to $1"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 1,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia cuts",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "ECB's Lagarde says digital euro accounts will be capped at €3,000"
+     },
+     {
+      "source": "hn",
+      "title": "The offline digital euro: renting space on a chip"
+     },
+     {
+      "source": "hn",
+      "title": "EU secures agreement on digital Euro"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 6,
+    "score": 7.45,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "digital euro",
+    "voices": 6,
+    "z": 4.97
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill"
+     },
+     {
+      "source": "hn",
+      "title": "Huang Testimony Gave Me Lawyer-Nightmares [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia announcesproposal to overhaul exports in Huang's testimony"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 6,
+    "score": 6.85,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang testimony",
+    "voices": 6,
+    "z": 4.57
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's pay to $1"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 4,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang pay",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 5,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang salary",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China"
+     },
+     {
+      "source": "media",
+      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips"
+     },
+     {
+      "source": "hn",
+      "title": "Chinese CEO allegedly worked with Megaspeed to divert Nvidia technology to China"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "divert nvidia",
+    "voices": 3,
+    "z": 3.78
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs"
+     },
+     {
+      "source": "hn",
+      "title": "I Shared VRAM Between AMD and Nvidia GPUs"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 7,
+    "recent": 5,
+    "score": 4.56,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia gpus",
+    "voices": 5,
+    "z": 3.04
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia directors mull further delay in filing earnings report, Semafor says"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia races to meet earnings report deadline as directors mull further delay"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia directors mull further delay in filing earnings report"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 8,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "directors mull further",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
+     },
+     {
+      "source": "hn",
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities"
+     },
+     {
+      "source": "hn",
+      "title": "Wall Street's Biggest Stock Markets Introduce Round-the-Clock Trading"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 9,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "round-the-clock trading",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling"
+     },
+     {
+      "source": "media",
+      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling"
+     }
+    ],
+    "expected": 0.93,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 4.39,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip smuggling",
+    "voices": 4,
+    "z": 2.92
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "US Congress Hid a Potential Encryption Killer in a 4,110-Page Defense Bill"
+     },
+     {
+      "source": "hn",
+      "title": "China Vows Retaliation over US Chip, AI Curbs in Defense Bill"
+     },
+     {
+      "source": "hn",
+      "title": "US House defense bill with new China chip restrictions"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 11,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "defense bill",
+    "voices": 3,
+    "z": 4.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Nvidia’s Top Lawyer Faces Congress"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia's top lawyer contradicts Commerce Dept, Huang on Megaspeed 'no-sell' list"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 3.52,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia top lawyer",
+    "voices": 3,
+    "z": 2.35
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Small MoE LM from scratch on one 12 GB GPU, preregistered experiments"
+     },
+     {
+      "source": "arxiv",
+      "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation"
+     },
+     {
+      "source": "hn",
+      "title": "Running Inkling-2-Mini with 500k context on a 16 GB GPU"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 3,
+    "score": 3.32,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "gb gpu",
+    "voices": 3,
+    "z": 2.22
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia says it will keep ownership of AI servers sold to overseas clouds"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing"
+     }
+    ],
+    "expected": 0.7,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 14,
+    "recent": 5,
+    "score": 3.3,
+    "sources": [
+     "hn"
+    ],
+    "term": "nvidia says",
+    "voices": 4,
+    "z": 3.3
+   },
+   {
+    "baseline": 20,
+    "examples": [
+     {
+      "source": "media",
+      "title": "CIA Director Flags China Risks in Nvidia Scandal"
+     },
+     {
+      "source": "media",
+      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal"
+     },
+     {
+      "source": "hn",
+      "title": "I Love the Nvidia Scandal"
+     }
+    ],
+    "expected": 1.56,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 15,
+    "recent": 5,
+    "score": 3.23,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia scandal",
+    "voices": 4,
+    "z": 2.15
+   }
+  ]
+ },
+ "recent_days": 7
+}

@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-14",
  "docs_baseline": 115593,
- "docs_recent": 8629,
+ "docs_recent": 10153,
  "fields": {
   "ai": [
    {
@@ -26,15 +26,15 @@
     "field": "ai",
     "is_new": true,
     "rank": 1,
-    "recent": 10,
-    "score": 15.0,
+    "recent": 11,
+    "score": 16.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gpt-6.3 astra",
-    "voices": 10,
-    "z": 10.0
+    "voices": 11,
+    "z": 11.0
    },
    {
     "baseline": 5,
@@ -49,22 +49,51 @@
      },
      {
       "source": "hn",
-      "title": "Does anyone tried nano banana 3?"
+      "title": "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers"
      }
     ],
     "expected": 0.39,
     "field": "ai",
     "is_new": false,
     "rank": 2,
-    "recent": 9,
-    "score": 10.96,
+    "recent": 10,
+    "score": 12.23,
     "sources": [
      "hn",
      "media"
     ],
     "term": "nano banana",
-    "voices": 8,
-    "z": 7.31
+    "voices": 9,
+    "z": 8.16
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, and the War on Open AI"
+     },
+     {
+      "source": "hn",
+      "title": "Notes on the TRACE Act"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. House of Representatives – Trace Act [pdf]"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 3,
+    "recent": 10,
+    "score": 10.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "trace act",
+    "voices": 10,
+    "z": 10.0
    },
    {
     "baseline": 2,
@@ -85,7 +114,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
+    "rank": 4,
     "recent": 7,
     "score": 9.55,
     "sources": [
@@ -97,33 +126,64 @@
     "z": 6.37
    },
    {
-    "baseline": 0,
+    "baseline": 3,
     "examples": [
      {
-      "source": "hn",
-      "title": "Notes on the TRACE Act"
+      "source": "media",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct"
      },
      {
       "source": "hn",
-      "title": "U.S. House of Representatives – Trace Act [pdf]"
+      "title": "Gemini agent: a continuous chat in the Gemini app that messages you proactively"
      },
      {
       "source": "hn",
-      "title": "KYC for Open-Source AI Models: Trace Act in US Congress"
+      "title": "Google Gemini Agent"
      }
     ],
-    "expected": 0.0,
+    "expected": 0.23,
     "field": "ai",
-    "is_new": true,
-    "rank": 4,
-    "recent": 9,
-    "score": 9.0,
+    "is_new": false,
+    "rank": 5,
+    "recent": 7,
+    "score": 9.14,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "trace act",
-    "voices": 9,
-    "z": 9.0
+    "term": "gemini agent",
+    "voices": 7,
+    "z": 6.09
+   },
+   {
+    "baseline": 61,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
+     },
+     {
+      "source": "hn",
+      "title": "Dario Amodei: The 60 Minutes Interview"
+     },
+     {
+      "source": "hn",
+      "title": "Extended Interview: Anthropic CEO Dario Amodei [video]"
+     }
+    ],
+    "expected": 4.74,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 19,
+    "score": 8.92,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "dario amodei",
+    "voices": 18,
+    "z": 5.95
    },
    {
     "baseline": 52,
@@ -144,46 +204,229 @@
     "expected": 4.04,
     "field": "ai",
     "is_new": false,
-    "rank": 5,
-    "recent": 15,
-    "score": 7.32,
+    "rank": 7,
+    "recent": 17,
+    "score": 8.65,
     "sources": [
      "hn",
      "media"
     ],
     "term": "data breach",
-    "voices": 14,
-    "z": 4.88
+    "voices": 16,
+    "z": 5.77
    },
    {
-    "baseline": 61,
+    "baseline": 75,
     "examples": [
      {
       "source": "media",
-      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
+      "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era"
      },
      {
       "source": "hn",
-      "title": "Dario Amodei Says He Consults with His Horse to Make Important Decisions"
+      "title": "Ask HN: What are you teaching your kids to stay competitive in AI era?"
      },
      {
       "source": "hn",
-      "title": "Dario Amodei: I don't think we should train Claude to take away people's agency"
+      "title": "We Pentested 11 Startups: Our Security Advice for the AI Era"
      }
     ],
-    "expected": 4.74,
+    "expected": 5.83,
     "field": "ai",
     "is_new": false,
-    "rank": 6,
-    "recent": 15,
-    "score": 6.42,
+    "rank": 8,
+    "recent": 16,
+    "score": 7.78,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "ai era",
+    "voices": 16,
+    "z": 3.89
+   },
+   {
+    "baseline": 19,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers"
+     },
+     {
+      "source": "arxiv",
+      "title": "Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference"
+     },
+     {
+      "source": "arxiv",
+      "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding"
+     }
+    ],
+    "expected": 1.48,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 9,
+    "score": 7.17,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "sparse attention",
+    "voices": 8,
+    "z": 4.78
+   },
+   {
+    "baseline": 97,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia open-sources SoloSpec weights on HF for faster local LLM inference"
+     },
+     {
+      "source": "arxiv",
+      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback"
+     }
+    ],
+    "expected": 7.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 17,
+    "score": 6.47,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "llm inference",
+    "voices": 17,
+    "z": 3.23
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+     },
+     {
+      "source": "media",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia will back Anthropic's data center expansion"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 5,
+    "score": 6.44,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "dario amodei",
-    "voices": 14,
-    "z": 4.28
+    "term": "anthropic data",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 1240,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication"
+     },
+     {
+      "source": "media",
+      "title": "How Security Can Keep Up With AI Agents Moving Faster Than Ever"
+     },
+     {
+      "source": "media",
+      "title": "​Is Your Business Ready For AI Agents?"
+     }
+    ],
+    "expected": 96.44,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 128,
+    "score": 6.39,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "ai agents",
+    "voices": 120,
+    "z": 3.2
+   },
+   {
+    "baseline": 564,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Organizing Parallel Coding Agents Without Drowning in Reviews"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: AGY MPM Kit – Guardrails, hooks, and isolated review for coding agents"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: What do you trust coding agents to do unattended?"
+     }
+    ],
+    "expected": 43.87,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 71,
+    "score": 6.08,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "coding agents",
+    "voices": 71,
+    "z": 4.05
+   },
+   {
+    "baseline": 32,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Advent of pal-CS – learn formal verification for C#"
+     },
+     {
+      "source": "hn",
+      "title": "Keal – formal verification of Rust in Lean 4"
+     },
+     {
+      "source": "hn",
+      "title": "A Reference of Formal Verification Tools"
+     }
+    ],
+    "expected": 2.49,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 10,
+    "score": 6.03,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "formal verification",
+    "voices": 10,
+    "z": 4.02
    },
    {
     "baseline": 0,
@@ -204,7 +447,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 7,
+    "rank": 15,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -214,246 +457,6 @@
     "term": "nscale pauses",
     "voices": 4,
     "z": 4.0
-   },
-   {
-    "baseline": 75,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era"
-     },
-     {
-      "source": "hn",
-      "title": "Unpopular opinion: YC needs complete leadership overhaul in the AI era"
-     },
-     {
-      "source": "hn",
-      "title": "Ask HN: Fixing bugs in AI era"
-     }
-    ],
-    "expected": 5.83,
-    "field": "ai",
-    "is_new": false,
-    "rank": 8,
-    "recent": 13,
-    "score": 5.48,
-    "sources": [
-     "arxiv",
-     "hn",
-     "media"
-    ],
-    "term": "ai era",
-    "voices": 13,
-    "z": 2.74
-   },
-   {
-    "baseline": 32,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Keal – formal verification of Rust in Lean 4"
-     },
-     {
-      "source": "hn",
-      "title": "A Reference of Formal Verification Tools"
-     },
-     {
-      "source": "hn",
-      "title": "Formal verification explained through a double-booked cinema seat"
-     }
-    ],
-    "expected": 2.49,
-    "field": "ai",
-    "is_new": false,
-    "rank": 9,
-    "recent": 9,
-    "score": 5.23,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "formal verification",
-    "voices": 9,
-    "z": 3.49
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
-     },
-     {
-      "source": "media",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
-     },
-     {
-      "source": "hn",
-      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 10,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "anthropic data",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "New Number Theory Results"
-     },
-     {
-      "source": "hn",
-      "title": "Would a shtuka over Spec(Z) prove effective results in number theory?"
-     },
-     {
-      "source": "arxiv",
-      "title": "LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 11,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "number theory",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 4,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "'Seven minutes to paralysis': UK defence tech chief warns of AI attacks"
-     },
-     {
-      "source": "hn",
-      "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline"
-     },
-     {
-      "source": "hn",
-      "title": "AI attacks government unemployment sites and disrupts opertaions"
-     }
-    ],
-    "expected": 0.31,
-    "field": "ai",
-    "is_new": false,
-    "rank": 12,
-    "recent": 6,
-    "score": 4.97,
-    "sources": [
-     "hn"
-    ],
-    "term": "ai attacks",
-    "voices": 6,
-    "z": 4.97
-   },
-   {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Amazon’s testing delivery robots that will carry packages to your door"
-     },
-     {
-      "source": "hn",
-      "title": "Amazon testing four-legged delivery robots in Austin"
-     },
-     {
-      "source": "hn",
-      "title": "AI delivery robots with guns shoot a door-blocking protester in simulations"
-     }
-    ],
-    "expected": 0.39,
-    "field": "ai",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 4.6,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "delivery robots",
-    "voices": 4,
-    "z": 3.06
-   },
-   {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI"
-     },
-     {
-      "source": "media",
-      "title": "Elizabeth Warren’s Next Target: AI Companies"
-     },
-     {
-      "source": "hn",
-      "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'"
-     }
-    ],
-    "expected": 0.39,
-    "field": "ai",
-    "is_new": false,
-    "rank": 14,
-    "recent": 4,
-    "score": 4.6,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "elizabeth warren",
-    "voices": 3,
-    "z": 3.06
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Mesh-LLM – Decentralized LLM inference across heterogeneous devices"
-     },
-     {
-      "source": "hn",
-      "title": "Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors"
-     },
-     {
-      "source": "arxiv",
-      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations"
-     }
-    ],
-    "expected": 0.0,
-    "field": "ai",
-    "is_new": true,
-    "rank": 15,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "llm inference across",
-    "voices": 3,
-    "z": 3.0
    }
   ],
   "other": [
@@ -550,6 +553,35 @@
     "examples": [
      {
       "source": "hn",
+      "title": "RIP Lee Majors – We salute you [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Lee Majors, who starred in 'The Six Million Dollar Man,' has died"
+     },
+     {
+      "source": "hn",
+      "title": "The Fall Guy and the Six Million Dollar Man Star Lee Majors Dies Aged 87"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 4,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "lee majors",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
       "title": "Tell HN: HCP/Terraform Cloud is still down"
      },
      {
@@ -564,7 +596,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 4,
+    "rank": 5,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -593,7 +625,7 @@
     "expected": 0.31,
     "field": "other",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 7,
     "score": 5.84,
     "sources": [
@@ -622,7 +654,7 @@
     "expected": 0.16,
     "field": "other",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 6,
     "score": 5.44,
     "sources": [
@@ -651,7 +683,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 7,
+    "rank": 8,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -680,7 +712,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 9,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -709,42 +741,13 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 9,
-    "recent": 5,
-    "score": 5.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "hargreaves lansdown",
-    "voices": 5,
-    "z": 5.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Lee Majors, who starred in 'The Six Million Dollar Man,' has died"
-     },
-     {
-      "source": "hn",
-      "title": "The Fall Guy and the Six Million Dollar Man Star Lee Majors Dies Aged 87"
-     },
-     {
-      "source": "hn",
-      "title": "Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
     "rank": 10,
     "recent": 5,
     "score": 5.0,
     "sources": [
      "hn"
     ],
-    "term": "lee majors",
+    "term": "hargreaves lansdown",
     "voices": 5,
     "z": 5.0
    },
@@ -807,6 +810,64 @@
     "z": 5.0
    },
    {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud"
+     },
+     {
+      "source": "hn",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders"
+     },
+     {
+      "source": "hn",
+      "title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 13,
+    "recent": 6,
+    "score": 4.97,
+    "sources": [
+     "hn"
+    ],
+    "term": "nasa roman",
+    "voices": 6,
+    "z": 4.97
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Find the encryption a quantum computer will break, and fix it. Free"
+     },
+     {
+      "source": "hn",
+      "title": "Using IBM's quantum computer to shuffle songs"
+     },
+     {
+      "source": "hn",
+      "title": "Does Breaking Bitcoin Really Require a Quantum Computer?"
+     }
+    ],
+    "expected": 0.7,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 7,
+    "score": 4.83,
+    "sources": [
+     "hn"
+    ],
+    "term": "quantum computer",
+    "voices": 7,
+    "z": 4.83
+   },
+   {
     "baseline": 1,
     "examples": [
      {
@@ -825,7 +886,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 13,
+    "rank": 15,
     "recent": 5,
     "score": 4.74,
     "sources": [
@@ -834,66 +895,6 @@
     "term": "active exploitation",
     "voices": 5,
     "z": 4.74
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Kodak brings back microfilm as a backup against digital data loss"
-     },
-     {
-      "source": "hn",
-      "title": "Kodak brings back microfilm: organizations seek nondigital ways of recordkeeping"
-     },
-     {
-      "source": "hn",
-      "title": "Fighting bit rot: Kodak brings back microfilm for 500-year data preservation"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "brings back microfilm",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Serbian explosives plant blast threatens already tight European TNT supply"
-     },
-     {
-      "source": "hn",
-      "title": "At least 11 killed and 1600 injured following blast at Serbian explosives plant"
-     },
-     {
-      "source": "hn",
-      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 15,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "serbian explosives plant",
-    "voices": 3,
-    "z": 3.0
    }
   ],
   "power": [
@@ -932,6 +933,36 @@
     "examples": [
      {
       "source": "media",
+      "title": "Far-right AfD poised for first major policy win in German state on regional broadcasting"
+     },
+     {
+      "source": "hn",
+      "title": "Far-right politician elected to lead German state for first time since WW2"
+     },
+     {
+      "source": "hn",
+      "title": "Far right takes power in German state for first time since World War Two"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 2,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "german state",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
      },
      {
@@ -946,7 +977,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 2,
+    "rank": 3,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -956,6 +987,35 @@
     "term": "wall around",
     "voices": 3,
     "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Donald Trump now controls the Copyright Office"
+     },
+     {
+      "source": "hn",
+      "title": "Shutdown bill gives executive branch control of US Copyright Office"
+     },
+     {
+      "source": "hn",
+      "title": "Congress Gives Trump Power over Copyright Office, Stoking A.I. Fears"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 3.78,
+    "sources": [
+     "hn"
+    ],
+    "term": "copyright office",
+    "voices": 4,
+    "z": 3.78
    },
    {
     "baseline": 6,
@@ -976,7 +1036,7 @@
     "expected": 0.47,
     "field": "power",
     "is_new": false,
-    "rank": 3,
+    "rank": 5,
     "recent": 3,
     "score": 3.14,
     "sources": [
@@ -988,33 +1048,33 @@
     "z": 2.09
    },
    {
-    "baseline": 1,
+    "baseline": 7,
     "examples": [
      {
       "source": "hn",
-      "title": "Shutdown bill gives executive branch control of US Copyright Office"
+      "title": "How do you handle rate limits when pulling market data from many exchanges?"
      },
      {
       "source": "hn",
-      "title": "Congress Gives Trump Power over Copyright Office, Stoking A.I. Fears"
+      "title": "US job market data from 68,952 company career-page postings (Dec 2026)"
      },
      {
       "source": "hn",
-      "title": "Senate passes funding bill that also gives Trump control over Copyright Office"
+      "title": "GB battery storage (BESS) revenue and market data"
      }
     ],
-    "expected": 0.08,
+    "expected": 0.54,
     "field": "power",
     "is_new": false,
-    "rank": 4,
-    "recent": 3,
-    "score": 2.81,
+    "rank": 6,
+    "recent": 4,
+    "score": 2.78,
     "sources": [
      "hn"
     ],
-    "term": "copyright office",
-    "voices": 3,
-    "z": 2.81
+    "term": "market data",
+    "voices": 4,
+    "z": 2.78
    },
    {
     "baseline": 4,
@@ -1035,7 +1095,7 @@
     "expected": 0.31,
     "field": "power",
     "is_new": false,
-    "rank": 5,
+    "rank": 7,
     "recent": 3,
     "score": 2.35,
     "sources": [
@@ -1046,35 +1106,34 @@
     "z": 2.35
    },
    {
-    "baseline": 367,
+    "baseline": 13,
     "examples": [
      {
-      "source": "media",
-      "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips"
+      "source": "hn",
+      "title": "Eight states sue Trump administration over deal to cancel offshore wind lease"
      },
      {
-      "source": "media",
-      "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks"
+      "source": "arxiv",
+      "title": "Risk-Aware Autonomous Inspection Planning for Offshore Wind Farms under Uncertain Wind-Dependent Energy Demand"
      },
      {
-      "source": "media",
-      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports"
+      "source": "arxiv",
+      "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms"
      }
     ],
-    "expected": 28.54,
+    "expected": 1.01,
     "field": "power",
     "is_new": false,
-    "rank": 6,
-    "recent": 34,
-    "score": 2.01,
+    "rank": 8,
+    "recent": 3,
+    "score": 2.1,
     "sources": [
      "arxiv",
-     "hn",
-     "media"
+     "hn"
     ],
-    "term": "data center",
-    "voices": 22,
-    "z": 1.0
+    "term": "offshore wind",
+    "voices": 3,
+    "z": 1.4
    }
   ],
   "semiconductor": [
@@ -1229,36 +1288,6 @@
     "z": 3.78
    },
    {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nvidia directors mull further delay in filing earnings report, Semafor says"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia races to meet earnings report deadline as directors mull further delay"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia directors mull further delay in filing earnings report"
-     }
-    ],
-    "expected": 0.0,
-    "field": "semiconductor",
-    "is_new": true,
-    "rank": 6,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "directors mull further",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
     "baseline": 12,
     "examples": [
      {
@@ -1277,16 +1306,46 @@
     "expected": 0.93,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 7,
-    "recent": 5,
-    "score": 4.39,
+    "rank": 6,
+    "recent": 6,
+    "score": 5.47,
     "sources": [
      "hn",
      "media"
     ],
     "term": "chip smuggling",
-    "voices": 4,
-    "z": 2.92
+    "voices": 5,
+    "z": 3.64
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia directors mull further delay in filing earnings report, Semafor says"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia races to meet earnings report deadline as directors mull further delay"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia directors mull further delay in filing earnings report"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "directors mull further",
+    "voices": 3,
+    "z": 3.0
    },
    {
     "baseline": 0,
@@ -1348,6 +1407,65 @@
     "z": 2.65
    },
    {
+    "baseline": 15,
+    "examples": [
+     {
+      "source": "arxiv",
+      "title": "Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Faster matrix multiplication formulas verified across 17B equations"
+     },
+     {
+      "source": "arxiv",
+      "title": "Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs"
+     }
+    ],
+    "expected": 1.17,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 3.91,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "matrix multiplication",
+    "voices": 5,
+    "z": 2.6
+   },
+   {
+    "baseline": 25,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "3M open-weight models, and what's inside one"
+     },
+     {
+      "source": "hn",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
+     },
+     {
+      "source": "hn",
+      "title": "Open-weight models are now dominating OpenRouter"
+     }
+    ],
+    "expected": 1.94,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 8,
+    "score": 3.53,
+    "sources": [
+     "hn"
+    ],
+    "term": "open-weight models",
+    "voices": 8,
+    "z": 3.53
+   },
+   {
     "baseline": 4,
     "examples": [
      {
@@ -1366,7 +1484,7 @@
     "expected": 0.31,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 12,
     "recent": 3,
     "score": 3.52,
     "sources": [
@@ -1396,7 +1514,7 @@
     "expected": 0.7,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 11,
+    "rank": 13,
     "recent": 5,
     "score": 3.3,
     "sources": [
@@ -1425,7 +1543,7 @@
     "expected": 0.31,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 12,
+    "rank": 14,
     "recent": 4,
     "score": 3.22,
     "sources": [
@@ -1434,36 +1552,6 @@
     "term": "china unveils",
     "voices": 4,
     "z": 3.22
-   },
-   {
-    "baseline": 13,
-    "examples": [
-     {
-      "source": "media",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
-     },
-     {
-      "source": "hn",
-      "title": "Routine Baidu Bug Report Just Exposed Its Hidden Stash of 6,144 Nvidia GPUs"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs"
-     }
-    ],
-    "expected": 1.01,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 3.16,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia gpus",
-    "voices": 4,
-    "z": 2.11
    },
    {
     "baseline": 6,
@@ -1484,7 +1572,7 @@
     "expected": 0.47,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 14,
+    "rank": 15,
     "recent": 3,
     "score": 3.14,
     "sources": [
@@ -1494,35 +1582,6 @@
     "term": "gb gpu",
     "voices": 3,
     "z": 2.09
-   },
-   {
-    "baseline": 25,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
-     },
-     {
-      "source": "hn",
-      "title": "Open-weight models are now dominating OpenRouter"
-     },
-     {
-      "source": "hn",
-      "title": "Open-weight models that run on a gaming GPU, can outperform PhD virologists"
-     }
-    ],
-    "expected": 1.94,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 15,
-    "recent": 7,
-    "score": 2.95,
-    "sources": [
-     "hn"
-    ],
-    "term": "open-weight models",
-    "voices": 7,
-    "z": 2.95
    }
   ]
  },

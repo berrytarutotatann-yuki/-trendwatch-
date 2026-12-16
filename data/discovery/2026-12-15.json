@@ -1083,6 +1083,35 @@
     "baseline": 13,
     "examples": [
      {
+      "source": "media",
+      "title": "Surging US power demand bolsters gas-to-nuclear strategy"
+     },
+     {
+      "source": "media",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise"
+     },
+     {
+      "source": "media",
+      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?"
+     }
+    ],
+    "expected": 1.01,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 4,
+    "score": 2.11,
+    "sources": [
+     "media"
+    ],
+    "term": "power demand",
+    "voices": 3,
+    "z": 2.11
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
       "source": "hn",
       "title": "Eight states sue Trump administration over deal to cancel offshore wind lease"
      },
@@ -1098,7 +1127,7 @@
     "expected": 1.01,
     "field": "power",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 3,
     "score": 2.1,
     "sources": [

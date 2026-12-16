@@ -47,6 +47,12 @@
   "origin": "auto",
   "score_at_add": 7.14
  },
+ "copyright office": {
+  "added": "2026-12-16",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.74
+ },
  "cyber incident": {
   "added": "2026-12-13",
   "field": "power",
@@ -101,12 +107,6 @@
   "origin": "auto",
   "score_at_add": 4.22
  },
- "huang return": {
-  "added": "2026-11-25",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 29.4
- },
  "huang testimony": {
   "added": "2026-12-08",
   "field": "semiconductor",
@@ -143,6 +143,12 @@
   "origin": "auto",
   "score_at_add": 10.5
  },
+ "openai skydive": {
+  "added": "2026-12-16",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 12.0
+ },
  "post quantum": {
   "added": "2026-12-09",
   "field": "ai",
@@ -166,12 +172,6 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.6
- },
- "tech outages": {
-  "added": "2026-11-25",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 24.0
  },
  "wall around": {
   "added": "2026-12-12",

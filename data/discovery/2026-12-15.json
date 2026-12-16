@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-15",
  "docs_baseline": 114947,
- "docs_recent": 8562,
+ "docs_recent": 9785,
  "fields": {
   "ai": [
    {
@@ -26,44 +26,104 @@
     "field": "ai",
     "is_new": true,
     "rank": 1,
-    "recent": 11,
-    "score": 16.5,
+    "recent": 13,
+    "score": 19.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gpt-6.3 astra",
-    "voices": 11,
-    "z": 11.0
+    "voices": 12,
+    "z": 13.0
    },
    {
     "baseline": 0,
     "examples": [
      {
-      "source": "hn",
-      "title": "Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, and the War on Open AI"
+      "source": "media",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
      },
      {
       "source": "hn",
-      "title": "Notes on the TRACE Act"
+      "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival"
      },
      {
       "source": "hn",
-      "title": "U.S. House of Representatives – Trace Act [pdf]"
+      "title": "Opensky (An open-source alternative to OpenAI Skydive)"
      }
     ],
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
     "rank": 2,
-    "recent": 10,
-    "score": 10.0,
+    "recent": 8,
+    "score": 12.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai skydive",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act"
+     },
+     {
+      "source": "hn",
+      "title": "TRACE Act would require AI model platforms to collect IDs"
+     },
+     {
+      "source": "hn",
+      "title": "Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, and the War on Open AI"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 3,
+    "recent": 12,
+    "score": 12.0,
     "sources": [
      "hn"
     ],
     "term": "trace act",
-    "voices": 10,
-    "z": 10.0
+    "voices": 12,
+    "z": 12.0
+   },
+   {
+    "baseline": 61,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
+     },
+     {
+      "source": "hn",
+      "title": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI"
+     },
+     {
+      "source": "hn",
+      "title": "Dario Amodei: The 60 Minutes Interview"
+     }
+    ],
+    "expected": 4.74,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 20,
+    "score": 9.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "dario amodei",
+    "voices": 19,
+    "z": 6.37
    },
    {
     "baseline": 2,
@@ -84,7 +144,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
+    "rank": 5,
     "recent": 7,
     "score": 9.55,
     "sources": [
@@ -114,7 +174,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 4,
+    "rank": 6,
     "recent": 7,
     "score": 9.14,
     "sources": [
@@ -126,34 +186,35 @@
     "z": 6.09
    },
    {
-    "baseline": 61,
+    "baseline": 570,
     "examples": [
      {
       "source": "media",
-      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
+      "title": "A new kind of cyberattack is targeting coding agents"
      },
      {
       "source": "hn",
-      "title": "Dario Amodei: The 60 Minutes Interview"
+      "title": "Show HN: Swfactory – papers, releases and threads on AI coding agents"
      },
      {
       "source": "hn",
-      "title": "Extended Interview: Anthropic CEO Dario Amodei [video]"
+      "title": "Show HN: Real DeepSeek V4.1 Flash API costs for coding agents (cache + ZDR)"
      }
     ],
-    "expected": 4.74,
+    "expected": 44.33,
     "field": "ai",
     "is_new": false,
-    "rank": 5,
-    "recent": 19,
-    "score": 8.92,
+    "rank": 7,
+    "recent": 73,
+    "score": 8.52,
     "sources": [
+     "arxiv",
      "hn",
      "media"
     ],
-    "term": "dario amodei",
-    "voices": 18,
-    "z": 5.95
+    "term": "coding agents",
+    "voices": 73,
+    "z": 4.26
    },
    {
     "baseline": 74,
@@ -174,7 +235,7 @@
     "expected": 5.76,
     "field": "ai",
     "is_new": false,
-    "rank": 6,
+    "rank": 8,
     "recent": 16,
     "score": 7.88,
     "sources": [
@@ -205,7 +266,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 7,
+    "rank": 9,
     "recent": 5,
     "score": 6.44,
     "sources": [
@@ -215,6 +276,36 @@
     "term": "anthropic data",
     "voices": 5,
     "z": 4.29
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports"
+     },
+     {
+      "source": "media",
+      "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 10,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "apple delays",
+    "voices": 4,
+    "z": 4.0
    },
    {
     "baseline": 0,
@@ -235,7 +326,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 8,
+    "rank": 11,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -247,35 +338,34 @@
     "z": 4.0
    },
    {
-    "baseline": 570,
+    "baseline": 21,
     "examples": [
      {
-      "source": "media",
-      "title": "A new kind of cyberattack is targeting coding agents"
+      "source": "hn",
+      "title": "MiniMax Sparse Attention 2: Efficient Long-Context Modeling at Frontier Scale"
      },
      {
-      "source": "hn",
-      "title": "Organizing Parallel Coding Agents Without Drowning in Reviews"
+      "source": "arxiv",
+      "title": "Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers"
      },
      {
-      "source": "hn",
-      "title": "Show HN: AGY MPM Kit – Guardrails, hooks, and isolated review for coding agents"
+      "source": "arxiv",
+      "title": "Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference"
      }
     ],
-    "expected": 44.33,
+    "expected": 1.63,
     "field": "ai",
     "is_new": false,
-    "rank": 9,
-    "recent": 63,
-    "score": 5.54,
+    "rank": 12,
+    "recent": 8,
+    "score": 5.89,
     "sources": [
      "arxiv",
-     "hn",
-     "media"
+     "hn"
     ],
-    "term": "coding agents",
-    "voices": 63,
-    "z": 2.77
+    "term": "sparse attention",
+    "voices": 6,
+    "z": 3.92
    },
    {
     "baseline": 2,
@@ -296,7 +386,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 10,
+    "rank": 13,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -306,6 +396,36 @@
     "term": "number theory",
     "voices": 4,
     "z": 3.58
+   },
+   {
+    "baseline": 25,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Unveils Redesigned Personal Agent for Gemini"
+     },
+     {
+      "source": "media",
+      "title": "The Personal Agent Protocol Is Here. Many Brands Aren’t Ready"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS"
+     }
+    ],
+    "expected": 1.94,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 8,
+    "score": 5.29,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "personal agent",
+    "voices": 8,
+    "z": 3.53
    },
    {
     "baseline": 8,
@@ -326,7 +446,7 @@
     "expected": 0.62,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 15,
     "recent": 5,
     "score": 5.16,
     "sources": [
@@ -336,126 +456,6 @@
     "term": "ai cyberattacks",
     "voices": 5,
     "z": 3.44
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Apple Launches Completely Redesigned Apple Health App For iPhone And More"
-     },
-     {
-      "source": "media",
-      "title": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try."
-     },
-     {
-      "source": "hn",
-      "title": "The redesigned Apple Health app is now available"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 12,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "health app",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Muse AI now has a Windows app"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: AutoDoc – Windows app that turns clicks into local process guides"
-     },
-     {
-      "source": "hn",
-      "title": "I built an offline Windows app to auto-blur faces and license plates in 4K"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "windows app",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 21,
-    "examples": [
-     {
-      "source": "arxiv",
-      "title": "Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers"
-     },
-     {
-      "source": "arxiv",
-      "title": "Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference"
-     },
-     {
-      "source": "arxiv",
-      "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding"
-     }
-    ],
-    "expected": 1.63,
-    "field": "ai",
-    "is_new": false,
-    "rank": 14,
-    "recent": 7,
-    "score": 4.96,
-    "sources": [
-     "arxiv",
-     "hn"
-    ],
-    "term": "sparse attention",
-    "voices": 6,
-    "z": 3.31
-   },
-   {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI"
-     },
-     {
-      "source": "media",
-      "title": "Elizabeth Warren’s Next Target: AI Companies"
-     },
-     {
-      "source": "hn",
-      "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'"
-     }
-    ],
-    "expected": 0.39,
-    "field": "ai",
-    "is_new": false,
-    "rank": 15,
-    "recent": 4,
-    "score": 4.6,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "elizabeth warren",
-    "voices": 3,
-    "z": 3.06
    }
   ],
   "other": [
@@ -509,15 +509,44 @@
     "field": "other",
     "is_new": false,
     "rank": 2,
-    "recent": 14,
-    "score": 6.25,
+    "recent": 17,
+    "score": 8.2,
     "sources": [
      "hn",
      "media"
     ],
     "term": "data breach",
-    "voices": 13,
-    "z": 4.17
+    "voices": 16,
+    "z": 5.46
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Terraform Cloud Is Back"
+     },
+     {
+      "source": "hn",
+      "title": "Tell HN: HCP/Terraform Cloud is still down"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "terraform cloud",
+    "voices": 7,
+    "z": 7.0
    },
    {
     "baseline": 0,
@@ -538,7 +567,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 3,
+    "rank": 4,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -549,33 +578,34 @@
     "z": 6.0
    },
    {
-    "baseline": 0,
+    "baseline": 3,
     "examples": [
      {
-      "source": "hn",
-      "title": "Tell HN: HCP/Terraform Cloud is still down"
+      "source": "media",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets"
      },
      {
       "source": "hn",
-      "title": "Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative"
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide"
      },
      {
       "source": "hn",
-      "title": "I learned about the Terraform Cloud breach from a failed deploy"
+      "title": "Massachusetts court blocks Kalshi from offering sports betting in the state"
      }
     ],
-    "expected": 0.0,
+    "expected": 0.23,
     "field": "other",
-    "is_new": true,
-    "rank": 4,
-    "recent": 6,
-    "score": 6.0,
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 5.09,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "terraform cloud",
-    "voices": 6,
-    "z": 6.0
+    "term": "sports betting",
+    "voices": 4,
+    "z": 3.39
    },
    {
     "baseline": 0,
@@ -596,7 +626,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 5,
+    "rank": 6,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -625,7 +655,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 6,
+    "rank": 7,
     "recent": 5,
     "score": 5.0,
     "sources": [
@@ -654,7 +684,7 @@
     "expected": 0.7,
     "field": "other",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 7,
     "score": 4.83,
     "sources": [
@@ -669,29 +699,117 @@
     "examples": [
      {
       "source": "hn",
-      "title": "Find the encryption a quantum computer will break, and fix it. Free"
+      "title": "Show HN: yolo attempt to put JavaScript+WASM on bare metal"
      },
      {
       "source": "hn",
-      "title": "Using IBM's quantum computer to shuffle songs"
+      "title": "TamaGo – bare metal Go from embedded to confidential VMs"
      },
      {
       "source": "hn",
-      "title": "Does Breaking Bitcoin Really Require a Quantum Computer?"
+      "title": "From Bare Metal to Programmable Infrastructure"
      }
     ],
     "expected": 0.7,
     "field": "other",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 7,
     "score": 4.83,
     "sources": [
      "hn"
     ],
-    "term": "quantum computer",
+    "term": "bare metal",
     "voices": 7,
     "z": 4.83
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults"
+     },
+     {
+      "source": "hn",
+      "title": "Blood test for multiple cancers gets FDA approval despite failing large trial"
+     },
+     {
+      "source": "hn",
+      "title": "First FDA Approval for Multi-Cancer Blood Test"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "fda approval",
+    "voices": 4,
+    "z": 3.22
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Christmascene: The Smallest Christmas Tree"
+     },
+     {
+      "source": "hn",
+      "title": "Cut-and-fold satellite ornament for the Christmas tree"
+     },
+     {
+      "source": "hn",
+      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics"
+     }
+    ],
+    "expected": 0.47,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 4.57,
+    "sources": [
+     "hn"
+    ],
+    "term": "christmas tree",
+    "voices": 6,
+    "z": 4.57
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "HCP Terraform Restored Service"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: Alternatives to HashiCorp HCP Terraform"
+     },
+     {
+      "source": "hn",
+      "title": "HashiCorp HCP Terraform is still down after the weekend"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 5,
+    "score": 4.51,
+    "sources": [
+     "hn"
+    ],
+    "term": "hcp terraform",
+    "voices": 5,
+    "z": 4.51
    },
    {
     "baseline": 2,
@@ -712,7 +830,7 @@
     "expected": 0.16,
     "field": "other",
     "is_new": false,
-    "rank": 9,
+    "rank": 13,
     "recent": 5,
     "score": 4.51,
     "sources": [
@@ -741,7 +859,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 10,
+    "rank": 14,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -771,7 +889,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 11,
+    "rank": 15,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -781,124 +899,6 @@
     "term": "serbian explosives plant",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Spotify lays off 400 people as part of broad restructuring exercise"
-     },
-     {
-      "source": "hn",
-      "title": "Spotify lays off 5% of their workforce"
-     },
-     {
-      "source": "hn",
-      "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 12,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "spotify lays",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
-     },
-     {
-      "source": "media",
-      "title": "Apple is delaying Siri Recap and Live Rewind"
-     },
-     {
-      "source": "hn",
-      "title": "Apple Delaying the Launch of Siri Recap and Live Rewind for Apple Watch"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 13,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "recap and live",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Show HN: Pre-Registered Audit of Meta's Universal Brain Model on Stroke EEG"
-     },
-     {
-      "source": "hn",
-      "title": "Universal Brainrot: Perspective on Meta's Universal Brain Model"
-     },
-     {
-      "source": "hn",
-      "title": "Universal Brain Model – Trained on 113,000 hours of EEG, MEG, intracranial, fMRI"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "universal brain model",
-    "voices": 4,
-    "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "The Enduring Pop Culture Life of 'American Pie'"
-     },
-     {
-      "source": "hn",
-      "title": "'American Pie' – the meaning and recording behind Don McLean's classic song"
-     },
-     {
-      "source": "hn",
-      "title": "Don McLean, singer of American Pie, dies at 81"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 15,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "american pie",
-    "voices": 4,
-    "z": 4.0
    }
   ],
   "power": [
@@ -933,6 +933,35 @@
     "z": 3.78
    },
    {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Moving the Copyright Office: A Bad Idea When Done as Congress Just Did"
+     },
+     {
+      "source": "hn",
+      "title": "Donald Trump now controls the Copyright Office"
+     },
+     {
+      "source": "hn",
+      "title": "Shutdown bill gives executive branch control of US Copyright Office"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 5,
+    "score": 4.74,
+    "sources": [
+     "hn"
+    ],
+    "term": "copyright office",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -951,7 +980,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 2,
+    "rank": 3,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -961,35 +990,6 @@
     "term": "wall around",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 1,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Donald Trump now controls the Copyright Office"
-     },
-     {
-      "source": "hn",
-      "title": "Shutdown bill gives executive branch control of US Copyright Office"
-     },
-     {
-      "source": "hn",
-      "title": "Congress Gives Trump Power over Copyright Office, Stoking A.I. Fears"
-     }
-    ],
-    "expected": 0.08,
-    "field": "power",
-    "is_new": false,
-    "rank": 3,
-    "recent": 4,
-    "score": 3.78,
-    "sources": [
-     "hn"
-    ],
-    "term": "copyright office",
-    "voices": 4,
-    "z": 3.78
    },
    {
     "baseline": 4,
@@ -1261,6 +1261,35 @@
     "z": 4.0
    },
    {
+    "baseline": 26,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Open-weight models are a powerful check on market leaders"
+     },
+     {
+      "source": "hn",
+      "title": "3M open-weight models, and what's inside one"
+     },
+     {
+      "source": "hn",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
+     }
+    ],
+    "expected": 2.02,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 8,
+    "score": 3.44,
+    "sources": [
+     "hn"
+    ],
+    "term": "open-weight models",
+    "voices": 8,
+    "z": 3.44
+   },
+   {
     "baseline": 5,
     "examples": [
      {
@@ -1279,7 +1308,7 @@
     "expected": 0.39,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 3,
     "score": 3.32,
     "sources": [
@@ -1309,7 +1338,7 @@
     "expected": 0.7,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 5,
     "score": 3.3,
     "sources": [
@@ -1338,7 +1367,7 @@
     "expected": 1.09,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 4,
     "score": 3.02,
     "sources": [
@@ -1350,33 +1379,34 @@
     "z": 2.01
    },
    {
-    "baseline": 26,
+    "baseline": 15,
     "examples": [
      {
-      "source": "hn",
-      "title": "3M open-weight models, and what's inside one"
+      "source": "media",
+      "title": "Nvidia’s stock gives back its Huang bump entirely"
+     },
+     {
+      "source": "media",
+      "title": "Just how shady is Trump’s Nvidia stock?"
      },
      {
       "source": "hn",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
-     },
-     {
-      "source": "hn",
-      "title": "Open-weight models are now dominating OpenRouter"
+      "title": "We're Pulling Our Nvidia Stock Pick. It's Time to Take Losses and Move On"
      }
     ],
-    "expected": 2.02,
+    "expected": 1.17,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 9,
-    "recent": 7,
-    "score": 2.86,
+    "rank": 10,
+    "recent": 4,
+    "score": 2.89,
     "sources": [
-     "hn"
+     "hn",
+     "media"
     ],
-    "term": "open-weight models",
-    "voices": 7,
-    "z": 2.86
+    "term": "nvidia stock",
+    "voices": 4,
+    "z": 1.92
    },
    {
     "baseline": 44,
@@ -1397,7 +1427,7 @@
     "expected": 3.42,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 11,
     "recent": 7,
     "score": 2.55,
     "sources": [
@@ -1427,7 +1457,7 @@
     "expected": 0.78,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 11,
+    "rank": 12,
     "recent": 3,
     "score": 2.5,
     "sources": [
@@ -1437,6 +1467,36 @@
     "term": "china chip",
     "voices": 3,
     "z": 1.67
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation"
+     },
+     {
+      "source": "media",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+     },
+     {
+      "source": "hn",
+      "title": "ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 3,
+    "score": 2.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia chip",
+    "voices": 3,
+    "z": 1.57
    }
   ]
  },

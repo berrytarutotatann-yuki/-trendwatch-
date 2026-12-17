@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-16",
  "docs_baseline": 115753,
- "docs_recent": 8213,
+ "docs_recent": 9346,
  "fields": {
   "ai": [
    {
@@ -26,15 +26,15 @@
     "field": "ai",
     "is_new": true,
     "rank": 1,
-    "recent": 13,
-    "score": 19.5,
+    "recent": 19,
+    "score": 28.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "gpt-6.3 astra",
-    "voices": 12,
-    "z": 13.0
+    "voices": 18,
+    "z": 19.0
    },
    {
     "baseline": 0,
@@ -49,22 +49,52 @@
      },
      {
       "source": "hn",
-      "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival"
+      "title": "OpenAI's Skydive could make computers easier for people with disabilities"
      }
     ],
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
     "rank": 2,
-    "recent": 9,
-    "score": 13.5,
+    "recent": 11,
+    "score": 16.5,
     "sources": [
      "hn",
      "media"
     ],
     "term": "openai skydive",
+    "voices": 11,
+    "z": 11.0
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+     },
+     {
+      "source": "media",
+      "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models"
+     },
+     {
+      "source": "hn",
+      "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks"
+     }
+    ],
+    "expected": 0.47,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 9,
+    "score": 10.57,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "states sue",
     "voices": 9,
-    "z": 9.0
+    "z": 7.05
    },
    {
     "baseline": 1,
@@ -85,7 +115,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
+    "rank": 4,
     "recent": 11,
     "score": 10.52,
     "sources": [
@@ -114,7 +144,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 4,
+    "rank": 5,
     "recent": 7,
     "score": 9.55,
     "sources": [
@@ -134,26 +164,56 @@
      },
      {
       "source": "hn",
-      "title": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI"
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks"
      },
      {
       "source": "hn",
-      "title": "Dario Amodei: The 60 Minutes Interview"
+      "title": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI"
      }
     ],
     "expected": 4.82,
     "field": "ai",
     "is_new": false,
-    "rank": 5,
-    "recent": 19,
-    "score": 8.81,
+    "rank": 6,
+    "recent": 20,
+    "score": 9.44,
     "sources": [
      "hn",
      "media"
     ],
     "term": "dario amodei",
-    "voices": 18,
-    "z": 5.88
+    "voices": 19,
+    "z": 6.29
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Vance’s Globalism Remarks Set Tone for G20 Summit"
+     },
+     {
+      "source": "media",
+      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports"
+     },
+     {
+      "source": "media",
+      "title": "G20 Summit Faces Low Expectations for Progress"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 7,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "g20 summit",
+    "voices": 4,
+    "z": 6.0
    },
    {
     "baseline": 5,
@@ -174,7 +234,7 @@
     "expected": 0.39,
     "field": "ai",
     "is_new": false,
-    "rank": 6,
+    "rank": 8,
     "recent": 7,
     "score": 8.41,
     "sources": [
@@ -184,6 +244,35 @@
     "term": "gemini agent",
     "voices": 7,
     "z": 5.61
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time"
+     },
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time"
+     }
+    ],
+    "expected": 0.47,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 10,
+    "score": 7.87,
+    "sources": [
+     "hn"
+    ],
+    "term": "elliptic curve discrete",
+    "voices": 9,
+    "z": 7.87
    },
    {
     "baseline": 3,
@@ -204,7 +293,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 7,
+    "rank": 10,
     "recent": 6,
     "score": 7.79,
     "sources": [
@@ -214,6 +303,66 @@
     "term": "anthropic data",
     "voices": 6,
     "z": 5.19
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 11,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ftc settlement",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 25,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Unveils Redesigned Personal Agent for Gemini"
+     },
+     {
+      "source": "media",
+      "title": "The Personal Agent Protocol Is Here. Many Brands Aren’t Ready"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac"
+     }
+    ],
+    "expected": 1.94,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 9,
+    "score": 6.17,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "personal agent",
+    "voices": 9,
+    "z": 4.11
    },
    {
     "baseline": 0,
@@ -234,7 +383,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 8,
+    "rank": 13,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -264,7 +413,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 9,
+    "rank": 14,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -276,185 +425,34 @@
     "z": 4.0
    },
    {
-    "baseline": 2,
+    "baseline": 1,
     "examples": [
      {
       "source": "media",
-      "title": "Data Governance In Automated Systems: Where Human Ownership Matters"
+      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids"
      },
      {
-      "source": "hn",
-      "title": "Data Governance at the Edge: Stop Data Swamps Before Telemetry Hits the Cloud"
+      "source": "media",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement"
      },
      {
-      "source": "arxiv",
-      "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance"
+      "source": "media",
+      "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement"
      }
     ],
-    "expected": 0.16,
-    "field": "ai",
-    "is_new": false,
-    "rank": 10,
-    "recent": 3,
-    "score": 5.29,
-    "sources": [
-     "arxiv",
-     "hn",
-     "media"
-    ],
-    "term": "data governance",
-    "voices": 3,
-    "z": 2.65
-   },
-   {
-    "baseline": 25,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Google Unveils Redesigned Personal Agent for Gemini"
-     },
-     {
-      "source": "media",
-      "title": "The Personal Agent Protocol Is Here. Many Brands Aren’t Ready"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS"
-     }
-    ],
-    "expected": 1.94,
-    "field": "ai",
-    "is_new": false,
-    "rank": 11,
-    "recent": 8,
-    "score": 5.29,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "personal agent",
-    "voices": 8,
-    "z": 3.53
-   },
-   {
-    "baseline": 8,
-    "examples": [
-     {
-      "source": "media",
-      "title": "AI Cyberattacks Are Bringing Government Services To A Standstill"
-     },
-     {
-      "source": "media",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
-     },
-     {
-      "source": "media",
-      "title": "Researchers derailed AI cyberattacks with video games"
-     }
-    ],
-    "expected": 0.62,
-    "field": "ai",
-    "is_new": false,
-    "rank": 12,
-    "recent": 5,
-    "score": 5.16,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "ai cyberattacks",
-    "voices": 5,
-    "z": 3.44
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Apple Launches Completely Redesigned Apple Health App For iPhone And More"
-     },
-     {
-      "source": "media",
-      "title": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try."
-     },
-     {
-      "source": "hn",
-      "title": "The redesigned Apple Health app is now available"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 13,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "health app",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
-     },
-     {
-      "source": "hn",
-      "title": "Security lab Irregular, linked to rogue agent breaches, raises $200M"
-     },
-     {
-      "source": "hn",
-      "title": "Goodfire raises $200M in bid to understand AI"
-     }
-    ],
-    "expected": 0.23,
-    "field": "ai",
-    "is_new": false,
-    "rank": 14,
-    "recent": 4,
-    "score": 5.09,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "raises 200m",
-    "voices": 4,
-    "z": 3.39
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Muse AI now has a Windows app"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: AutoDoc – Windows app that turns clicks into local process guides"
-     },
-     {
-      "source": "hn",
-      "title": "I built an offline Windows app to auto-blur faces and license plates in 4K"
-     }
-    ],
-    "expected": 0.23,
+    "expected": 0.08,
     "field": "ai",
     "is_new": false,
     "rank": 15,
     "recent": 4,
-    "score": 5.09,
+    "score": 5.67,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "windows app",
-    "voices": 4,
-    "z": 3.39
+    "term": "google agrees",
+    "voices": 3,
+    "z": 3.78
    }
   ],
   "other": [
@@ -508,15 +506,44 @@
     "field": "other",
     "is_new": false,
     "rank": 2,
-    "recent": 17,
-    "score": 8.31,
+    "recent": 18,
+    "score": 8.96,
     "sources": [
      "hn",
      "media"
     ],
     "term": "data breach",
-    "voices": 16,
-    "z": 5.54
+    "voices": 17,
+    "z": 5.97
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "macOS 27.2 on a Raspberry Pi 5 (bare metal) [video]"
+     },
+     {
+      "source": "hn",
+      "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: yolo attempt to put JavaScript+WASM on bare metal"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 3,
+    "recent": 9,
+    "score": 6.58,
+    "sources": [
+     "hn"
+    ],
+    "term": "bare metal",
+    "voices": 9,
+    "z": 6.58
    },
    {
     "baseline": 0,
@@ -537,7 +564,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 3,
+    "rank": 4,
     "recent": 6,
     "score": 6.0,
     "sources": [
@@ -546,6 +573,36 @@
     "term": "lee majors",
     "voices": 6,
     "z": 6.0
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Grail's Galleri becomes first multi-cancer blood test to win US approval"
+     },
+     {
+      "source": "hn",
+      "title": "FDA Approves First Blood Test to Screen for Cancers at Once"
+     },
+     {
+      "source": "hn",
+      "title": "Blood test for multiple cancers gets FDA approval despite failing large trial"
+     }
+    ],
+    "expected": 0.54,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 5,
+    "score": 5.38,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "blood test",
+    "voices": 5,
+    "z": 3.59
    },
    {
     "baseline": 3,
@@ -566,7 +623,7 @@
     "expected": 0.23,
     "field": "other",
     "is_new": false,
-    "rank": 4,
+    "rank": 6,
     "recent": 4,
     "score": 5.09,
     "sources": [
@@ -578,33 +635,33 @@
     "z": 3.39
    },
    {
-    "baseline": 8,
+    "baseline": 4,
     "examples": [
      {
       "source": "hn",
-      "title": "Show HN: yolo attempt to put JavaScript+WASM on bare metal"
+      "title": "Tell HN: It's \"IBM's HCP Terraform Breach\", Not \"HashiCorp's\""
      },
      {
       "source": "hn",
-      "title": "TamaGo – bare metal Go from embedded to confidential VMs"
+      "title": "IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+"
      },
      {
       "source": "hn",
-      "title": "From Bare Metal to Programmable Infrastructure"
+      "title": "HCP Terraform Restored Service"
      }
     ],
-    "expected": 0.62,
+    "expected": 0.31,
     "field": "other",
     "is_new": false,
-    "rank": 5,
-    "recent": 7,
-    "score": 5.01,
+    "rank": 7,
+    "recent": 6,
+    "score": 4.97,
     "sources": [
      "hn"
     ],
-    "term": "bare metal",
-    "voices": 7,
-    "z": 5.01
+    "term": "hcp terraform",
+    "voices": 6,
+    "z": 4.97
    },
    {
     "baseline": 4,
@@ -625,7 +682,7 @@
     "expected": 0.31,
     "field": "other",
     "is_new": false,
-    "rank": 6,
+    "rank": 8,
     "recent": 4,
     "score": 4.83,
     "sources": [
@@ -655,7 +712,7 @@
     "expected": 0.78,
     "field": "other",
     "is_new": false,
-    "rank": 7,
+    "rank": 9,
     "recent": 7,
     "score": 4.67,
     "sources": [
@@ -684,7 +741,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 8,
+    "rank": 10,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -714,7 +771,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 9,
+    "rank": 11,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -722,6 +779,36 @@
      "media"
     ],
     "term": "apple begins",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Congress approves legislation to lift US ban on supersonic airplanes"
+     },
+     {
+      "source": "hn",
+      "title": "Congress Passes Bill to End Ban on Supersonic Flight"
+     },
+     {
+      "source": "hn",
+      "title": "Senate Votes to End 53-Year Ban on Supersonic Flights over U.S."
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ban on supersonic",
     "voices": 3,
     "z": 3.0
    },
@@ -744,7 +831,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 10,
+    "rank": 13,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -754,36 +841,6 @@
     "term": "recap and live",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 7,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Grail's Galleri becomes first multi-cancer blood test to win US approval"
-     },
-     {
-      "source": "hn",
-      "title": "Blood test for multiple cancers gets FDA approval despite failing large trial"
-     },
-     {
-      "source": "hn",
-      "title": "First FDA Approval for Multi-Cancer Blood Test"
-     }
-    ],
-    "expected": 0.54,
-    "field": "other",
-    "is_new": false,
-    "rank": 11,
-    "recent": 4,
-    "score": 4.17,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "blood test",
-    "voices": 4,
-    "z": 2.78
    },
    {
     "baseline": 7,
@@ -804,7 +861,7 @@
     "expected": 0.54,
     "field": "other",
     "is_new": false,
-    "rank": 12,
+    "rank": 14,
     "recent": 4,
     "score": 4.17,
     "sources": [
@@ -834,7 +891,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 13,
+    "rank": 15,
     "recent": 4,
     "score": 4.0,
     "sources": [
@@ -843,65 +900,6 @@
     "term": "american pie",
     "voices": 4,
     "z": 4.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Don McLean has died"
-     },
-     {
-      "source": "hn",
-      "title": "'American Pie' – the meaning and recording behind Don McLean's classic song"
-     },
-     {
-      "source": "hn",
-      "title": "Don McLean, singer of American Pie, dies at 81"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 14,
-    "recent": 4,
-    "score": 4.0,
-    "sources": [
-     "hn"
-    ],
-    "term": "don mclean",
-    "voices": 4,
-    "z": 4.0
-   },
-   {
-    "baseline": 71,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Xbox lifts bans triggered by profane GTA VI achievement"
-     },
-     {
-      "source": "media",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined"
-     },
-     {
-      "source": "hn",
-      "title": "How a GTA VI script hook works"
-     }
-    ],
-    "expected": 5.52,
-    "field": "other",
-    "is_new": false,
-    "rank": 15,
-    "recent": 12,
-    "score": 3.8,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "gta vi",
-    "voices": 9,
-    "z": 2.54
    }
   ],
   "power": [
@@ -1213,26 +1211,56 @@
      },
      {
       "source": "hn",
-      "title": "The offline digital euro: renting space on a chip"
+      "title": "How Cash-Like Will the Digital Euro Be, Really?"
      },
      {
       "source": "hn",
-      "title": "EU secures agreement on digital Euro"
+      "title": "The offline digital euro: renting space on a chip"
      }
     ],
     "expected": 0.31,
     "field": "semiconductor",
     "is_new": false,
     "rank": 2,
-    "recent": 6,
-    "score": 7.45,
+    "recent": 7,
+    "score": 8.76,
     "sources": [
      "hn",
      "media"
     ],
     "term": "digital euro",
-    "voices": 6,
-    "z": 4.97
+    "voices": 7,
+    "z": 5.84
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist"
+     },
+     {
+      "source": "hn",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips"
+     },
+     {
+      "source": "hn",
+      "title": "Stolen Nvidia chips worth $200M recovered from trailers in California"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 3,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "stolen nvidia chips",
+    "voices": 3,
+    "z": 3.0
    },
    {
     "baseline": 2,
@@ -1253,7 +1281,7 @@
     "expected": 0.16,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 3,
+    "rank": 4,
     "recent": 3,
     "score": 3.97,
     "sources": [
@@ -1283,7 +1311,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 4,
+    "rank": 5,
     "recent": 4,
     "score": 3.46,
     "sources": [
@@ -1313,7 +1341,7 @@
     "expected": 1.09,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 4,
     "score": 3.02,
     "sources": [
@@ -1323,6 +1351,95 @@
     "term": "chip smuggling",
     "voices": 4,
     "z": 2.01
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Jensen Huang 'admits to more affairs with foreign nationals'"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang admits to at least two more affairs with foreign nationals"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia's Huang admitted to affairs with more foreign nationals, sources say"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "foreign nationals",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 16,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s stock gives back its Huang bump entirely"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia stock halves from October's record high"
+     },
+     {
+      "source": "hn",
+      "title": "We're Pulling Our Nvidia Stock Pick. It's Time to Take Losses and Move On"
+     }
+    ],
+    "expected": 1.24,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 4,
+    "score": 2.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia stock",
+    "voices": 4,
+    "z": 1.84
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings"
+     },
+     {
+      "source": "hn",
+      "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies"
+     },
+     {
+      "source": "hn",
+      "title": "New York’s Attorney General Opens Investigation Into Nvidia"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 3,
+    "score": 2.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "attorney general",
+    "voices": 3,
+    "z": 1.57
    },
    {
     "baseline": 28,
@@ -1343,7 +1460,7 @@
     "expected": 2.18,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 10,
     "recent": 6,
     "score": 2.14,
     "sources": [

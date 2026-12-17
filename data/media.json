@@ -22,6 +22,17 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXB5YmkxMi15dGRGMVBZN2VVNDZUR2VTUXJoX0NLTkdnQ1Y1LUdZLUo2bGRPUmZOamd6cEZhSklGMVhPeXdoMGNjcXFNNUJfYmtSYzk2V0hMN1ExNFNOSGh0T2oxcVRiallqR3dOWFI3YS1KNE00QW1NSWd6TGxidjVhZnlWSDVGSVlrVUdJa1N1SGJTNzIzQ3JsOTNCSG9HWk5wUklzR1M1akUwU3RQVW5OX29WN290RmtxTk9mSF9LeEU",
    "voice": "reuters"
   },
+  "media:0005c1b3a907691311efde3b": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:0005c1b3a907691311efde3b",
+   "published": "2026-12-17T12:29:00+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "BOE Keeps Rates on Hold in Surprise 5-4 Decision",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video",
+   "voice": "bloomberg"
+  },
   "media:0008695095e86ae5f0523052": {
    "date": "2026-11-10",
    "fields": [],
@@ -4795,6 +4806,20 @@
    "url": "https://wsj.com/arts-culture/books/readers-clash-over-the-use-of-ai-in-literature-44faffa0",
    "voice": "wsj"
   },
+  "media:061d6593f35ee6afc7c497bf": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai",
+    "semiconductor"
+   ],
+   "id": "media:061d6593f35ee6afc7c497bf",
+   "published": "2026-12-17T08:01:06+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "Leading-Edge Processes For The AI Era",
+   "url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era",
+   "voice": "semiconductor_engineering"
+  },
   "media:0624383c0dd91e4c2073bdb2": {
    "date": "2026-10-14",
    "fields": [],
@@ -5138,15 +5163,15 @@
    "voice": "forbes"
   },
   "media:067c2342023596e1425fadb2": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "fields": [
     "semiconductor"
    ],
    "id": "media:067c2342023596e1425fadb2",
-   "published": "2026-12-16T16:39:47+00:00",
+   "published": "2026-12-17T04:56:53+00:00",
    "publisher": "reuters",
    "source": "media",
-   "title": "Samsung to increase chips investment in Texas to $133 billion",
+   "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM",
    "voice": "reuters"
   },
@@ -5388,6 +5413,17 @@
    "title": "Why A Crypto Card Might Be A Leaking Bucket",
    "url": "https://forbes.com/councils/forbestechcouncil/2026/09/29/why-a-crypto-card-might-be-a-leaking-bucket",
    "voice": "forbes"
+  },
+  "media:06ccdf71de0380b1ae31b2d9": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:06ccdf71de0380b1ae31b2d9",
+   "published": "2026-12-17T03:39:44+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "'Harry Potter' stars gather for premiere as small group of transgender rights activists protest",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEdJcGRCRmRoaF9iSHJDYjU1ZHU3STI3UEgxTXh0Z2pWRFdBbFlfRnBybDNtM2tWaHc2bXpWNWdocDlBYldkZ0JNbTZlYVFNam9LT2ZNY1lWM0M0YmhBdC14LUlyQWZ6cW9FUXMzZFYyZzFqaW92Q3NEWTFZbjlkMENWVjZaNFVQZFVMTXVEdEtORWRSQnUxUkcxUHBheXhUR2VQN2Ffd09KbENsbEZqXzYyZGZuUTQwTndid3l2ZmJDLW5NWkZOVzNJRXAydlk",
+   "voice": "reuters"
   },
   "media:06cfa371c33b5e26b7b8ab64": {
    "date": "2026-10-29",
@@ -9878,6 +9914,17 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnM2QWR6ZVFBcTRKb1MxbGgwXzBYMkt5aldWd2Q0UHRBbklWZTBYQVdEeFE4QnRDY09rR1hnX1BSam41NVRRS0d6dTdaSkU3c3NsbFMyYS1sN1pqRnA1dl94bXRxdk01WTJaNnFWVVJzRk5xUjdTRDBocnlzbkVxZWdNaUwxRExrU1RrVkd3ZXJpM3djTVFBSGZZRE0wRWVKaHpGRER4d2hXUQ",
    "voice": "reuters"
   },
+  "media:0c0639b001bd2d77a8226747": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:0c0639b001bd2d77a8226747",
+   "published": "2026-12-17T12:00:00+00:00",
+   "publisher": "verge",
+   "source": "media",
+   "title": "Tesla spent 2026 quietly quitting the car business",
+   "url": "https://theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+   "voice": "verge"
+  },
   "media:0c0fb693d8c601238961ac9c": {
    "date": "2026-10-07",
    "fields": [],
@@ -12239,6 +12286,17 @@
    "url": "https://techcrunch.com/2026/11/09/tesla-expands-robotaxi-service-to-san-antonio",
    "voice": "techcrunch"
   },
+  "media:0ecfcfb1c42b3ad43598edd9": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:0ecfcfb1c42b3ad43598edd9",
+   "published": "2026-12-17T10:28:29+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU",
+   "voice": "reuters"
+  },
   "media:0ed49c6dd7871406c00dddef": {
    "date": "2026-11-16",
    "fields": [],
@@ -14032,6 +14090,17 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMnFLNkdraTdWRmNuLUlrbGF6Ni15M1VBODdjYjdyVl9NZ1p0NV9mbW5wd0U2VkFnX0RNYzlNcXhlaUlseFdjbENlWEc3UTBhV19lQmUtcE1uZ0NfNXhqeGxqODBnWVRQODBiR3dCNkJ0bHhFWUZkZnlidlVIZVVYaE9GQVc3dkJJNjkzUnJkX0FELWtERW1TMXBKYmZucmRwamczVGZuaVI2N3BZY3RF",
    "voice": "reuters"
   },
+  "media:111d3bdd140ae6ebea9e54f0": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:111d3bdd140ae6ebea9e54f0",
+   "published": "2026-12-17T08:16:57+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "How Nature-Based Solutions Could Act As Flood-Risk Infrastructure",
+   "url": "https://forbes.com/sites/jamiehailstone/2026/12/17/how-nature-based-solutions-could-act-as-flood-risk-infrastructure",
+   "voice": "forbes"
+  },
   "media:111e1a16d9f9837b27054540": {
    "date": "2026-11-05",
    "fields": [],
@@ -14248,6 +14317,17 @@
    "title": "Sequoia Capital to Invest in AI Holding Co. Sequence",
    "url": "https://theinformation.com/articles/sequoia-capital-invest-ai-holding-co-sequence",
    "voice": "information"
+  },
+  "media:11563a064723c3597fabab5f": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:11563a064723c3597fabab5f",
+   "published": "2026-12-17T05:26:33+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Citigroup boosts Asia leadership, Japan banking with hires from rivals",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDdYWlpEd0VaY0p3MWdLQXItNlJPb3V2NGFFTVRNZW9CalEzNGp4RFZNY1ViWGR5MVJ6ZUZFX2tEYWFtMGtEWUlyUGFtWHIwSGY2cEF5d014ZFZRNTRTdVcwRnZ5RVpNZE9KV3BZMS1hWTFwVnBwc1dTWmhqNi13YV9kd3BIVG9wdE5qbUFfM0d4OGtRSTBqaVdjcUZOamExU2pfTmZ6VVk0UzZibE9RdTFRN2tXMGJU",
+   "voice": "reuters"
   },
   "media:115744dd2e50e587d50a35a2": {
    "date": "2026-11-22",
@@ -17667,6 +17747,17 @@
    "url": "https://forbes.com/sites/johnwerner/2026/10/16/the-complexity-of-evaluating-ai-thinking",
    "voice": "forbes"
   },
+  "media:156a7922a4068238b5f39338": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:156a7922a4068238b5f39338",
+   "published": "2026-12-17T11:00:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "If Philanthropy Worked Like Venture Capital, We Could Save More Lives",
+   "url": "https://forbes.com/sites/tomfrieden/2026/12/16/philanthropy-venture-capital-save-lives",
+   "voice": "forbes"
+  },
   "media:156dc8582cd2543ac2d23a77": {
    "date": "2026-11-29",
    "fields": [],
@@ -19802,6 +19893,17 @@
    "title": "Australia clears law requiring LNG exporters to keep 20% for domestic use",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDhMYThjNnMyOVpseWdXOW5xMmdHczk5dWRzdkYzVnM0eUJ2cGZMZEdBTGdpeHJUN3lfRHRNM1R2dk5YUkhHQUI0cDdMMEh4Mk9pTmNzMVpaLXBoTFF5b3JVNUVIZlZ4V2xYTkE3dTl6MWtnX2FPNlZRUTk0Z0NKc29TSDJoN1R5VUtXNURZcG9zdlJFd0IzN01HbzBkeHJMLWFGalNBb2JjcUN4Nk13emZ6X0VyYm1SVVJ6ejMtNDhhZXRjUmc",
    "voice": "reuters"
+  },
+  "media:17d5baf536bf216d50863b88": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:17d5baf536bf216d50863b88",
+   "published": "2026-12-17T10:59:01+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "EU’s Kubilius Says Budget Delay Could Hamper Support for Ukraine",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/eu-s-kubilius-budget-delay-could-hamper-ukraine-support-video",
+   "voice": "bloomberg"
   },
   "media:17d89bb8624ed1ac84f92407": {
    "date": "2026-11-25",
@@ -23778,6 +23880,17 @@
    "url": "https://bloomberg.com/news/articles/2026-12-17/thailand-s-stocks-on-brink-of-fourth-year-of-foreign-outflows",
    "voice": "bloomberg"
   },
+  "media:1c598a7c2c4cdedba708d3b6": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:1c598a7c2c4cdedba708d3b6",
+   "published": "2026-12-17T10:45:03+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Boeing 737 MAX crash victims' family members urge board to focus on safety",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTQzQTVESXU3WGJwNllBa3ZzT285WjVRdGY4b09mZ3czSW5oQUVvSWRUdjBuNmsxeVkxLUNDRlZqRngwUlhzZ0JvVzJjUTAtMEY0Rjc3THIxZ3R5bWhUU3dfa045QXFha2xncGRvSmh4NVc4ZFhpTWtLbnFWQzFCS0tkSGpMaGU0QnpPSDhoQkk2T3pKdEthREV0OVg0MTRUdUtzOTdfSzBQLXZMNHRNMHVqNnZIcThaVTJ3SlBnZjNYc3NnLW0wOGNtbGNHdw",
+   "voice": "reuters"
+  },
   "media:1c5a0f64c60cc45cce82a299": {
    "date": "2026-10-28",
    "fields": [],
@@ -24838,6 +24951,17 @@
    "title": "David Ellison says AI could be the ‘biggest creative unlock in modern history’",
    "url": "https://theverge.com/entertainment/1030510/paramount-skydance-david-ellison-ai",
    "voice": "verge"
+  },
+  "media:1db5760fcb1f801a73d8f987": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:1db5760fcb1f801a73d8f987",
+   "published": "2026-12-17T05:56:26+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM",
+   "voice": "reuters"
   },
   "media:1db67fd8a2eb32565091c656": {
    "date": "2026-11-04",
@@ -27663,6 +27787,19 @@
    "title": "PC shipments dropped over 20 percent in Q3 due to RAM price hikes",
    "url": "https://theverge.com/gadgets/1017144/global-pc-shipments-dropped-q3-2026-ram",
    "voice": "verge"
+  },
+  "media:21609ad326039069865c9087": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:21609ad326039069865c9087",
+   "published": "2026-12-17T08:07:26+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "High-NA EUV: Up In Stitches",
+   "url": "https://semiengineering.com/high-na-euv-up-in-stitches",
+   "voice": "semiconductor_engineering"
   },
   "media:2162735e8848e2c02c9f236b": {
    "date": "2026-11-26",
@@ -30491,7 +30628,7 @@
     "semiconductor"
    ],
    "id": "media:24eec82d97f2e6c5bf4636ba",
-   "published": "2026-12-16T08:25:14+00:00",
+   "published": "2026-12-16T16:23:34+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
@@ -31257,6 +31394,21 @@
    "url": "https://forbes.com/sites/williamhaseltine/2026/11/27/covid-19-vaccines-delivered-trillions-in-value-in-their-first-year",
    "voice": "forbes"
   },
+  "media:25e9065e9e13bc876c09265f": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai",
+    "power",
+    "semiconductor"
+   ],
+   "id": "media:25e9065e9e13bc876c09265f",
+   "published": "2026-12-17T08:03:18+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+   "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers",
+   "voice": "semiconductor_engineering"
+  },
   "media:25f0f0aa6ba1edd94200cc89": {
    "date": "2026-10-21",
    "fields": [
@@ -31545,6 +31697,17 @@
    "title": "Nvidia to Invest $3 Billion in Meta’s Equity Offering as They Expand AI Partnership",
    "url": "https://wsj.com/tech/ai/nvidia-to-invest-3-billion-in-metas-equity-offering-as-they-expand-ai-partnership-e8d3850a",
    "voice": "wsj"
+  },
+  "media:264831d969749d2b1fc11cf3": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:264831d969749d2b1fc11cf3",
+   "published": "2026-12-17T13:13:48+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+   "voice": "bloomberg"
   },
   "media:265514de3857e25242a72428": {
    "date": "2026-11-04",
@@ -37227,6 +37390,17 @@
    "url": "https://forbes.com/councils/forbestechcouncil/2026/10/05/the-next-outsourcing-wave-wont-be-offshore-it-will-be-cognitive",
    "voice": "forbes"
   },
+  "media:2d7127ac5ca69b6475ad3e42": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:2d7127ac5ca69b6475ad3e42",
+   "published": "2026-12-17T11:30:10+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Mali Frees 18 Hostages as Militant Threat Grows Near Mining Belt",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/mali-frees-18-hostages-as-militant-threat-grows-near-mining-belt",
+   "voice": "bloomberg"
+  },
   "media:2d77266862957953b43cb864": {
    "date": "2026-12-01",
    "fields": [],
@@ -37305,7 +37479,7 @@
     "semiconductor"
    ],
    "id": "media:2d8a882c7fb1cccb4e714c04",
-   "published": "2026-12-14T06:47:39+00:00",
+   "published": "2026-12-14T06:47:00+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
@@ -40136,12 +40310,12 @@
    "voice": "reuters"
   },
   "media:314a3a8c0e021a3de9ec15cc": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "fields": [
     "ai"
    ],
    "id": "media:314a3a8c0e021a3de9ec15cc",
-   "published": "2026-12-16T18:10:17+00:00",
+   "published": "2026-12-17T06:07:35+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "Databricks' valuation soars to $236 billion as investors chase AI growth",
@@ -52839,6 +53013,17 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZzB4ekZmVENOcUdibXFrQVd0QlliOERQUTBLT001TlgtSVhjQWZoclp2d1dZa3luVUVhR1d5clZ3amdtaUJmU09rWXBCX3kxbXR4a0pXYUZBTmNJTVhlZ3lVRXM1NWUzSWNMUW9HSUFuX2RZekFlbXdpMFlpSUFCeGRZcmZrRjNNNjN2RlkwTVdmaGdFUkVXVXlfMUktVDhZX1BoRDBEWEMtdWZWNzE0UmlSY0NfelYtb3J4UHZKNTNodmQwSWFtWUFhVGE4YTRHZnNRZUc0NlJXUQ",
    "voice": "reuters"
   },
+  "media:4174a7ca15c868dc161264ce": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:4174a7ca15c868dc161264ce",
+   "published": "2026-12-17T08:59:51+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Japan's yen intervention dilemma: When to act, and will it work?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc19tOGVVZTlkOEtpOW1CSjBramliNUdqV3k5UTRpTTkwbVUtQnBJNFc2XzJGa3VvMnJmOHRPVzlFSDhGSzNMbUdrQzg1MXVibmZiUXUwbHMtb2RuSEZwdEthcFExeHB1R0s5SFllOFN1NDlOUUwyOHh2YzR2SWszLTU0SGVjZEtqNkZzWmtmbGVic1lQeF9UOVBTdFJrS1E",
+   "voice": "reuters"
+  },
   "media:4175973d0693be5cbde3ee4e": {
    "date": "2026-11-17",
    "fields": [],
@@ -57465,6 +57650,17 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkJwYkdySUlUS1BZRk5waDJFZEFzbzhyOVpkNmx3Z0FScFZJNEE2ajUwWWlnVnpGRHJ1SXRpNEpDTXp4UW5OM1RTRGdaR2NPeEdWVFo4Y1BUUnBoTHFPdzAwQk03RFlGWmYybWtHY1VEVk11Tk9HdXhRb0hZeWZuREc0N2N3V3JyUk5qTHdaTGFJUTVlWmExNG4tVjhyRFR5aGJnbmpSMkptVGYxdmY5SQ",
    "voice": "reuters"
   },
+  "media:47ef8b92700ed104a791c618": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:47ef8b92700ed104a791c618",
+   "published": "2026-12-17T12:24:50+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Big Oil faces spending tightrope as cash piles grow",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORG9ad0d4b0dPUFdzZ0Z2Q0VvN2dvQ2lXN0hYZzVPR012VzVfTzVFUXY4Uko3VGRGS2J2NGthSmMyXzZta0tBVS0zWlFOMW53eUFmSWF5S2FZSGtGclNHOXh3YnFJQlpZei1TekwwU2ctRW1Kd2xwYm1sLWxrc09xWWxVMk1DUmM0TnFmRmNFNFRYN1AwODBzSDZpSEZ1Z0lacGc",
+   "voice": "reuters"
+  },
   "media:47f51997b5b3ac05ba68602a": {
    "date": "2026-11-29",
    "fields": [],
@@ -57794,6 +57990,19 @@
    "title": "Shell to sell its Nigeria domestic gas business to Vaaris Energy",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3FsTHd4OGFfa3l4X2lJRmdpdnlDRmVfSzJ4c1dxWTd1OXEyVDNLb0pwa056Vm56LTdzMUxMTkNqQ0lMM3EzeW9Iek1HRV8tMGZieGkxcmU0LU9GbEVqY2N4aTlUc0tyNFV6NGJzOTV4bUQyc29laFBLSEZWRnF3MUU2dzJpNEhzVWdwbDVIaHh2ejJadlFRZDNWUk1nTEFDU1ow",
    "voice": "reuters"
+  },
+  "media:486dfa19caad8f5c9eb1a39c": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:486dfa19caad8f5c9eb1a39c",
+   "published": "2026-12-17T10:45:00+00:00",
+   "publisher": "wsj",
+   "source": "media",
+   "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
+   "url": "https://wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6",
+   "voice": "wsj"
   },
   "media:486e03a3ff69d34375838b94": {
    "date": "2026-10-06",
@@ -64946,6 +65155,17 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlVWOTF2NUZCNFE0aTNSWFlqZGxQbm9pT1pCUUFRMG9PU25FNkdYdFhSZm5EeXJDZHBvMm11LTVVbkZqRm11VWNEWklDUmViMklNOGFrc21RX0pzOUJ5UjdUZWl5OVBfdUdFSHpjcFJxS1dWLWJFTmZyLXgtU05RZmNGam1qWW1jbGdiWEpIaTViaVhZLXZmQ0FLNFJLdm1ncVBKZ0padzFXckc0blRDMUs4bk1hS0dYalZ3THVvWmpjV0U",
    "voice": "reuters"
   },
+  "media:50c4f6a09635be9ca18432db": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:50c4f6a09635be9ca18432db",
+   "published": "2026-12-17T07:35:02+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Kenya aviation workers threaten strike from December 23",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUx2emg4OFg0b21IUVA5al9RY3JCNUVOS1BZMzdXbXUtajN6Nmc5SVNDQVQ2R2hSeV9EUkdIOXl6NkZ5ZzZRMEFlWmMyVVNEenBBMkExU29lZjF0UmxyOG5iQUhQeUU5TTZyMlFFZkVVTjgwaG80NFd3VTlRQndhczVkbDB4T09MaEtTMHZvQ2gxeTVWb09ZQk9VaVZNTVE4bi1NMXAtQnBOZTYzc3c",
+   "voice": "reuters"
+  },
   "media:50d0a3d09c00a75d221343ea": {
    "date": "2026-11-25",
    "fields": [],
@@ -70669,6 +70889,19 @@
    "url": "https://forbes.com/sites/charlottekiang/2026/10/31/the-final-frontier-of-higher-education",
    "voice": "forbes"
   },
+  "media:57f8da404488be8846e989c8": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai"
+   ],
+   "id": "media:57f8da404488be8846e989c8",
+   "published": "2026-12-17T11:45:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "AI And The Safe Practice Of Medicine",
+   "url": "https://forbes.com/councils/forbestechcouncil/2026/12/17/ai-and-the-safe-practice-of-medicine",
+   "voice": "forbes"
+  },
   "media:57fcdc72b84cbf46bf838a14": {
    "date": "2026-10-30",
    "fields": [
@@ -71124,6 +71357,17 @@
    "url": "https://theverge.com/ai-artificial-intelligence/1002505/sam-altman-openai-ipo-devday-ai-safety",
    "voice": "verge"
   },
+  "media:589bcbaf711583c91bcae672": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:589bcbaf711583c91bcae672",
+   "published": "2026-12-17T13:05:35+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
+   "voice": "bloomberg"
+  },
   "media:589da8cbe0f14f826867cf33": {
    "date": "2026-09-30",
    "fields": [],
@@ -71252,6 +71496,19 @@
    "title": "S&P 500, Nasdaq end lower as Nvidia uncertainty weighs on tech shares",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0xIRkJ1T2xEOU9abUNDYi1vTlpmRWJzd0MyQkFqa2NSb1BkMEdUNDROMmVmaXo3bDVRdThuRDFRaWZySXAyRjN5d1NDNjhCclFJUDVxdG9CQ1dyWWpDbUEwVHVRaHpNWUg5SjdreUtMeHNHXy1feGNBVkFLN3Z4cGNTcGtyYXg2bXFHdlpZQWtneFJDSWVreFROZ09oamc",
    "voice": "reuters"
+  },
+  "media:58bdbd1888d5d380344bfeaa": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai"
+   ],
+   "id": "media:58bdbd1888d5d380344bfeaa",
+   "published": "2026-12-17T08:39:43+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "Before You Buy Enterprise AI, Ask If The Seller Uses It Too",
+   "url": "https://forbes.com/sites/guneyyildiz/2026/12/17/before-you-buy-enterprise-ai-ask-if-the-seller-uses-it-too",
+   "voice": "forbes"
   },
   "media:58bea1b030bcc3643dc25abf": {
    "date": "2026-10-10",
@@ -71414,13 +71671,13 @@
    "voice": "forbes"
   },
   "media:58e1db90f31fa2bc2955cb5e": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "fields": [],
    "id": "media:58e1db90f31fa2bc2955cb5e",
-   "published": "2026-12-16T23:12:08+00:00",
+   "published": "2026-12-17T07:44:12+00:00",
    "publisher": "reuters",
    "source": "media",
-   "title": "ECB to hike rates again as investors look ahead to 2027",
+   "title": "ECB to hike interest rates again as investors look ahead to 2027",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE",
    "voice": "reuters"
   },
@@ -76844,6 +77101,17 @@
    "title": "2 Rules The Happiest Single People Swear By, By A Psychologist",
    "url": "https://forbes.com/sites/traversmark/2026/10/28/2-rules-the-happiest-single-people-swear-by-by-a-psychologist",
    "voice": "forbes"
+  },
+  "media:5f94ef4927d2720d360b4194": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:5f94ef4927d2720d360b4194",
+   "published": "2026-12-17T13:00:00+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/private-equity-s-slow-ipo-year-leaves-hope-for-2027-revival",
+   "voice": "bloomberg"
   },
   "media:5f9532575cb9d5d8c18d3652": {
    "date": "2026-10-15",
@@ -82349,6 +82617,19 @@
    "url": "https://forbes.com/councils/forbestechcouncil/2026/10/14/four-steps-to-implement-autonomous-patching-and-remediation",
    "voice": "forbes"
   },
+  "media:669eaf0b0300e11c204eff47": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:669eaf0b0300e11c204eff47",
+   "published": "2026-12-17T11:46:35+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Wall St futures advance as chips extend rally; Micron results awaited",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs",
+   "voice": "reuters"
+  },
   "media:66a1b39e6bca9524fef09802": {
    "date": "2026-11-03",
    "fields": [],
@@ -86974,6 +87255,17 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWxYVjU2bmJ1WldmRDdFRWRiemtyV1JybVo5Z0l4OG9SdXBuLWFjbFJ6czFna21FdGlXYVdnRnVmS0hEdENWcXN1UklhbXppRG1ScHpTMTNKb3paV0EwMms4bVNTQkpKZEdUQTJ0VE1iOGl4QjBBTElpM3ZnTlFGdGN6Mk42TG9OU1d6enJsU0s",
    "voice": "reuters"
   },
+  "media:6c91b963eb39fe5d68ca3983": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:6c91b963eb39fe5d68ca3983",
+   "published": "2026-12-17T06:54:09+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Nestlé Malaysia to sell ice cream arm to Froneri in $430.9 million deal",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPellBdGJ0RW90WUNSM09RTmNqRGcwRGFiRFZCTldmOGlremNVZDRRc2VwRVVWYmkwM3JjdF94N2hrZGVJQ1ZaRWR0NE9id1k0TGRJT0JaNkJRQmR1a2lIMG50NVlDMW1CdjJpTTZvSWFING52YkRNS1dLdkEzbEZxRlF2cnhiR0JzdldyWDQ4ZmpsLTZJd3dqbDJCQVNYMTh6MzRKOGw3a0lKQWdpSU9vd2QwUlZUbWxUQkpTeQ",
+   "voice": "reuters"
+  },
   "media:6c921ab986be5cd959021dcf": {
    "date": "2026-10-16",
    "fields": [],
@@ -90523,6 +90815,17 @@
    "url": "https://bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
    "voice": "bloomberg"
   },
+  "media:710ade1636738c030ad41ebe": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:710ade1636738c030ad41ebe",
+   "published": "2026-12-17T10:17:39+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "China Fines Kuaishou $62 Million for Food Safety Violations",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/china-fines-kuaishou-417-million-yuan-for-food-safety-violations",
+   "voice": "bloomberg"
+  },
   "media:711198bc50e4a40ba075a8cc": {
    "date": "2026-11-28",
    "fields": [],
@@ -91366,6 +91669,19 @@
    "title": "Protesters storm Meta offices in India",
    "url": "https://theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
    "voice": "verge"
+  },
+  "media:720caa5af69d0648836caec8": {
+   "date": "2026-12-16",
+   "fields": [
+    "power"
+   ],
+   "id": "media:720caa5af69d0648836caec8",
+   "published": "2026-12-16T15:43:16+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFV2ZllyZGFHNUNURXZXdGlOUlhnVkF4ODBNWXRqaUpreHc5cVhnQ2ZqU2FwM0FNNTVpRDRsMTJ2dl9VeXBCWlVNMk9lV2xWUF9TM2dxck05aW1SSTZDNE9hbTNWQVF5OWVKbHdHVl9mRi1XSW1hMm5LYXJxU1pxN0VjUnMtS1lCSm5WLTZIQ1VvWlFRVUxNV0xTdWUyYnN1eGRLMWFFakNXOXhwNWpoNU9Yek9XQlNGakVOSUZBR0tSWDF2UDlfUw",
+   "voice": "reuters"
   },
   "media:7212acc56ff49f26737a3f76": {
    "date": "2026-11-25",
@@ -95244,6 +95560,19 @@
    "source": "media",
    "title": "Cockroach Party Leader Detained Before Delhi Protest",
    "url": "https://bloomberg.com/news/videos/2026-10-16/cockroach-party-leader-detained-before-delhi-protest-video",
+   "voice": "bloomberg"
+  },
+  "media:7725127c6589e95a8e317b6d": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai"
+   ],
+   "id": "media:7725127c6589e95a8e317b6d",
+   "published": "2026-12-17T11:44:56+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Burnham's 10-Year Vision for UK, Stocks Rally on Wave of AI Deals",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/the-opening-trade-12-17-2026-video",
    "voice": "bloomberg"
   },
   "media:77278d005fea8b5e42aa027d": {
@@ -100728,6 +101057,17 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHBIeDUxOEFxX0tza0M0blZ1eVVPdGk4eVFnRHBDVFhzWUhDMGpXQjB2WEh1cjkyY2pweS1VWUFpTnFmV1pKVnFDMmNSMzM1WFg0RFhUSEdTLTNrZ0doWVl4RE9ZTzNnVG5RLVJBV09ZNTIxMS15amRiTVNtbXRqWVc5cXFGelVCTVhFZjVlRF80RXV5cHdoQ3RxTnNxaWtEbXNVTnlDLVVmdW9zVmlOZkRZT2hyRm1QQld5cC0zM25aTW9hUWZGa0dXMDA",
    "voice": "reuters"
   },
+  "media:7e47d4d3b97780680b3d07be": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:7e47d4d3b97780680b3d07be",
+   "published": "2026-12-17T11:48:51+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc",
+   "voice": "reuters"
+  },
   "media:7e4aadd7bf49025f7814237b": {
    "date": "2026-11-14",
    "fields": [],
@@ -101140,6 +101480,20 @@
    "title": "‘Queen Budapest’ IMAX Remaster Showcases Freddie Mercury At His Peak",
    "url": "https://forbes.com/sites/bennyhareven/2026/10/01/queen-budapest-imax-remaster-showcases-freddie-mercury-in-his-pomp",
    "voice": "forbes"
+  },
+  "media:7ec3301d72cdde0d73729b32": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai",
+    "semiconductor"
+   ],
+   "id": "media:7ec3301d72cdde0d73729b32",
+   "published": "2026-12-17T08:01:54+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+   "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems",
+   "voice": "semiconductor_engineering"
   },
   "media:7ece156407c8be21516d3851": {
    "date": "2026-11-04",
@@ -102063,6 +102417,17 @@
    "source": "media",
    "title": "The ‘Phantom Blade Zero’ Metacritic Review Score Is In, One Of The Best Of 2026",
    "url": "https://forbes.com/sites/paultassi/2026/10/26/the-phantom-blade-zero-metacritic-review-score-is-in-one-of-the-best-of-2026",
+   "voice": "forbes"
+  },
+  "media:7fbea93cd2344b7379acd307": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:7fbea93cd2344b7379acd307",
+   "published": "2026-12-17T11:30:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "The Governed Machine: The Tech-Savvy CEO",
+   "url": "https://forbes.com/councils/forbestechcouncil/2026/12/17/the-governed-machine-the-tech-savvy-ceo",
    "voice": "forbes"
   },
   "media:7fbf407fa76868acc0b2201c": {
@@ -107774,6 +108139,17 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFpYLTNrQVJFdzRUOUxhRG1KN2pEWU9URXNwSTlvaW5mcGdYd2J5WGJYZTlXRXdXemZZMERGTkhOZ0VKcFVpNWF6U2ZzY2I2cW8tZ3cweHJZNlI2ckFURWwyVFhBMHBmQVAzazZ0aDBFak5aaVZOU29PUXMtMHJETDVOVGFYWl9VeldmbjJtdHlJU0QwQ1NjQkw0RDFycFlMd3JQOWJpc0NtRGdwNVlBdG5CbFoxcFgxWVpabnpLM2JXQQ",
    "voice": "reuters"
   },
+  "media:876e9b1010a596707f42a376": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:876e9b1010a596707f42a376",
+   "published": "2026-12-17T07:00:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "Full Moon December 2026: Exactly When To See A ‘Cold Supermoon’ Rise",
+   "url": "https://forbes.com/sites/jamiecartereurope/2026/12/17/full-moon-december-2026-exactly-when-to-see-a-cold-supermoon-rise",
+   "voice": "forbes"
+  },
   "media:8771681df84a469fddf39a56": {
    "date": "2026-10-13",
    "fields": [],
@@ -107977,6 +108353,17 @@
    "title": "Brookfield Nears Deal for Stake in Gulf Eyewear Retailer Eyewa",
    "url": "https://bloomberg.com/news/articles/2026-12-04/brookfield-nears-deal-for-stake-in-gulf-eyewear-retailer-eyewa",
    "voice": "bloomberg"
+  },
+  "media:87e5253eb372b828439d4c07": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:87e5253eb372b828439d4c07",
+   "published": "2026-12-17T07:33:57+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ",
+   "voice": "reuters"
   },
   "media:87e70e1d098012bcf52e01f4": {
    "date": "2026-11-30",
@@ -110118,7 +110505,7 @@
     "power"
    ],
    "id": "media:8aa1c4fbfcc3d68776d1edc3",
-   "published": "2026-12-16T00:17:43+00:00",
+   "published": "2026-12-16T00:16:00+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "Australia's Origin Energy probes second cybersecurity incident in a week",
@@ -111928,6 +112315,30 @@
    "title": "How To Decide Who Gets Into Your Campus Network",
    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/04/how-to-decide-who-gets-into-your-campus-network",
    "voice": "forbes"
+  },
+  "media:8cda48e56509f242ba0d5807": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:8cda48e56509f242ba0d5807",
+   "published": "2026-12-17T11:26:21+00:00",
+   "publisher": "verge",
+   "source": "media",
+   "title": "Google is limiting Search results for users who aren’t signed in",
+   "url": "https://theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+   "voice": "verge"
+  },
+  "media:8ce0a82646191fe0deb2b9b6": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai"
+   ],
+   "id": "media:8ce0a82646191fe0deb2b9b6",
+   "published": "2026-12-17T10:30:00+00:00",
+   "publisher": "wsj",
+   "source": "media",
+   "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+   "url": "https://wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+   "voice": "wsj"
   },
   "media:8ce6565decf488743fcca009": {
    "date": "2026-12-08",
@@ -116125,7 +116536,7 @@
    "date": "2026-12-16",
    "fields": [],
    "id": "media:92506b9ed438f78ba7b178c9",
-   "published": "2026-12-16T10:59:16+00:00",
+   "published": "2026-12-16T11:26:50+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
@@ -126400,6 +126811,17 @@
    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
    "voice": "techcrunch"
   },
+  "media:9efd5ddf23b1c549707c9e48": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:9efd5ddf23b1c549707c9e48",
+   "published": "2026-12-17T11:48:22+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite",
+   "voice": "bloomberg"
+  },
   "media:9efff20dc3bf59ebccd9d99f": {
    "date": "2026-11-18",
    "fields": [],
@@ -136310,6 +136732,17 @@
    "url": "https://forbes.com/sites/lanceeliot/2026/10/20/generative-ai-gets-shaken-up-by-next-concept-modeling-that-produces-concepts-first-and-words-second",
    "voice": "forbes"
   },
+  "media:ab447619caa2c86a91625e5a": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:ab447619caa2c86a91625e5a",
+   "published": "2026-12-17T05:32:30+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Santos, partners approve $13.85 billion investment for Papua LNG project",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI",
+   "voice": "reuters"
+  },
   "media:ab480a68a0f9ac50c818651e": {
    "date": "2026-11-22",
    "fields": [],
@@ -138292,6 +138725,17 @@
    "source": "media",
    "title": "Stocks, Bonds Rise as Weak Jobs Curb Fed-Hike Bets",
    "url": "https://bloomberg.com/news/videos/2026-10-02/bloomberg-surveillance-10-02-2026-video",
+   "voice": "bloomberg"
+  },
+  "media:ae0abe81851d3bdbd537dbeb": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:ae0abe81851d3bdbd537dbeb",
+   "published": "2026-12-17T13:00:36+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Outgoing Ukraine Central Banker Says He Was Pressured to Quit",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
    "voice": "bloomberg"
   },
   "media:ae0cf52eeca71652235b5df0": {
@@ -143785,6 +144229,19 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEVyMm5IWVd1MWpWcERlbWVSUDQzTGNobTJfQkU2N3Z5MGZBTG1YMFVEcG1tbmowVXU0MFI2VHR5blJ5ZGFlMUFZY0ZNTzJ4bnRDTUZJQ1FGaXhiZk1YdjdyQml3M0U5SldubWpqNkJBRFNqUTBRZU5aRXBnUjJZRWFGZGVGTXBvMlVXYjBUSXdmTUpWZVNWMFMzdTlkQkFkRThpVUxJZG1oS2NRdW9yeXVSakRxWC1MS21LM21LdjJBeHVCXzF5Ynp5VW9QTFhWQkVjaw",
    "voice": "reuters"
   },
+  "media:b518eb091bddb7ae271bb9e7": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:b518eb091bddb7ae271bb9e7",
+   "published": "2026-12-17T08:06:08+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+   "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy",
+   "voice": "semiconductor_engineering"
+  },
   "media:b51b5135d211e11eba7ab8a0": {
    "date": "2026-12-14",
    "fields": [
@@ -146209,7 +146666,7 @@
     "power"
    ],
    "id": "media:b801513ad9ba613f78d5ecb2",
-   "published": "2026-12-16T05:10:00+00:00",
+   "published": "2026-12-16T05:50:57+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "Goldman Sachs expects Hormuz disruption to spur global energy investment",
@@ -146573,14 +147030,12 @@
   },
   "media:b86c7edcc8e56d0ae07c495d": {
    "date": "2026-12-16",
-   "fields": [
-    "ai"
-   ],
+   "fields": [],
    "id": "media:b86c7edcc8e56d0ae07c495d",
    "published": "2026-12-16T22:13:27+00:00",
    "publisher": "bloomberg",
    "source": "media",
-   "title": "Stocks Climb as AI Deals Lift Mood, Bonds Slide: Markets Wrap",
+   "title": "Tech Fuels Stock Recovery as Bonds Lose Haven Bid: Markets Wrap",
    "url": "https://bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
    "voice": "bloomberg"
   },
@@ -146975,6 +147430,17 @@
    "title": "Here’s how to make that new Black Friday TV look its best",
    "url": "https://theverge.com/tech/1042700/change-these-tv-settings",
    "voice": "verge"
+  },
+  "media:b8f2f2e127985969c6e70a62": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:b8f2f2e127985969c6e70a62",
+   "published": "2026-12-17T11:16:40+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "India Mine Blast Leaves Rescuers Battling Toxic Gases",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/india-mine-blast-leaves-rescuers-battling-toxic-gases-video",
+   "voice": "bloomberg"
   },
   "media:b901c8b5823aa236f9e98dab": {
    "date": "2026-11-14",
@@ -152585,6 +153051,17 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb25haVdCMS1NZUJ6N2VZS1pGR3o2WUxqakRpVjc4WGhldC1iZnRMRS1JSWRqc1RRRTFpakdWTC0xMW1Wc3NvX09FM09YakZCZlNQVEs5Mkx5YVVCUjFYX2ZBX3pLT0piS05DcDdyTXYtMmRzQkJ5cC1idEpxUkRJUE1PeUphS2M0ZjdVQmY2ckUtZGtoaWNOUnRQUWhSc2hyRS1zVmt3WU1iak16S2EzXw",
    "voice": "reuters"
   },
+  "media:c05dba8ea6ad34b467d09f4c": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:c05dba8ea6ad34b467d09f4c",
+   "published": "2026-12-17T11:00:27+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Inteligencia artificial: gigantes tecnológicos sacuden Wall Street",
+   "url": "https://bloomberg.com/news/features/2026-12-17/inteligencia-artificial-gigantes-tecnologicos-sacuden-wall-street",
+   "voice": "bloomberg"
+  },
   "media:c05ed0b481c45ea2185a7a54": {
    "date": "2026-11-13",
    "fields": [
@@ -157742,6 +158219,19 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2tiTkVnWkx3ZWdXa0tOTU1ZdFRlelRpN2R5bnR3Vmo5dHVqdDBycEVpUjJ1SmxScE54WmF6dWRUVF9keWVwdk5RYXdyZEpjV0pPMmVMbFM3ZDBza1NTS1Itb0NNUHYtc0RoUnBuOHJSakxxTzJ4Nk9vMjJVVEF2dGxRdXdRdW9IY2hfZmNVQ0g1VGFOTkVBbk1PdkQybTc2bnJteTJCMnZoUWtyT2hpYXYwY3RKbnk4YWQwVw",
    "voice": "reuters"
   },
+  "media:c6865ba2a18f6b789e18ba97": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:c6865ba2a18f6b789e18ba97",
+   "published": "2026-12-17T08:01:04+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "TCAD-Aware SPICE Model Extraction With Utmost IV: From Manufacturing to Surrogate Circuit Modeling",
+   "url": "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling",
+   "voice": "semiconductor_engineering"
+  },
   "media:c688ff29cff506b190d9c0d1": {
    "date": "2026-10-14",
    "fields": [],
@@ -159556,6 +160046,17 @@
    "title": "US bank regulator issues first-ever AI guidance for examiners",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNXzJNWm5iUUp0bUVhSUJOR0FZZHVBbjJwb3BqbW5yYUJTZlpYYTNlVEU5ZXBORnhZQUpyVnNYeWlnaXFkdmZQa2h1YjVEVk92aEpkcUhueTRsTjRMU3NPekZMLWRxdGFyOUFvNWlHNmhCSFZmcTBLbVNiU1Zlb0hHeDZyLVVORnRUMDNLZ3VTZTBOd2pyajVCSnlqWXZuOEpzUkdEa01VRF9aYnpOemlz",
    "voice": "reuters"
+  },
+  "media:c8eaa637819eeba0aedcf77e": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:c8eaa637819eeba0aedcf77e",
+   "published": "2026-12-17T13:00:00+00:00",
+   "publisher": "verge",
+   "source": "media",
+   "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+   "url": "https://theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+   "voice": "verge"
   },
   "media:c8eb2df693410f1b8f87c702": {
    "date": "2026-11-23",
@@ -162427,6 +162928,20 @@
    "title": "Optimizing AI Workloads: Build For The Workload, Not The Hype",
    "url": "https://forbes.com/sites/delltechnologies/2026/10/21/optimizing-ai-workloads-build-for-the-workload-not-the-hype",
    "voice": "forbes"
+  },
+  "media:cc264c99b2fe3812d80b6595": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai",
+    "semiconductor"
+   ],
+   "id": "media:cc264c99b2fe3812d80b6595",
+   "published": "2026-12-17T08:01:31+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+   "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges",
+   "voice": "semiconductor_engineering"
   },
   "media:cc3b54a4c6d9a4fecd89be0e": {
    "date": "2026-10-10",
@@ -165743,6 +166258,17 @@
    "url": "https://theverge.com/tech/1015906/php2shell-vulnerability-october-2026",
    "voice": "verge"
   },
+  "media:d04de472dfbe2eb98c7e30f0": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:d04de472dfbe2eb98c7e30f0",
+   "published": "2026-12-17T08:48:30+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Amazon Pay's India CEO resigns",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSTdSSWVqZWpSRzhHYU9fTnB6dkFoa3dHTGVsV3ZsRE5zNFJyUTlJNnlpTUhxa1M5Y005R0hjeVBzanl3b1VEVGUybm5RaktUWXBDVFpKX0tibHlYMk5LODJKNFZYRFByQ1NGMk5hb3RNZnJraU51SVMwazZENUU",
+   "voice": "reuters"
+  },
   "media:d04f57b4228d856c285909a2": {
    "date": "2026-12-09",
    "fields": [
@@ -166220,7 +166746,7 @@
    "date": "2026-12-16",
    "fields": [],
    "id": "media:d0d01b319fcc610c94564de5",
-   "published": "2026-12-16T16:44:39+00:00",
+   "published": "2026-12-16T00:43:00+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
@@ -168526,6 +169052,19 @@
    "url": "https://bloomberg.com/news/articles/2026-11-23/startup-options-exchange-asks-sec-to-approve-two-new-venues",
    "voice": "bloomberg"
   },
+  "media:d3ef73b8b76e0af8c4f549be": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:d3ef73b8b76e0af8c4f549be",
+   "published": "2026-12-17T08:02:12+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "Does Photonics Have a Moore’s Law?",
+   "url": "https://semiengineering.com/does-photonics-have-a-moores-law",
+   "voice": "semiconductor_engineering"
+  },
   "media:d3f6e25044a0c85d5292d832": {
    "date": "2026-11-09",
    "fields": [
@@ -169450,6 +169989,17 @@
    "source": "media",
    "title": "OLLY Made Gummy Vitamins Mainstream. Its Next Bet Is Mochi",
    "url": "https://forbes.com/sites/daveknox/2026/11/17/olly-made-gummy-vitamins-mainstream-its-next-bet-is-mochi",
+   "voice": "forbes"
+  },
+  "media:d4fa2a405909fa1d338e2bbd": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:d4fa2a405909fa1d338e2bbd",
+   "published": "2026-12-17T11:00:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "Change: The Secret To Building Something That Lasts",
+   "url": "https://forbes.com/councils/forbestechcouncil/2026/12/17/change-the-secret-to-building-something-that-lasts",
    "voice": "forbes"
   },
   "media:d4fb99844c741f36685c0bf0": {
@@ -173287,6 +173837,19 @@
    "url": "https://bloomberg.com/news/videos/2026-10-14/asml-up-on-supply-plans-blackrock-reports-earnings-video",
    "voice": "bloomberg"
   },
+  "media:d95f5d94accc39a34af5d928": {
+   "date": "2026-12-17",
+   "fields": [
+    "power"
+   ],
+   "id": "media:d95f5d94accc39a34af5d928",
+   "published": "2026-12-17T09:40:09+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFY5TG1Ha1BsOXVHMjdBX0xBTFdNWWlqS1V6cjZiMHF4SThHY1dKY3E1M3RlSGZLZWwtckZYaDlINVhEZHl0cW9yUXpMVF90b0VETWdRaU9KSUVhUjdUMzZ1aWRTVmpreWRWMVlRUXBSVDhnSnZZSW5oVFhlalo3MllqdWRlMzU4REw2bU11dkRqeXB2WTRfUkNjNGE0Q0l2b3BsQ2VDUGp1Q1FXYjRxcUthVFBXZzRjalRjcl9MMHdCMjJ2aXc",
+   "voice": "reuters"
+  },
   "media:d95fbb171f98533a85aeca17": {
    "date": "2026-11-24",
    "fields": [
@@ -173390,6 +173953,17 @@
    "source": "media",
    "title": "Your Cloud Is The Foundation AI Keeps Falling Through",
    "url": "https://forbes.com/councils/forbestechcouncil/2026/10/22/your-cloud-is-the-foundation-ai-keeps-falling-through",
+   "voice": "forbes"
+  },
+  "media:d990937b94bf4541f0609ad1": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:d990937b94bf4541f0609ad1",
+   "published": "2026-12-17T11:46:21+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "Beyond Buffett’s Fortune: What Comes Next For Private Wealth?",
+   "url": "https://forbes.com/sites/ninaseega/2026/12/17/beyond-buffetts-fortune-what-comes-next-for-private-wealth",
    "voice": "forbes"
   },
   "media:d998aa54663b73528617eb4e": {
@@ -174219,6 +174793,21 @@
    "title": "Today’s Wordle #1987 Hints, Clues And Answer For Friday, November 27",
    "url": "https://forbes.com/sites/erikkain/2026/11/26/todays-wordle-1987-hints-clues-and-answer-for-friday-november-27",
    "voice": "forbes"
+  },
+  "media:da9e6ce3394b232c846e464a": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai",
+    "power",
+    "semiconductor"
+   ],
+   "id": "media:da9e6ce3394b232c846e464a",
+   "published": "2026-12-17T08:01:46+00:00",
+   "publisher": "semiconductor_engineering",
+   "source": "media",
+   "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
+   "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance",
+   "voice": "semiconductor_engineering"
   },
   "media:da9f4a5958aa7f5f2208427e": {
    "date": "2026-12-07",
@@ -176403,6 +176992,17 @@
    "url": "https://techcrunch.com/2026/09/30/doordash-launches-an-ai-agent-you-can-text-to-order-food",
    "voice": "techcrunch"
   },
+  "media:dd632304cba080297238fd57": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:dd632304cba080297238fd57",
+   "published": "2026-12-17T11:30:00+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Rising Living Costs Drive Lower-Income Americans to Tap Home Equity",
+   "url": "https://bloomberg.com/news/articles/2026-12-17/rising-living-costs-drive-lower-income-americans-to-tap-home-equity",
+   "voice": "bloomberg"
+  },
   "media:dd64726cb7e44eb974f89015": {
    "date": "2026-10-23",
    "fields": [],
@@ -177668,6 +178268,17 @@
    "source": "media",
    "title": "Allan Gray Sees Nigeria Rally Broader Than Korea’s AI Boom",
    "url": "https://bloomberg.com/news/articles/2026-10-14/south-africa-fund-manager-tips-nigerian-stocks-over-south-korea",
+   "voice": "bloomberg"
+  },
+  "media:df033dbbdd61840c78e46e46": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:df033dbbdd61840c78e46e46",
+   "published": "2026-12-17T11:47:36+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Como o Boticário virou um gigante global de beleza",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/como-o-boticario-virou-um-gigante-global-de-beleza-video",
    "voice": "bloomberg"
   },
   "media:df0b28897c5d5430d645b68a": {
@@ -180016,6 +180627,19 @@
    "url": "https://theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
    "voice": "information"
   },
+  "media:e194537564f876a712d580d8": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai"
+   ],
+   "id": "media:e194537564f876a712d580d8",
+   "published": "2026-12-17T11:15:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "The Treadmill Test: Putting AI To Work For Business Growth",
+   "url": "https://forbes.com/councils/forbestechcouncil/2026/12/17/the-treadmill-test-putting-ai-to-work-for-business-growth",
+   "voice": "forbes"
+  },
   "media:e19b98ca4a8999dcbc85775c": {
    "date": "2026-11-17",
    "fields": [],
@@ -181248,6 +181872,17 @@
    "url": "https://bloomberg.com/news/articles/2026-10-08/star-banker-simon-robey-kept-chelsea-fc-s-co-owners-talking-through-feud",
    "voice": "bloomberg"
   },
+  "media:e2e7cb25466eb30c9a44d5bd": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:e2e7cb25466eb30c9a44d5bd",
+   "published": "2026-12-17T12:19:53+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0wxTF9ZVnNKOXF5V3puOW9fWE13NmIxTWt3cVU4ZjhUblFEeVBfX2pORzlPbDVFR1NTRWR3QndHcl9MQnQ5VWdLVTF5UzY1RTFyby1XY0ZqYTU4dm1pTWxEQVN6RW5HbzdfTm1VYmJIRHZDdndmaG9wX0RzX2NxMzBLeFJPa0tva1BESFdIT1VwRUNKYkpZSTF1SEM5LTBnQXctX3ZLTm9nR3dCTUFMMW1aWUFCU1pMbllmME9oaFFvUQ",
+   "voice": "reuters"
+  },
   "media:e2f7f548c1570b0af1e99a49": {
    "date": "2026-12-02",
    "fields": [],
@@ -181329,7 +181964,7 @@
    "date": "2026-12-16",
    "fields": [],
    "id": "media:e311c1ab31e0804a4369415b",
-   "published": "2026-12-16T00:54:04+00:00",
+   "published": "2026-12-16T00:51:00+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "Lavrov says other buyers found for shipped Russian diesel",
@@ -184013,6 +184648,17 @@
    "url": "https://forbes.com/sites/lanceeliot/2026/12/14/microsoft-draws-battle-line-over-anthropics-approach-to-emotionally-coddling-ai",
    "voice": "forbes"
   },
+  "media:e6749793d5cde7b384035c34": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:e6749793d5cde7b384035c34",
+   "published": "2026-12-17T12:11:40+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "China’s Cold Winter Tests the Limits of Global Coal Supplies",
+   "url": "https://bloomberg.com/news/newsletters/2026-12-17/china-s-cold-winter-tests-the-limits-of-global-coal-supplies",
+   "voice": "bloomberg"
+  },
   "media:e675b900361ecd26d9bfae3b": {
    "date": "2026-10-18",
    "fields": [
@@ -184165,6 +184811,19 @@
    "title": "Turkey takes pro-opposition TV channel Sozcu off air in raid, appoints trustee",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUIzU0dFZlRVWGdUWVRlZV9OTVQ4bEdUSmVRbEh5b2wtOE11amhsQzhqZmE1bmRNODBrNXFvUDlidm5SeUJFbG9UVHQ3VkhCMUJBX1NnU19fSnBCSjJIU3E0WE1jLS1mczhtWHRSMS1yNUtSa2EtVDAzS0ctbjh5c05zVDFlNEpsRzQ5Y05ENF9SSUE4eGt4UEpScWp2ZzJnMFZSZmZFZ0FfV1hNeTFKZlNPZFBHckg2Qy12bVpzUlpZWWIw",
    "voice": "reuters"
+  },
+  "media:e6ac12a6bcb22d73da8abdb6": {
+   "date": "2026-12-17",
+   "fields": [
+    "ai"
+   ],
+   "id": "media:e6ac12a6bcb22d73da8abdb6",
+   "published": "2026-12-17T12:08:45+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
+   "voice": "bloomberg"
   },
   "media:e6b34614a68a555529b29878": {
    "date": "2026-12-08",
@@ -185848,6 +186507,17 @@
    "title": "Google releases a new local-first Granola competitor",
    "url": "https://techcrunch.com/2026/10/08/google-releases-a-new-local-first-granola-competitor",
    "voice": "techcrunch"
+  },
+  "media:e882b6b582fd5bea051834f3": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:e882b6b582fd5bea051834f3",
+   "published": "2026-12-17T13:07:21+00:00",
+   "publisher": "verge",
+   "source": "media",
+   "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+   "url": "https://theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+   "voice": "verge"
   },
   "media:e88467b860d515aaa9f15954": {
    "date": "2026-10-15",
@@ -189871,6 +190541,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcGhJWWhSQmlnbnVWNzVkN18yWnhPUEg5LTlOZVpQQXZVcF8yWU5CMGJ6QVVUbzJUa2UwXzlJeS1TU1IteEdfdGVIVmRZcTJuSDllOE96YjAtLWlfR3JvblFzZE9tenFGRVdwdkMtYzU4bldVS2ZzX3NxaEF5Q2x5RS1MVVl2OTdsTG5peGd0VlJDYWgtOUZ4Q3dKb01KTE1pYzJ5Sjljdk1WajJRR1VOVGIzMkNpcmd2QkV3RTVMbW9qS20xTkZuYUFGaFd4bFFwNWc",
    "voice": "reuters"
   },
+  "media:edecd4f3f3bd800254fb495c": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:edecd4f3f3bd800254fb495c",
+   "published": "2026-12-17T11:55:54+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling",
+   "url": "https://bloomberg.com/news/videos/2026-12-17/the-pulse-12-17-2026-video",
+   "voice": "bloomberg"
+  },
   "media:eded60f42c58c35f1f851e65": {
    "date": "2026-11-04",
    "fields": [],
@@ -189905,6 +190588,17 @@
    "title": "‘Ace Combat 8’ Is Getting A Patch That Fixes Shadow 22’s Endless Flares",
    "url": "https://forbes.com/sites/olliebarder/2026/10/21/ace-combat-8-is-getting-a-patch-that-fixes-shadow-22s-endless-flares",
    "voice": "forbes"
+  },
+  "media:edf92e0082fe17de4715a57b": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:edf92e0082fe17de4715a57b",
+   "published": "2026-12-17T06:23:23+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Airlines, airports warn EU of border delays, missed flights over new entry system",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXpLZEluZ2NzblhZbV9kNk5PNTdtOTVmLWxLZjNZM1Q0TnZudFBady1OdGY5eG42d2FqcENIemUxcmhEQ0I1TkhKTFRKSmlEWnl6YmNsVFNOR0NocVRsQ3lBOERBaVRPLUJwOFBvTHZ0QlcxLXhaWjJES3dNVDFvUmYxQXV0dDh3Qi1GVmFLN1plM1Z4QW9iUUdVa2FJS01adFh0MlhuQm1xaElBdVZmUy0tcGdnWjE4Q0NKQnhWT2NISFFiUFFpbTlqOVlEVVJ0NG5YYWh3",
+   "voice": "reuters"
   },
   "media:edf9d397b79f0704abb2cef6": {
    "date": "2026-11-24",
@@ -190043,6 +190737,17 @@
    "title": "Chip Scaling Moves Beyond The Transistor",
    "url": "https://semiengineering.com/chip-scaling-moves-beyond-the-transistor",
    "voice": "semiconductor_engineering"
+  },
+  "media:ee26a51f0e48789d5a16055c": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:ee26a51f0e48789d5a16055c",
+   "published": "2026-12-17T12:00:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "Why Effective Business Continuity Depends On Non-Terrestrial Networks",
+   "url": "https://forbes.com/councils/forbestechcouncil/2026/12/17/why-effective-business-continuity-depends-on-non-terrestrial-networks",
+   "voice": "forbes"
   },
   "media:ee33e7d0d39250609fdc8645": {
    "date": "2026-12-13",
@@ -191434,6 +192139,19 @@
    "source": "media",
    "title": "Freight rates for Russian Urals oil shipments to India hit fresh records in early October",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVpHcU5oOWl3WUt1NFlQNi1Ld3JVQWI5Z0l3Z3p4UTFGSDdsMk5Yak5zdy16Z1NCcl9NMzBqbkgxaEdSLUtBSWVJWXQ5MnBiTzlDMXUyZE5iemFmQlJ2b3JlRWgxTlRMdnhHMVptZXhvMUtwMHZpb3IwM0VOZEUyLXpVenhqb2toWmJUdU9kQ25odHY2enA2a2xvd19mQ2U0WTVIVUlYa0kzYUdWYUVIaGtQSVdZY2pGVC15b2pEZlZhRDVteFVlOGFCOA",
+   "voice": "reuters"
+  },
+  "media:f0166c64961394e90523996c": {
+   "date": "2026-12-17",
+   "fields": [
+    "semiconductor"
+   ],
+   "id": "media:f0166c64961394e90523996c",
+   "published": "2026-12-17T12:24:57+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "EXCLUSIVE: US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s",
    "voice": "reuters"
   },
   "media:f0167fe6b01dd37238274192": {
@@ -196579,7 +197297,7 @@
    "date": "2026-12-17",
    "fields": [],
    "id": "media:f683ab013db9e844b8e0ee38",
-   "published": "2026-12-17T05:41:47+00:00",
+   "published": "2026-12-17T11:18:37+00:00",
    "publisher": "reuters",
    "source": "media",
    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
@@ -197322,6 +198040,17 @@
    "source": "media",
    "title": "Congo Ebola outbreak kills more than 5,000",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbllsVjgtOF8tYlNWQTMtSzkxZ1paY0Fud2RmVVRldXhsdi1ST3hDM2VyRHZIUUNHZjVOSHdSbHNOZE5nZ0I1NVRsT2lIS0N1dWllTm0yUThUVDVHcVNJZVZDdGljeUt4dGhYOTVsRy1FYlM1ZTJkMVZkTncwcHJGVmNvNDNYZnJBQUxvNnpvM1lLc0w1ZmVhVk5MUkt0YjAwZUFGYWZDczJSdUNJNWQ0djFDLW8tcjlJS0owaU4yZTRaZw",
+   "voice": "reuters"
+  },
+  "media:f774986a85607303463445b5": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:f774986a85607303463445b5",
+   "published": "2026-12-17T08:39:44+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Canada's CGI to launch €1 billion takeover offer for French peer Aubay",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0dWZXFmQk9Iek9ia1lmYjJuTk83aGRvYzJWbjI1NHlnMlJ5bWNDbW5Da0ozV0JxMUxGU0oyUjZmSFFYZUZ2NUZQVXUwTU11RE1HZnNUUUJUWi11Sm5Pb0VyWF9hcWJ0YUtPTmpDbTRPTWpROUVaeHZTeTA5dUhDNjFmTHBPZW5qOEpuV3M0MlRrS2NONVB6UXl6cGM3eGFUX0lmUzlkNlJvcnMtQVFTU2ktZw",
    "voice": "reuters"
   },
   "media:f77618b77040dcb9caec4406": {
@@ -199619,6 +200348,17 @@
    "url": "https://forbes.com/sites/lanceeliot/2026/10/02/executive-order-on-renaming-ai-to-super-intelligence-signals-unexpected-legal-bumps-ahead",
    "voice": "forbes"
   },
+  "media:fa783768ca6e952d540996ac": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:fa783768ca6e952d540996ac",
+   "published": "2026-12-17T07:42:05+00:00",
+   "publisher": "reuters",
+   "source": "media",
+   "title": "Australia's ANZ escapes third 'strike' over executive pay",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHR5UW9KVlhycnJxMFFUc1VjNy1JNUtSWVJWQ0JyMmpDdlFNYVFGel9LX295ZE9mMHhyRVRHb3hkODVTN2tfMVV0dmpNaVNsZURNc1d1WFBTUFVkNHp5N2l0Z2VMMDJjMFdEM1dmWjZQZjRzN0JCVTRsTmw4LWNmY0NHZlJRWHlNU0hZTkR4ZkZjODl4Uzg1MzBvZEowd2FqMU43U3ZLcm9TMlE",
+   "voice": "reuters"
+  },
   "media:fa78fd1802e18c34caa874a0": {
    "date": "2026-10-13",
    "fields": [],
@@ -201497,6 +202237,17 @@
    "url": "https://event.on24.com/wcc/mr/7058967/655F0A675F5C3415546D597247025DA8",
    "voice": "ieee_spectrum"
   },
+  "media:fd5aaa355efe1219407d896a": {
+   "date": "2026-12-17",
+   "fields": [],
+   "id": "media:fd5aaa355efe1219407d896a",
+   "published": "2026-12-17T10:44:49+00:00",
+   "publisher": "bloomberg",
+   "source": "media",
+   "title": "The Bond Market’s Long Winter May Be Ending",
+   "url": "https://bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending",
+   "voice": "bloomberg"
+  },
   "media:fd5b35cedb1be93eb3126bd1": {
    "date": "2026-10-21",
    "fields": [],
@@ -203236,6 +203987,19 @@
    "url": "https://forbes.com/sites/andrewwilliams/2026/10/20/tacx-nera-turbo-trainer-offers-a-fresh-alternative-to-the-neo-2t",
    "voice": "forbes"
   },
+  "media:ff657ddaf9379da64c7173b4": {
+   "date": "2026-12-17",
+   "fields": [
+    "power"
+   ],
+   "id": "media:ff657ddaf9379da64c7173b4",
+   "published": "2026-12-17T11:00:00+00:00",
+   "publisher": "forbes",
+   "source": "media",
+   "title": "Sharge Launches Shargeek 300 High-Wattage Power Bank For Power Users",
+   "url": "https://forbes.com/sites/marksparrow/2026/12/17/sharge-launches-shargeek-300-high-wattage-power-bank-for-power-users",
+   "voice": "forbes"
+  },
   "media:ff6cb76f0269286e1d48dd97": {
    "date": "2026-10-28",
    "fields": [],
@@ -203753,7 +204517,7 @@
  },
  "publishers": {
   "bloomberg": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-08-19": "covered",
     "2026-08-20": "covered",
@@ -203879,13 +204643,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
-   "latest": "2026-12-17T05:16:01+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
+   "latest": "2026-12-17T13:13:48+00:00",
    "received": 20,
    "status": "ok"
   },
   "forbes": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-29": "partial",
     "2026-09-30": "partial",
@@ -203970,13 +204734,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
-   "latest": "2026-12-17T03:25:42+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
+   "latest": "2026-12-17T12:00:00+00:00",
    "received": 25,
    "status": "ok"
   },
   "ieee_spectrum": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-08": "partial",
     "2026-09-09": "covered",
@@ -204082,13 +204846,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
    "latest": "2026-12-16T19:00:01+00:00",
    "received": 27,
    "status": "ok"
   },
   "information": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-28": "partial",
     "2026-09-29": "partial",
@@ -204174,13 +204938,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
    "latest": "2026-12-17T01:01:25+00:00",
    "received": 20,
    "status": "ok"
   },
   "reuters": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-25": "partial",
     "2026-09-26": "partial",
@@ -204269,13 +205033,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
-   "latest": "2026-12-17T05:41:47+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
+   "latest": "2026-12-17T12:24:57+00:00",
    "received": 100,
    "status": "ok"
   },
   "semiconductor_engineering": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-24": "partial",
     "2026-09-25": "covered",
@@ -204365,13 +205129,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
-   "latest": "2026-12-16T08:01:28+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
+   "latest": "2026-12-17T08:07:26+00:00",
    "received": 10,
    "status": "ok"
   },
   "techcrunch": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-28": "partial",
     "2026-09-29": "partial",
@@ -204457,13 +205221,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
    "latest": "2026-12-17T04:53:24+00:00",
    "received": 20,
    "status": "ok"
   },
   "utility_dive": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-24": "partial",
     "2026-09-25": "covered",
@@ -204553,13 +205317,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
    "latest": "2026-12-16T18:20:43+00:00",
    "received": 10,
    "status": "ok"
   },
   "verge": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-29": "partial",
     "2026-09-30": "partial",
@@ -204644,13 +205408,13 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
-   "latest": "2026-12-16T20:30:00+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
+   "latest": "2026-12-17T13:07:21+00:00",
    "received": 10,
    "status": "ok"
   },
   "wsj": {
-   "checked_at": "2026-12-17T06:09:06.170085+00:00",
+   "checked_at": "2026-12-17T13:24:02.767005+00:00",
    "coverage": {
     "2026-09-16": "partial",
     "2026-09-17": "covered",
@@ -204748,8 +205512,8 @@
    },
    "error": null,
    "invalid": 0,
-   "last_success": "2026-12-17T06:09:06.170085+00:00",
-   "latest": "2026-12-17T01:00:00+00:00",
+   "last_success": "2026-12-17T13:24:02.767005+00:00",
+   "latest": "2026-12-17T10:45:00+00:00",
    "received": 34,
    "status": "ok"
   }

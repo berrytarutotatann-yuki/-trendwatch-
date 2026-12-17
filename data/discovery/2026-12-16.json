@@ -1,0 +1,1359 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-16",
+ "docs_baseline": 115753,
+ "docs_recent": 8213,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 1,
+    "recent": 13,
+    "score": 19.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gpt-6.3 astra",
+    "voices": 12,
+    "z": 13.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "7 Things To Know About OpenAI Skydive"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 2,
+    "recent": 9,
+    "score": 13.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai skydive",
+    "voices": 9,
+    "z": 9.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act"
+     },
+     {
+      "source": "hn",
+      "title": "TRACE Act would require AI model platforms to collect IDs"
+     },
+     {
+      "source": "hn",
+      "title": "Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, and the War on Open AI"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 11,
+    "score": 10.52,
+    "sources": [
+     "hn"
+    ],
+    "term": "trace act",
+    "voices": 11,
+    "z": 10.52
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards"
+     },
+     {
+      "source": "media",
+      "title": "The Game Awards Winners List And GOTY With Live Updates"
+     },
+     {
+      "source": "media",
+      "title": "The Game Awards 2026: All the biggest news and trailers"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 7,
+    "score": 9.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "game awards",
+    "voices": 6,
+    "z": 6.37
+   },
+   {
+    "baseline": 62,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
+     },
+     {
+      "source": "hn",
+      "title": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI"
+     },
+     {
+      "source": "hn",
+      "title": "Dario Amodei: The 60 Minutes Interview"
+     }
+    ],
+    "expected": 4.82,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 19,
+    "score": 8.81,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "dario amodei",
+    "voices": 18,
+    "z": 5.88
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct"
+     },
+     {
+      "source": "hn",
+      "title": "Gemini agent: a continuous chat in the Gemini app that messages you proactively"
+     },
+     {
+      "source": "hn",
+      "title": "Google Gemini Agent"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 7,
+    "score": 8.41,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gemini agent",
+    "voices": 7,
+    "z": 5.61
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic Data Supplier Mercor Hacked For Second Time This Year"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+     },
+     {
+      "source": "media",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 6,
+    "score": 7.79,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "anthropic data",
+    "voices": 6,
+    "z": 5.19
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports"
+     },
+     {
+      "source": "media",
+      "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 8,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "apple delays",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup"
+     },
+     {
+      "source": "media",
+      "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic"
+     },
+     {
+      "source": "hn",
+      "title": "Nscale Pauses Construction of a Major Data Center for Anthropic"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 9,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nscale pauses",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Data Governance In Automated Systems: Where Human Ownership Matters"
+     },
+     {
+      "source": "hn",
+      "title": "Data Governance at the Edge: Stop Data Swamps Before Telemetry Hits the Cloud"
+     },
+     {
+      "source": "arxiv",
+      "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 3,
+    "score": 5.29,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "data governance",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 25,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Unveils Redesigned Personal Agent for Gemini"
+     },
+     {
+      "source": "media",
+      "title": "The Personal Agent Protocol Is Here. Many Brands Aren’t Ready"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS"
+     }
+    ],
+    "expected": 1.94,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 8,
+    "score": 5.29,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "personal agent",
+    "voices": 8,
+    "z": 3.53
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "AI Cyberattacks Are Bringing Government Services To A Standstill"
+     },
+     {
+      "source": "media",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+     },
+     {
+      "source": "media",
+      "title": "Researchers derailed AI cyberattacks with video games"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 5,
+    "score": 5.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai cyberattacks",
+    "voices": 5,
+    "z": 3.44
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple Launches Completely Redesigned Apple Health App For iPhone And More"
+     },
+     {
+      "source": "media",
+      "title": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try."
+     },
+     {
+      "source": "hn",
+      "title": "The redesigned Apple Health app is now available"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "health app",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+     },
+     {
+      "source": "hn",
+      "title": "Security lab Irregular, linked to rogue agent breaches, raises $200M"
+     },
+     {
+      "source": "hn",
+      "title": "Goodfire raises $200M in bid to understand AI"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "raises 200m",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Muse AI now has a Windows app"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: AutoDoc – Windows app that turns clicks into local process guides"
+     },
+     {
+      "source": "hn",
+      "title": "I built an offline Windows app to auto-blur faces and license plates in 4K"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "windows app",
+    "voices": 4,
+    "z": 3.39
+   }
+  ],
+  "other": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Germany's lower house passes care reform, fuel price cap"
+     },
+     {
+      "source": "hn",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042"
+     },
+     {
+      "source": "hn",
+      "title": "House passes bill to curb stock trading by government officials"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 7,
+    "score": 9.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "house passes",
+    "voices": 6,
+    "z": 6.09
+   },
+   {
+    "baseline": 55,
+    "examples": [
+     {
+      "source": "media",
+      "title": "MetLife confirms data breach after November cyberattack"
+     },
+     {
+      "source": "media",
+      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach"
+     },
+     {
+      "source": "media",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says"
+     }
+    ],
+    "expected": 4.28,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 17,
+    "score": 8.31,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "data breach",
+    "voices": 16,
+    "z": 5.54
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "RIP Lee Majors – We salute you [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Lee Majors, who starred in 'The Six Million Dollar Man,' has died"
+     },
+     {
+      "source": "hn",
+      "title": "The Fall Guy and the Six Million Dollar Man Star Lee Majors Dies Aged 87"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "lee majors",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets"
+     },
+     {
+      "source": "hn",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide"
+     },
+     {
+      "source": "hn",
+      "title": "Massachusetts court blocks Kalshi from offering sports betting in the state"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "sports betting",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: yolo attempt to put JavaScript+WASM on bare metal"
+     },
+     {
+      "source": "hn",
+      "title": "TamaGo – bare metal Go from embedded to confidential VMs"
+     },
+     {
+      "source": "hn",
+      "title": "From Bare Metal to Programmable Infrastructure"
+     }
+    ],
+    "expected": 0.62,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 7,
+    "score": 5.01,
+    "sources": [
+     "hn"
+    ],
+    "term": "bare metal",
+    "voices": 7,
+    "z": 5.01
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults"
+     },
+     {
+      "source": "hn",
+      "title": "Blood test for multiple cancers gets FDA approval despite failing large trial"
+     },
+     {
+      "source": "hn",
+      "title": "First FDA Approval for Multi-Cancer Blood Test"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 6,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "fda approval",
+    "voices": 4,
+    "z": 3.22
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "NASA Releases First Images from Nancy Grace Roman Space Telescope"
+     },
+     {
+      "source": "hn",
+      "title": "First images from Roman space telescope unveiled"
+     },
+     {
+      "source": "hn",
+      "title": "NASA Releases First Images from Nancy Grace Roman Space Telescope"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 7,
+    "score": 4.67,
+    "sources": [
+     "hn"
+    ],
+    "term": "roman space telescope",
+    "voices": 7,
+    "z": 4.67
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Serbian explosives plant blast threatens already tight European TNT supply"
+     },
+     {
+      "source": "hn",
+      "title": "At least 11 killed and 1600 injured following blast at Serbian explosives plant"
+     },
+     {
+      "source": "hn",
+      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 8,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "serbian explosives plant",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple begins shipping Mac Minis assembled in Houston"
+     },
+     {
+      "source": "hn",
+      "title": "Apple begins Mac Mini final assembly in Houston"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Begins Shipping Mac Minis Assembled in Texas"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 9,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "apple begins",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
+     },
+     {
+      "source": "media",
+      "title": "Apple is delaying Siri Recap and Live Rewind"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Delaying the Launch of Siri Recap and Live Rewind for Apple Watch"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "recap and live",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Grail's Galleri becomes first multi-cancer blood test to win US approval"
+     },
+     {
+      "source": "hn",
+      "title": "Blood test for multiple cancers gets FDA approval despite failing large trial"
+     },
+     {
+      "source": "hn",
+      "title": "First FDA Approval for Multi-Cancer Blood Test"
+     }
+    ],
+    "expected": 0.54,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 4.17,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "blood test",
+    "voices": 4,
+    "z": 2.78
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Santander reduces proposed job cuts at tech unit to below 2,000, union says"
+     },
+     {
+      "source": "media",
+      "title": "Stellantis to make only 51,000 Fiat 500s this year, union says"
+     },
+     {
+      "source": "hn",
+      "title": "Rutgers won't guarantee a human will teach every class, union says"
+     }
+    ],
+    "expected": 0.54,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 4.17,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "union says",
+    "voices": 3,
+    "z": 2.78
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The Enduring Pop Culture Life of 'American Pie'"
+     },
+     {
+      "source": "hn",
+      "title": "'American Pie' – the meaning and recording behind Don McLean's classic song"
+     },
+     {
+      "source": "hn",
+      "title": "Don McLean, singer of American Pie, dies at 81"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "american pie",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Don McLean has died"
+     },
+     {
+      "source": "hn",
+      "title": "'American Pie' – the meaning and recording behind Don McLean's classic song"
+     },
+     {
+      "source": "hn",
+      "title": "Don McLean, singer of American Pie, dies at 81"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "don mclean",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 71,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement"
+     },
+     {
+      "source": "media",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined"
+     },
+     {
+      "source": "hn",
+      "title": "How a GTA VI script hook works"
+     }
+    ],
+    "expected": 5.52,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 12,
+    "score": 3.8,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gta vi",
+    "voices": 9,
+    "z": 2.54
+   }
+  ],
+  "power": [
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Moving the Copyright Office: A Bad Idea When Done as Congress Just Did"
+     },
+     {
+      "source": "hn",
+      "title": "Donald Trump now controls the Copyright Office"
+     },
+     {
+      "source": "hn",
+      "title": "Shutdown bill gives executive branch control of US Copyright Office"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 5,
+    "score": 4.74,
+    "sources": [
+     "hn"
+    ],
+    "term": "copyright office",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+     },
+     {
+      "source": "media",
+      "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise"
+     },
+     {
+      "source": "hn",
+      "title": "Elon Musk building 64ft wall around datacentre campus after noise complaints"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 2,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "wall around",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "UK Atomic Energy Authority hit by cyber incident"
+     },
+     {
+      "source": "hn",
+      "title": "The Psychological Toll of Cyber Incident Response"
+     },
+     {
+      "source": "hn",
+      "title": "ExamSoft cyber incident and exam platform outage"
+     }
+    ],
+    "expected": 0.93,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 5,
+    "score": 4.39,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cyber incident",
+    "voices": 5,
+    "z": 2.92
+   },
+   {
+    "baseline": 24,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Goldman Sachs expects Hormuz disruption to spur global energy investment"
+     },
+     {
+      "source": "media",
+      "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks"
+     },
+     {
+      "source": "media",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs"
+     }
+    ],
+    "expected": 1.87,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 3.66,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "goldman sachs",
+    "voices": 4,
+    "z": 2.44
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats"
+     },
+     {
+      "source": "media",
+      "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall"
+     },
+     {
+      "source": "hn",
+      "title": "DDR5 Spot Prices Fall over 7% in 30 Days and DDR4 Drops 11%"
+     }
+    ],
+    "expected": 0.31,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 3,
+    "score": 3.52,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "prices fall",
+    "voices": 3,
+    "z": 2.35
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO"
+     },
+     {
+      "source": "media",
+      "title": "Surging US power demand bolsters gas-to-nuclear strategy"
+     },
+     {
+      "source": "media",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise"
+     }
+    ],
+    "expected": 1.01,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 5,
+    "score": 2.81,
+    "sources": [
+     "media"
+    ],
+    "term": "power demand",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 45,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan"
+     },
+     {
+      "source": "media",
+      "title": "Trump administration gives re-hire priority to former federal workers in settlement"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia"
+     }
+    ],
+    "expected": 3.5,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 7,
+    "score": 2.47,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump administration",
+    "voices": 5,
+    "z": 1.65
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Eight states sue Trump administration over deal to cancel offshore wind lease"
+     },
+     {
+      "source": "arxiv",
+      "title": "Risk-Aware Autonomous Inspection Planning for Offshore Wind Farms under Uncertain Wind-Dependent Energy Demand"
+     },
+     {
+      "source": "arxiv",
+      "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms"
+     }
+    ],
+    "expected": 1.01,
+    "field": "power",
+    "is_new": false,
+    "rank": 8,
+    "recent": 3,
+    "score": 2.1,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "offshore wind",
+    "voices": 3,
+    "z": 1.4
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "How do you handle rate limits when pulling market data from many exchanges?"
+     },
+     {
+      "source": "hn",
+      "title": "US job market data from 68,952 company career-page postings (Dec 2026)"
+     },
+     {
+      "source": "hn",
+      "title": "GB battery storage (BESS) revenue and market data"
+     }
+    ],
+    "expected": 0.47,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 3,
+    "score": 2.09,
+    "sources": [
+     "hn"
+    ],
+    "term": "market data",
+    "voices": 3,
+    "z": 2.09
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia cuts Jensen Huang's pay to $1"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 1,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia cuts",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Italian data centre prepares for hackers as Europe builds digital euro"
+     },
+     {
+      "source": "hn",
+      "title": "The offline digital euro: renting space on a chip"
+     },
+     {
+      "source": "hn",
+      "title": "EU secures agreement on digital Euro"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 6,
+    "score": 7.45,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "digital euro",
+    "voices": 6,
+    "z": 4.97
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips"
+     },
+     {
+      "source": "hn",
+      "title": "Going Inside a Chinese Military Computer"
+     },
+     {
+      "source": "hn",
+      "title": "Programming a Rare Chinese Military CPU [video]"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chinese military",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation"
+     },
+     {
+      "source": "media",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 3.46,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia chip",
+    "voices": 3,
+    "z": 2.31
+   },
+   {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling"
+     }
+    ],
+    "expected": 1.09,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 3.02,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip smuggling",
+    "voices": 4,
+    "z": 2.01
+   },
+   {
+    "baseline": 28,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Open-weight models are a powerful check on market leaders"
+     },
+     {
+      "source": "hn",
+      "title": "3M open-weight models, and what's inside one"
+     },
+     {
+      "source": "hn",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
+     }
+    ],
+    "expected": 2.18,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 6,
+    "score": 2.14,
+    "sources": [
+     "hn"
+    ],
+    "term": "open-weight models",
+    "voices": 6,
+    "z": 2.14
+   }
+  ]
+ },
+ "recent_days": 7
+}

@@ -1082,6 +1082,36 @@
     "z": 2.81
    },
    {
+    "baseline": 45,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan"
+     },
+     {
+      "source": "media",
+      "title": "Trump administration gives re-hire priority to former federal workers in settlement"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia"
+     }
+    ],
+    "expected": 3.5,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 7,
+    "score": 2.47,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump administration",
+    "voices": 5,
+    "z": 1.65
+   },
+   {
     "baseline": 30,
     "examples": [
      {
@@ -1100,7 +1130,7 @@
     "expected": 2.33,
     "field": "power",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 5,
     "score": 2.19,
     "sources": [
@@ -1130,7 +1160,7 @@
     "expected": 1.01,
     "field": "power",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 3,
     "score": 2.1,
     "sources": [
@@ -1160,7 +1190,7 @@
     "expected": 0.47,
     "field": "power",
     "is_new": false,
-    "rank": 9,
+    "rank": 10,
     "recent": 3,
     "score": 2.09,
     "sources": [

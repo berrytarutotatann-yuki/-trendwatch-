@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-16",
  "docs_baseline": 115753,
- "docs_recent": 9346,
+ "docs_recent": 9353,
  "fields": {
   "ai": [
    {
@@ -1082,34 +1082,34 @@
     "z": 2.81
    },
    {
-    "baseline": 45,
+    "baseline": 30,
     "examples": [
      {
       "source": "media",
-      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan"
+      "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion"
      },
      {
-      "source": "media",
-      "title": "Trump administration gives re-hire priority to former federal workers in settlement"
+      "source": "hn",
+      "title": "US Air Force restricts software delivery platform after Chinese code discovery"
      },
      {
-      "source": "media",
-      "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia"
+      "source": "hn",
+      "title": "U.S. Air Force to test Agility's Digit humanoid in aircraft inspections"
      }
     ],
-    "expected": 3.5,
+    "expected": 2.33,
     "field": "power",
     "is_new": false,
     "rank": 7,
-    "recent": 7,
-    "score": 2.47,
+    "recent": 5,
+    "score": 2.19,
     "sources": [
      "hn",
      "media"
     ],
-    "term": "trump administration",
+    "term": "air force",
     "voices": 5,
-    "z": 1.65
+    "z": 1.46
    },
    {
     "baseline": 13,

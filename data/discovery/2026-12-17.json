@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-17",
  "docs_baseline": 116486,
- "docs_recent": 9091,
+ "docs_recent": 9095,
  "fields": {
   "ai": [
    {
@@ -1053,6 +1053,36 @@
     "z": 2.11
    },
    {
+    "baseline": 23,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Britain considers curbs on gas power plant profits in energy market overhaul"
+     },
+     {
+      "source": "media",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer"
+     },
+     {
+      "source": "media",
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
+     }
+    ],
+    "expected": 1.79,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 6,
+    "score": 3.78,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power plant",
+    "voices": 4,
+    "z": 2.52
+   },
+   {
     "baseline": 13,
     "examples": [
      {
@@ -1071,7 +1101,7 @@
     "expected": 1.01,
     "field": "power",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 4,
     "score": 3.16,
     "sources": [
@@ -1081,36 +1111,6 @@
     "term": "cyber incident",
     "voices": 4,
     "z": 2.11
-   },
-   {
-    "baseline": 23,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer"
-     },
-     {
-      "source": "media",
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
-     },
-     {
-      "source": "media",
-      "title": "Chevron wins Texas regulator permit approval for data center power plant"
-     }
-    ],
-    "expected": 1.79,
-    "field": "power",
-    "is_new": false,
-    "rank": 7,
-    "recent": 5,
-    "score": 2.88,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "power plant",
-    "voices": 4,
-    "z": 1.92
    },
    {
     "baseline": 13,
@@ -1413,36 +1413,6 @@
     "z": 2.31
    },
    {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix"
-     },
-     {
-      "source": "media",
-      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand"
-     },
-     {
-      "source": "hn",
-      "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage"
-     }
-    ],
-    "expected": 0.39,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 7,
-    "recent": 3,
-    "score": 3.32,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "memory chip",
-    "voices": 3,
-    "z": 2.22
-   },
-   {
     "baseline": 12,
     "examples": [
      {
@@ -1461,7 +1431,7 @@
     "expected": 0.93,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 8,
+    "rank": 7,
     "recent": 4,
     "score": 3.31,
     "sources": [
@@ -1491,7 +1461,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 9,
+    "rank": 8,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1520,7 +1490,7 @@
     "expected": 0.08,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 9,
     "recent": 3,
     "score": 2.81,
     "sources": [
@@ -1549,7 +1519,7 @@
     "expected": 1.4,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 11,
+    "rank": 10,
     "recent": 4,
     "score": 2.52,
     "sources": [
@@ -1579,7 +1549,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 12,
+    "rank": 11,
     "recent": 3,
     "score": 2.36,
     "sources": [
@@ -1589,6 +1559,35 @@
     "term": "attorney general",
     "voices": 3,
     "z": 1.57
+   },
+   {
+    "baseline": 28,
+    "examples": [
+     {
+      "source": "media",
+      "title": "RTX's Raytheon to make Patriot fire units for Germany in $1.9 billion deal"
+     },
+     {
+      "source": "media",
+      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs"
+     },
+     {
+      "source": "media",
+      "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips"
+     }
+    ],
+    "expected": 2.18,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 6,
+    "score": 2.14,
+    "sources": [
+     "media"
+    ],
+    "term": "billion deal",
+    "voices": 3,
+    "z": 2.14
    },
    {
     "baseline": 6,

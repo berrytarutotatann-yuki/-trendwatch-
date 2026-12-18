@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-17",
  "docs_baseline": 116486,
- "docs_recent": 9097,
+ "docs_recent": 9100,
  "fields": {
   "ai": [
    {
@@ -305,6 +305,36 @@
     "z": 6.71
    },
    {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap"
+     },
+     {
+      "source": "media",
+      "title": "US stocks rally, powered by tech shares"
+     },
+     {
+      "source": "media",
+      "title": "Burnham's 10-Year Vision for UK, Stocks Rally on Wave of AI Deals"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 6.58,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "stocks rally",
+    "voices": 3,
+    "z": 4.39
+   },
+   {
     "baseline": 3,
     "examples": [
      {
@@ -323,7 +353,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 11,
+    "rank": 12,
     "recent": 5,
     "score": 6.44,
     "sources": [
@@ -353,7 +383,7 @@
     "expected": 1.94,
     "field": "ai",
     "is_new": false,
-    "rank": 12,
+    "rank": 13,
     "recent": 9,
     "score": 6.17,
     "sources": [
@@ -383,7 +413,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 13,
+    "rank": 14,
     "recent": 4,
     "score": 6.0,
     "sources": [
@@ -413,7 +443,7 @@
     "expected": 0.7,
     "field": "ai",
     "is_new": false,
-    "rank": 14,
+    "rank": 15,
     "recent": 8,
     "score": 5.6,
     "sources": [
@@ -422,35 +452,6 @@
     "term": "bare metal",
     "voices": 8,
     "z": 5.6
-   },
-   {
-    "baseline": 24,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Nex – Open-source alternative to Rex"
-     },
-     {
-      "source": "hn",
-      "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks"
-     },
-     {
-      "source": "hn",
-      "title": "Show HN: A better open-source alternative of Readwise"
-     }
-    ],
-    "expected": 1.87,
-    "field": "ai",
-    "is_new": false,
-    "rank": 15,
-    "recent": 11,
-    "score": 5.39,
-    "sources": [
-     "hn"
-    ],
-    "term": "open-source alternative",
-    "voices": 11,
-    "z": 5.39
    }
   ],
   "other": [
@@ -1353,36 +1354,6 @@
     "z": 2.65
    },
    {
-    "baseline": 16,
-    "examples": [
-     {
-      "source": "media",
-      "title": "See How Much Nvidia Stock Is Held by Members of Congress"
-     },
-     {
-      "source": "media",
-      "title": "Nvidia’s stock gives back its Huang bump entirely"
-     },
-     {
-      "source": "hn",
-      "title": "Nvidia stock halves from October's record high"
-     }
-    ],
-    "expected": 1.24,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 5,
-    "recent": 5,
-    "score": 3.76,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "nvidia stock",
-    "voices": 5,
-    "z": 2.51
-   },
-   {
     "baseline": 11,
     "examples": [
      {
@@ -1401,7 +1372,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 6,
+    "rank": 5,
     "recent": 4,
     "score": 3.46,
     "sources": [
@@ -1431,7 +1402,7 @@
     "expected": 0.93,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 7,
+    "rank": 6,
     "recent": 4,
     "score": 3.31,
     "sources": [
@@ -1461,7 +1432,7 @@
     "expected": 0.0,
     "field": "semiconductor",
     "is_new": true,
-    "rank": 8,
+    "rank": 7,
     "recent": 3,
     "score": 3.0,
     "sources": [
@@ -1490,7 +1461,7 @@
     "expected": 0.08,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 9,
+    "rank": 8,
     "recent": 3,
     "score": 2.81,
     "sources": [
@@ -1499,6 +1470,36 @@
     "term": "200m worth",
     "voices": 3,
     "z": 2.81
+   },
+   {
+    "baseline": 16,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s stock gives back its Huang bump entirely"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia stock halves from October's record high"
+     },
+     {
+      "source": "hn",
+      "title": "We're Pulling Our Nvidia Stock Pick. It's Time to Take Losses and Move On"
+     }
+    ],
+    "expected": 1.24,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 2.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia stock",
+    "voices": 4,
+    "z": 1.84
    },
    {
     "baseline": 18,

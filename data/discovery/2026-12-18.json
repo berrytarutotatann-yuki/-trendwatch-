@@ -1,0 +1,1476 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-18",
+ "docs_baseline": 116034,
+ "docs_recent": 9077,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "7 Things To Know About OpenAI Skydive"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+     },
+     {
+      "source": "hn",
+      "title": "Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 1,
+    "recent": 18,
+    "score": 27.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai skydive",
+    "voices": 18,
+    "z": 18.0
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine"
+     },
+     {
+      "source": "hn",
+      "title": "GPT-6.3 Astra reconstructed shredded documents from a pile of paper fragments"
+     },
+     {
+      "source": "hn",
+      "title": "GPT-6.3 Astra can guess your phone password from a video"
+     }
+    ],
+    "expected": 0.47,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 16,
+    "score": 19.24,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gpt-6.3 astra",
+    "voices": 15,
+    "z": 12.83
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
+     },
+     {
+      "source": "media",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+     },
+     {
+      "source": "media",
+      "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models"
+     }
+    ],
+    "expected": 0.47,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 10,
+    "score": 11.81,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "states sue",
+    "voices": 10,
+    "z": 7.87
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Vance’s Globalism Remarks Set Tone for G20 Summit"
+     },
+     {
+      "source": "media",
+      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports"
+     },
+     {
+      "source": "media",
+      "title": "G20 Summit Faces Low Expectations for Progress"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 4,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "g20 summit",
+    "voices": 4,
+    "z": 6.0
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2, 2] Time (improving Zhang's result)"
+     },
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time"
+     }
+    ],
+    "expected": 0.47,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 11,
+    "score": 8.7,
+    "sources": [
+     "hn"
+    ],
+    "term": "elliptic curve discrete",
+    "voices": 10,
+    "z": 8.7
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct"
+     },
+     {
+      "source": "hn",
+      "title": "New Gemini Agent"
+     },
+     {
+      "source": "hn",
+      "title": "Gemini agent: a continuous chat in the Gemini app that messages you proactively"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 7,
+    "score": 8.41,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gemini agent",
+    "voices": 7,
+    "z": 5.61
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 7,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ftc settlement",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "google agrees",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Muse AI now has a Windows app"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Ritto AI – teach a Windows app a web form task by example"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: AutoDoc – Windows app that turns clicks into local process guides"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 6.44,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "windows app",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 36,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Formal Verification in the Age of LLMs: Trust, Scale, and Kraken"
+     },
+     {
+      "source": "hn",
+      "title": "Trusting the bytes: Automated formal verification at the machine code level"
+     },
+     {
+      "source": "hn",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels"
+     }
+    ],
+    "expected": 2.8,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 15,
+    "score": 6.26,
+    "sources": [
+     "hn"
+    ],
+    "term": "formal verification",
+    "voices": 13,
+    "z": 6.26
+   },
+   {
+    "baseline": 23,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
+     },
+     {
+      "source": "hn",
+      "title": "Nex – Open-source alternative to Rex"
+     },
+     {
+      "source": "hn",
+      "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks"
+     }
+    ],
+    "expected": 1.79,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 12,
+    "score": 6.11,
+    "sources": [
+     "hn"
+    ],
+    "term": "open-source alternative",
+    "voices": 12,
+    "z": 6.11
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports"
+     },
+     {
+      "source": "media",
+      "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 12,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "apple delays",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot"
+     },
+     {
+      "source": "hn",
+      "title": "macOS 27.2 on a Raspberry Pi 5 (bare metal) [video]"
+     },
+     {
+      "source": "hn",
+      "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 8,
+    "score": 5.6,
+    "sources": [
+     "hn"
+    ],
+    "term": "bare metal",
+    "voices": 8,
+    "z": 5.6
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "AI Cyberattacks Are Bringing Government Services To A Standstill"
+     },
+     {
+      "source": "media",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+     },
+     {
+      "source": "media",
+      "title": "Researchers derailed AI cyberattacks with video games"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 5,
+    "score": 5.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai cyberattacks",
+    "voices": 5,
+    "z": 3.44
+   },
+   {
+    "baseline": 26,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Unveils Redesigned Personal Agent for Gemini"
+     },
+     {
+      "source": "hn",
+      "title": "Personal Agent Protocol checker: What can a personal agent do with your company"
+     },
+     {
+      "source": "hn",
+      "title": "Agent Apps: interoperable apps your personal agent can use"
+     }
+    ],
+    "expected": 2.02,
+    "field": "ai",
+    "is_new": false,
+    "rank": 15,
+    "recent": 8,
+    "score": 5.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "personal agent",
+    "voices": 8,
+    "z": 3.44
+   }
+  ],
+  "other": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Anna's Archive Torrent Swarm Triage"
+     },
+     {
+      "source": "hn",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline"
+     },
+     {
+      "source": "hn",
+      "title": "Long Live Anna's Archive"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 12,
+    "score": 10.6,
+    "sources": [
+     "hn"
+    ],
+    "term": "anna archive",
+    "voices": 10,
+    "z": 10.6
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’"
+     },
+     {
+      "source": "media",
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design"
+     },
+     {
+      "source": "hn",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 6,
+    "score": 8.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "addictive design",
+    "voices": 6,
+    "z": 5.44
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US biofuels industry scores major win as Senate passes farm bill with year-round E15"
+     },
+     {
+      "source": "media",
+      "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels"
+     },
+     {
+      "source": "hn",
+      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains from 2029"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 3,
+    "recent": 6,
+    "score": 8.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "senate passes",
+    "voices": 6,
+    "z": 5.44
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Xkcd's \"Internet Friends\" animated short film"
+     },
+     {
+      "source": "hn",
+      "title": "Xkcd's Internet Friends, Annotated"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Printable xkcd 3338 (Internet Friends) poster"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 4,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "internet friends",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 61,
+    "examples": [
+     {
+      "source": "media",
+      "title": "MetLife confirms data breach after November cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Deloitte data breach exposed info of nearly 390k employees"
+     },
+     {
+      "source": "hn",
+      "title": "Incident - Mike demo service data breach, 13 December 2026"
+     }
+    ],
+    "expected": 4.74,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 15,
+    "score": 6.42,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "data breach",
+    "voices": 15,
+    "z": 4.28
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "RIP Lee Majors – We salute you [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Lee Majors, who starred in 'The Six Million Dollar Man,' has died"
+     },
+     {
+      "source": "hn",
+      "title": "The Fall Guy and the Six Million Dollar Man Star Lee Majors Dies Aged 87"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "lee majors",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’"
+     },
+     {
+      "source": "hn",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'"
+     },
+     {
+      "source": "hn",
+      "title": "TikTok fined $2B in Europe over addictive design"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tiktok fined",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The why of Bill C-22"
+     },
+     {
+      "source": "hn",
+      "title": "Windscribe VPN to Leave Canada over Bill C-22 Surveillance Law"
+     },
+     {
+      "source": "hn",
+      "title": "Bill C-22 creates the data target Ottawa's own threat assessment warns about"
+     }
+    ],
+    "expected": 0.39,
+    "field": "other",
+    "is_new": false,
+    "rank": 8,
+    "recent": 7,
+    "score": 5.61,
+    "sources": [
+     "hn"
+    ],
+    "term": "bill c-22",
+    "voices": 7,
+    "z": 5.61
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Grail's Galleri becomes first multi-cancer blood test to win US approval"
+     },
+     {
+      "source": "hn",
+      "title": "FDA Approves First Blood Test to Screen for Cancers at Once"
+     },
+     {
+      "source": "hn",
+      "title": "Blood test for multiple cancers gets FDA approval despite failing large trial"
+     }
+    ],
+    "expected": 0.54,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 5.38,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "blood test",
+    "voices": 5,
+    "z": 3.59
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Serbian explosives plant blast threatens already tight European TNT supply"
+     },
+     {
+      "source": "hn",
+      "title": "At least 11 killed and 1600 injured following blast at Serbian explosives plant"
+     },
+     {
+      "source": "hn",
+      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "serbian explosives plant",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple begins shipping Mac Minis assembled in Houston"
+     },
+     {
+      "source": "hn",
+      "title": "Apple begins Mac Mini final assembly in Houston"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Begins Shipping Mac Minis Assembled in Texas"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "apple begins",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Luigi Mangione Deserves Life Term for CEO Assassination, US Says"
+     },
+     {
+      "source": "hn",
+      "title": "Luigi Mangione sentenced to 35 years in prison"
+     },
+     {
+      "source": "hn",
+      "title": "Luigi Mangione sentenced to 35 years in prison"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "luigi mangione",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Congress approves legislation to lift US ban on supersonic airplanes"
+     },
+     {
+      "source": "hn",
+      "title": "Congress Passes Bill to End Ban on Supersonic Flight"
+     },
+     {
+      "source": "hn",
+      "title": "Senate Votes to End 53-Year Ban on Supersonic Flights over U.S."
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ban on supersonic",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
+     },
+     {
+      "source": "media",
+      "title": "Apple is delaying Siri Recap and Live Rewind"
+     },
+     {
+      "source": "hn",
+      "title": "Apple Delaying the Launch of Siri Recap and Live Rewind for Apple Watch"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "recap and live",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says"
+     },
+     {
+      "source": "media",
+      "title": "China’s Cold Winter Tests the Limits of Global Coal Supplies"
+     },
+     {
+      "source": "hn",
+      "title": "Global coal demand rises in 2026"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "global coal",
+    "voices": 3,
+    "z": 2.81
+   }
+  ],
+  "power": [
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "media",
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
+     },
+     {
+      "source": "media",
+      "title": "Poland's PGE agrees to sell half of 1.3 GW offshore wind project to Ocean Winds"
+     },
+     {
+      "source": "hn",
+      "title": "Eight states sue Trump administration over deal to cancel offshore wind lease"
+     }
+    ],
+    "expected": 1.01,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 5,
+    "score": 5.63,
+    "sources": [
+     "arxiv",
+     "hn",
+     "media"
+    ],
+    "term": "offshore wind",
+    "voices": 5,
+    "z": 2.81
+   },
+   {
+    "baseline": 23,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Singapore’s Senoko to Expand Power Plant as Demand Grows"
+     },
+     {
+      "source": "media",
+      "title": "Britain considers curbs on gas power plant profits in energy market overhaul"
+     },
+     {
+      "source": "media",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer"
+     }
+    ],
+    "expected": 1.79,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 7,
+    "score": 4.68,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power plant",
+    "voices": 4,
+    "z": 3.12
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Moving the Copyright Office: A Bad Idea When Done as Congress Just Did"
+     },
+     {
+      "source": "hn",
+      "title": "Donald Trump now controls the Copyright Office"
+     },
+     {
+      "source": "hn",
+      "title": "Shutdown bill gives executive branch control of US Copyright Office"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 5,
+    "score": 4.51,
+    "sources": [
+     "hn"
+    ],
+    "term": "copyright office",
+    "voices": 5,
+    "z": 4.51
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test"
+     },
+     {
+      "source": "media",
+      "title": "How the permitting law creates opportunity and risk for electric utilities"
+     },
+     {
+      "source": "hn",
+      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 4,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "permitting law",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO"
+     },
+     {
+      "source": "media",
+      "title": "Iran gas shortage hits industrial users as winter home heating demand rises"
+     },
+     {
+      "source": "hn",
+      "title": "Global coal demand rises in 2026"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "demand rises",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 26,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says"
+     },
+     {
+      "source": "media",
+      "title": "Goldman Sachs expects Hormuz disruption to spur global energy investment"
+     },
+     {
+      "source": "media",
+      "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks"
+     }
+    ],
+    "expected": 2.02,
+    "field": "power",
+    "is_new": false,
+    "rank": 6,
+    "recent": 6,
+    "score": 3.43,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "goldman sachs",
+    "voices": 4,
+    "z": 2.29
+   },
+   {
+    "baseline": 32,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nigeria's power grid collapses for second time in 24 hours, operator data shows"
+     },
+     {
+      "source": "media",
+      "title": "Tanker carrying Russian diesel, redirected from US, to discharge in Brazil, port data shows"
+     },
+     {
+      "source": "hn",
+      "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows"
+     }
+    ],
+    "expected": 2.49,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 5,
+    "score": 2.02,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "data shows",
+    "voices": 4,
+    "z": 1.34
+   },
+   {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "media",
+      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO"
+     },
+     {
+      "source": "media",
+      "title": "Surging US power demand bolsters gas-to-nuclear strategy"
+     },
+     {
+      "source": "media",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise"
+     }
+    ],
+    "expected": 1.09,
+    "field": "power",
+    "is_new": false,
+    "rank": 8,
+    "recent": 4,
+    "score": 2.01,
+    "sources": [
+     "media"
+    ],
+    "term": "power demand",
+    "voices": 3,
+    "z": 2.01
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling"
+     },
+     {
+      "source": "hn",
+      "title": "Epstein Files Release Vetoed \"Minutes Before It Was to Become Law\""
+     },
+     {
+      "source": "hn",
+      "title": "Unshredding the Epstein Files"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 1,
+    "recent": 6,
+    "score": 6.85,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "epstein files",
+    "voices": 5,
+    "z": 4.57
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist"
+     },
+     {
+      "source": "hn",
+      "title": "Over $200M worth of stolen Nvidia chips found in two trucks in California"
+     },
+     {
+      "source": "hn",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 2,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "stolen nvidia chips",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling"
+     },
+     {
+      "source": "hn",
+      "title": "Trump vetoes Epstein Transparency Act II minutes before it became law"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Overnight Vetoes Epstein Files Act 2 [video]"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 3,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "vetoes epstein",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports"
+     },
+     {
+      "source": "media",
+      "title": "The Dutch Are Mad at the U.S. for Policing Their China Chip Interests"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 3.46,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "china chip",
+    "voices": 3,
+    "z": 2.31
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation"
+     },
+     {
+      "source": "hn",
+      "title": "ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]"
+     }
+    ],
+    "expected": 0.93,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 3.31,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia chip",
+    "voices": 3,
+    "z": 2.21
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Jensen Huang 'admits to more affairs with foreign nationals'"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang admits to at least two more affairs with foreign nationals"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia's Huang admitted to affairs with more foreign nationals, sources say"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 6,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "foreign nationals",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Over $200M worth of stolen Nvidia chips found in two trucks in California"
+     },
+     {
+      "source": "hn",
+      "title": "$200M worth of Nvidia chips found in stolen tractor-trailers in California"
+     },
+     {
+      "source": "hn",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 7,
+    "recent": 3,
+    "score": 2.81,
+    "sources": [
+     "hn"
+    ],
+    "term": "200m worth",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "media",
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia stock halves from October's record high"
+     },
+     {
+      "source": "hn",
+      "title": "We're Pulling Our Nvidia Stock Pick. It's Time to Take Losses and Move On"
+     }
+    ],
+    "expected": 1.32,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 4,
+    "score": 2.64,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia stock",
+    "voices": 4,
+    "z": 1.76
+   },
+   {
+    "baseline": 18,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Thin Mat Mul – new efficient matrix multiplication [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "Pathway made GPUs up to 37% faster. Breakthrough in matrix multiplication"
+     },
+     {
+      "source": "arxiv",
+      "title": "Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication"
+     }
+    ],
+    "expected": 1.4,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 2.52,
+    "sources": [
+     "arxiv",
+     "hn"
+    ],
+    "term": "matrix multiplication",
+    "voices": 4,
+    "z": 1.68
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings"
+     },
+     {
+      "source": "hn",
+      "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies"
+     },
+     {
+      "source": "hn",
+      "title": "New York’s Attorney General Opens Investigation Into Nvidia"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 3,
+    "score": 2.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "attorney general",
+    "voices": 3,
+    "z": 1.57
+   },
+   {
+    "baseline": 28,
+    "examples": [
+     {
+      "source": "media",
+      "title": "RTX's Raytheon to make Patriot fire units for Germany in $1.9 billion deal"
+     },
+     {
+      "source": "media",
+      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs"
+     },
+     {
+      "source": "media",
+      "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips"
+     }
+    ],
+    "expected": 2.18,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 2.14,
+    "sources": [
+     "media"
+    ],
+    "term": "billion deal",
+    "voices": 3,
+    "z": 2.14
+   }
+  ]
+ },
+ "recent_days": 7
+}

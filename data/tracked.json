@@ -5,23 +5,11 @@
   "origin": "auto",
   "score_at_add": 18.0
  },
- "alice huang": {
-  "added": "2026-12-02",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 9.61
- },
  "amazon ergo": {
   "added": "2026-12-06",
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 13.0
- },
- "b c mps": {
-  "added": "2026-11-30",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 7.0
  },
  "battery maker": {
   "added": "2026-12-10",
@@ -131,6 +119,12 @@
   "origin": "auto",
   "score_at_add": 10.5
  },
+ "offshore wind": {
+  "added": "2026-12-19",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 5.63
+ },
  "openai skydive": {
   "added": "2026-12-16",
   "field": "ai",
@@ -154,6 +148,12 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 7.23
+ },
+ "power plant": {
+  "added": "2026-12-19",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.68
  },
  "prices fall": {
   "added": "2026-12-18",

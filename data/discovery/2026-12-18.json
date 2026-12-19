@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-18",
  "docs_baseline": 116034,
- "docs_recent": 9124,
+ "docs_recent": 9125,
  "fields": {
   "ai": [
    {
@@ -1084,6 +1084,36 @@
     "z": 2.29
    },
    {
+    "baseline": 22,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Britain pauses power grid connection beyond 2030 to reform the process"
+     },
+     {
+      "source": "media",
+      "title": "Nigeria's power grid collapses for second time in 24 hours, operator data shows"
+     },
+     {
+      "source": "hn",
+      "title": "US power grid operator warns of blackouts next summer due to datacenters"
+     }
+    ],
+    "expected": 1.71,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 4,
+    "score": 2.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power grid",
+    "voices": 3,
+    "z": 1.39
+   },
+   {
     "baseline": 32,
     "examples": [
      {
@@ -1102,7 +1132,7 @@
     "expected": 2.49,
     "field": "power",
     "is_new": false,
-    "rank": 7,
+    "rank": 8,
     "recent": 5,
     "score": 2.02,
     "sources": [
@@ -1132,7 +1162,7 @@
     "expected": 1.09,
     "field": "power",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 4,
     "score": 2.01,
     "sources": [

@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-18",
  "docs_baseline": 116034,
- "docs_recent": 9077,
+ "docs_recent": 9117,
  "fields": {
   "ai": [
    {
@@ -97,6 +97,36 @@
     "z": 7.87
    },
    {
+    "baseline": 36,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)"
+     },
+     {
+      "source": "hn",
+      "title": "Formal Verification in the Age of LLMs: Trust, Scale, and Kraken"
+     },
+     {
+      "source": "hn",
+      "title": "Trusting the bytes: Automated formal verification at the machine code level"
+     }
+    ],
+    "expected": 2.8,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 16,
+    "score": 10.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "formal verification",
+    "voices": 14,
+    "z": 6.77
+   },
+   {
     "baseline": 0,
     "examples": [
      {
@@ -115,7 +145,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 4,
+    "rank": 5,
     "recent": 6,
     "score": 9.0,
     "sources": [
@@ -145,7 +175,7 @@
     "expected": 0.47,
     "field": "ai",
     "is_new": false,
-    "rank": 5,
+    "rank": 6,
     "recent": 11,
     "score": 8.7,
     "sources": [
@@ -174,7 +204,7 @@
     "expected": 0.39,
     "field": "ai",
     "is_new": false,
-    "rank": 6,
+    "rank": 7,
     "recent": 7,
     "score": 8.41,
     "sources": [
@@ -204,7 +234,7 @@
     "expected": 0.0,
     "field": "ai",
     "is_new": true,
-    "rank": 7,
+    "rank": 8,
     "recent": 5,
     "score": 7.5,
     "sources": [
@@ -234,7 +264,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 8,
+    "rank": 9,
     "recent": 5,
     "score": 7.11,
     "sources": [
@@ -264,7 +294,7 @@
     "expected": 0.23,
     "field": "ai",
     "is_new": false,
-    "rank": 9,
+    "rank": 10,
     "recent": 5,
     "score": 6.44,
     "sources": [
@@ -274,35 +304,6 @@
     "term": "windows app",
     "voices": 5,
     "z": 4.29
-   },
-   {
-    "baseline": 36,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "Formal Verification in the Age of LLMs: Trust, Scale, and Kraken"
-     },
-     {
-      "source": "hn",
-      "title": "Trusting the bytes: Automated formal verification at the machine code level"
-     },
-     {
-      "source": "hn",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels"
-     }
-    ],
-    "expected": 2.8,
-    "field": "ai",
-    "is_new": false,
-    "rank": 10,
-    "recent": 15,
-    "score": 6.26,
-    "sources": [
-     "hn"
-    ],
-    "term": "formal verification",
-    "voices": 13,
-    "z": 6.26
    },
    {
     "baseline": 23,

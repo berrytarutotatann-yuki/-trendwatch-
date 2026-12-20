@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-19",
  "docs_baseline": 116107,
- "docs_recent": 8393,
+ "docs_recent": 8394,
  "fields": {
   "ai": [
    {
@@ -757,36 +757,6 @@
     "examples": [
      {
       "source": "media",
-      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link"
-     },
-     {
-      "source": "hn",
-      "title": "China Cancels Dune:Part 3 After Costume Designer Cites Dalai Lama Inspiration"
-     },
-     {
-      "source": "hn",
-      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment"
-     }
-    ],
-    "expected": 0.0,
-    "field": "other",
-    "is_new": true,
-    "rank": 11,
-    "recent": 3,
-    "score": 4.5,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "dalai lama",
-    "voices": 3,
-    "z": 3.0
-   },
-   {
-    "baseline": 0,
-    "examples": [
-     {
-      "source": "media",
       "title": "Congress approves legislation to lift US ban on supersonic airplanes"
      },
      {
@@ -801,7 +771,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 12,
+    "rank": 11,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -831,7 +801,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 13,
+    "rank": 12,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -861,7 +831,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 14,
+    "rank": 13,
     "recent": 3,
     "score": 4.22,
     "sources": [
@@ -891,7 +861,7 @@
     "expected": 0.08,
     "field": "other",
     "is_new": false,
-    "rank": 15,
+    "rank": 14,
     "recent": 3,
     "score": 4.22,
     "sources": [
@@ -901,6 +871,36 @@
     "term": "voice control",
     "voices": 3,
     "z": 2.81
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Santander reduces proposed job cuts at tech unit to below 2,000, union says"
+     },
+     {
+      "source": "media",
+      "title": "Stellantis to make only 51,000 Fiat 500s this year, union says"
+     },
+     {
+      "source": "hn",
+      "title": "Rutgers won't guarantee a human will teach every class, union says"
+     }
+    ],
+    "expected": 0.54,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 4.17,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "union says",
+    "voices": 3,
+    "z": 2.78
    }
   ],
   "power": [

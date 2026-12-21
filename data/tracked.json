@@ -17,12 +17,6 @@
   "origin": "auto",
   "score_at_add": 4.5
  },
- "chip smuggling": {
-  "added": "2026-12-04",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 7.14
- },
  "copyright office": {
   "added": "2026-12-16",
   "field": "power",
@@ -101,12 +95,6 @@
   "origin": "auto",
   "score_at_add": 10.96
  },
- "nvidia blackwell": {
-  "added": "2026-12-04",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 6.09
- },
  "nvidia cuts": {
   "added": "2026-12-12",
   "field": "semiconductor",
@@ -161,6 +149,12 @@
   "origin": "auto",
   "score_at_add": 6.14
  },
+ "senate passes": {
+  "added": "2026-12-21",
+  "field": "semiconductor",
+  "origin": "auto",
+  "score_at_add": 9.14
+ },
  "space data centers": {
   "added": "2026-12-05",
   "field": "power",
@@ -172,6 +166,12 @@
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 6.0
+ },
+ "surveillance pricing": {
+  "added": "2026-12-21",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.75
  },
  "wall around": {
   "added": "2026-12-12",

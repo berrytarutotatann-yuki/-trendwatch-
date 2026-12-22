@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-21",
  "docs_baseline": 116531,
- "docs_recent": 8632,
+ "docs_recent": 8631,
  "fields": {
   "ai": [
    {
@@ -335,36 +335,6 @@
     "z": 6.0
    },
    {
-    "baseline": 5,
-    "examples": [
-     {
-      "source": "media",
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding"
-     },
-     {
-      "source": "media",
-      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’"
-     },
-     {
-      "source": "hn",
-      "title": "OpenAI Halts Experiment After Agents Stage Virtual Wedding and 'Daughter' Model"
-     }
-    ],
-    "expected": 0.39,
-    "field": "ai",
-    "is_new": false,
-    "rank": 12,
-    "recent": 5,
-    "score": 5.87,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "openai halts",
-    "voices": 5,
-    "z": 3.91
-   },
-   {
     "baseline": 1,
     "examples": [
      {
@@ -383,7 +353,7 @@
     "expected": 0.08,
     "field": "ai",
     "is_new": false,
-    "rank": 13,
+    "rank": 12,
     "recent": 6,
     "score": 5.7,
     "sources": [
@@ -412,7 +382,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 14,
+    "rank": 13,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -442,7 +412,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 15,
+    "rank": 14,
     "recent": 4,
     "score": 5.36,
     "sources": [
@@ -452,6 +422,35 @@
     "term": "raises 200m",
     "voices": 4,
     "z": 3.58
+   },
+   {
+    "baseline": 26,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "I stopped paying for Grammarly and use a free open-source alternative instead"
+     },
+     {
+      "source": "hn",
+      "title": "Wednesday, a self-hosted, open-source alternative to monday.com"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
+     }
+    ],
+    "expected": 2.02,
+    "field": "ai",
+    "is_new": false,
+    "rank": 15,
+    "recent": 11,
+    "score": 5.16,
+    "sources": [
+     "hn"
+    ],
+    "term": "open-source alternative",
+    "voices": 11,
+    "z": 5.16
    }
   ],
   "other": [

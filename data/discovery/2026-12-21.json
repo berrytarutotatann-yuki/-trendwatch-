@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-21",
  "docs_baseline": 116531,
- "docs_recent": 8631,
+ "docs_recent": 8634,
  "fields": {
   "ai": [
    {
@@ -1320,6 +1320,36 @@
     "z": 2.81
    },
    {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap"
+     },
+     {
+      "source": "media",
+      "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar"
+     },
+     {
+      "source": "media",
+      "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up"
+     }
+    ],
+    "expected": 1.09,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 4.06,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip curbs",
+    "voices": 3,
+    "z": 2.71
+   },
+   {
     "baseline": 4,
     "examples": [
      {
@@ -1338,7 +1368,7 @@
     "expected": 0.31,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 9,
+    "rank": 10,
     "recent": 3,
     "score": 3.52,
     "sources": [
@@ -1368,7 +1398,7 @@
     "expected": 0.86,
     "field": "semiconductor",
     "is_new": false,
-    "rank": 10,
+    "rank": 11,
     "recent": 4,
     "score": 3.46,
     "sources": [
@@ -1378,36 +1408,6 @@
     "term": "attorney general",
     "voices": 4,
     "z": 2.31
-   },
-   {
-    "baseline": 14,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar"
-     },
-     {
-      "source": "media",
-      "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up"
-     },
-     {
-      "source": "media",
-      "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs"
-     }
-    ],
-    "expected": 1.09,
-    "field": "semiconductor",
-    "is_new": false,
-    "rank": 11,
-    "recent": 4,
-    "score": 3.02,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "chip curbs",
-    "voices": 3,
-    "z": 2.01
    },
    {
     "baseline": 0,

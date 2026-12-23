@@ -1,0 +1,1507 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-22",
+ "docs_baseline": 116921,
+ "docs_recent": 8533,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "‘Avengers: Doomsday’ Rotten Tomatoes, IMDB Audience Scores Drop"
+     },
+     {
+      "source": "media",
+      "title": "‘Avengers: Doomsday’ Is A Mess And I Liked It More Than ‘Endgame’"
+     },
+     {
+      "source": "media",
+      "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 1,
+    "recent": 14,
+    "score": 16.24,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "avengers doomsday",
+    "voices": 4,
+    "z": 10.83
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "7 Things To Know About OpenAI Skydive"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Making OpenAI's Skydive Work on Linux"
+     },
+     {
+      "source": "hn",
+      "title": "The security nightmare hiding inside OpenAI's Skydive"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 14,
+    "score": 15.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai skydive",
+    "voices": 14,
+    "z": 10.5
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "media",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI is A/B testing GPT-6.3 Astra nerf"
+     }
+    ],
+    "expected": 1.01,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 15,
+    "score": 14.8,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gpt-6.3 astra",
+    "voices": 15,
+    "z": 9.86
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case"
+     },
+     {
+      "source": "media",
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
+     },
+     {
+      "source": "media",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 10,
+    "score": 11.41,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "states sue",
+    "voices": 10,
+    "z": 7.61
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Rattle-agent –Claude Code skill that proves code with Anthropic Rattle"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic's Rattle Language Architecture Systematically Bricks ML Work"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 5,
+    "recent": 11,
+    "score": 11.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "anthropic rattle",
+    "voices": 11,
+    "z": 11.0
+   },
+   {
+    "baseline": 44,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks"
+     },
+     {
+      "source": "media",
+      "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally"
+     },
+     {
+      "source": "media",
+      "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China"
+     }
+    ],
+    "expected": 3.42,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 14,
+    "score": 7.55,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai chip",
+    "voices": 10,
+    "z": 5.03
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
+     },
+     {
+      "source": "media",
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 7,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ftc settlement",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement"
+     },
+     {
+      "source": "media",
+      "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "google agrees",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2, 2] Time (improving Zhang's result)"
+     },
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]"
+     },
+     {
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time"
+     }
+    ],
+    "expected": 0.54,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 9,
+    "score": 6.8,
+    "sources": [
+     "hn"
+    ],
+    "term": "elliptic curve discrete",
+    "voices": 8,
+    "z": 6.8
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Local LLMs for Day-to-Day Work #2: Muse Glimmer 1.5"
+     },
+     {
+      "source": "hn",
+      "title": "Muse Glimmer 1.5's Chat Template Invalidates Your Prompt Cache at Midnight"
+     },
+     {
+      "source": "hn",
+      "title": "Muse Glimmer 1.5 Unsloth"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 7,
+    "score": 6.67,
+    "sources": [
+     "hn"
+    ],
+    "term": "muse glimmer",
+    "voices": 7,
+    "z": 6.67
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "How a new US bill aims to limit chip access for China's AI giants"
+     },
+     {
+      "source": "media",
+      "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix"
+     },
+     {
+      "source": "media",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+     }
+    ],
+    "expected": 0.93,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 7,
+    "score": 6.54,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai giants",
+    "voices": 7,
+    "z": 4.36
+   },
+   {
+    "baseline": 42,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)"
+     },
+     {
+      "source": "hn",
+      "title": "Formal Verification for Financial Spreadsheets"
+     },
+     {
+      "source": "hn",
+      "title": "A shallow dive into formal verification"
+     }
+    ],
+    "expected": 3.27,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 12,
+    "score": 6.34,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "formal verification",
+    "voices": 10,
+    "z": 4.23
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case"
+     },
+     {
+      "source": "hn",
+      "title": "Four states are suing AI giants. New Mexico's Attorney General explains why"
+     },
+     {
+      "source": "hn",
+      "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 13,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "four states",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Gemini Helium coding demo, disco edition"
+     },
+     {
+      "source": "hn",
+      "title": "Gemini Helium"
+     },
+     {
+      "source": "hn",
+      "title": "Gemini Helium"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 14,
+    "recent": 6,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "gemini helium",
+    "voices": 6,
+    "z": 6.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI Halts Experiment After Agents Stage Virtual Wedding and 'Daughter' Model"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 15,
+    "recent": 5,
+    "score": 5.87,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai halts",
+    "voices": 5,
+    "z": 3.91
+   }
+  ],
+  "other": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Lawsuit Accuses Meta of Pirating 82 TiB of Books from Anna's Archive"
+     },
+     {
+      "source": "hn",
+      "title": "Anna's Archive Shut Down"
+     },
+     {
+      "source": "hn",
+      "title": "I believe Anna's Archive did a planned exit"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 22,
+    "score": 19.6,
+    "sources": [
+     "hn"
+    ],
+    "term": "anna archive",
+    "voices": 20,
+    "z": 19.6
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Internet Friends and Human.json"
+     },
+     {
+      "source": "hn",
+      "title": "Xkcd's \"Internet Friends\" animated short film"
+     },
+     {
+      "source": "hn",
+      "title": "Xkcd's Internet Friends, Annotated"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 2,
+    "recent": 9,
+    "score": 9.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "internet friends",
+    "voices": 9,
+    "z": 9.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Winter Solstice 2026 Is Today — Here’s The Exact Moment Winter Begins"
+     },
+     {
+      "source": "media",
+      "title": "Winter Solstice 2026: When Will The Days Start Getting Longer?"
+     },
+     {
+      "source": "hn",
+      "title": "Winter Solstice"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "winter solstice",
+    "voices": 4,
+    "z": 6.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’"
+     },
+     {
+      "source": "media",
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design"
+     },
+     {
+      "source": "hn",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 8.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "addictive design",
+    "voices": 6,
+    "z": 5.44
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’"
+     },
+     {
+      "source": "hn",
+      "title": "TikTok fined €1.9B and told to stop 'addictive features'"
+     },
+     {
+      "source": "hn",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 5,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "tiktok fined",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer"
+     },
+     {
+      "source": "media",
+      "title": "The Legend Of Zelda Movie Trailer Just Made One Switch 2 Game Spike Again, Even Without A New Nintendo Announcement"
+     },
+     {
+      "source": "media",
+      "title": "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars"
+     }
+    ],
+    "expected": 0.39,
+    "field": "other",
+    "is_new": false,
+    "rank": 6,
+    "recent": 6,
+    "score": 7.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "legend of zelda",
+    "voices": 4,
+    "z": 4.76
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer"
+     },
+     {
+      "source": "media",
+      "title": "The Legend Of Zelda Movie Trailer Just Made One Switch 2 Game Spike Again, Even Without A New Nintendo Announcement"
+     },
+     {
+      "source": "media",
+      "title": "The first live-action Zelda movie footage is coming next week"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "zelda movie",
+    "voices": 3,
+    "z": 4.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "The why of Bill C-22"
+     },
+     {
+      "source": "hn",
+      "title": "Windscribe VPN to Leave Canada over Bill C-22 Surveillance Law"
+     },
+     {
+      "source": "hn",
+      "title": "Bill C-22 creates the data target Ottawa's own threat assessment warns about"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 8,
+    "recent": 7,
+    "score": 5.84,
+    "sources": [
+     "hn"
+    ],
+    "term": "bill c-22",
+    "voices": 7,
+    "z": 5.84
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Lands Starship, Completes First-Ever Double Catch"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Starship Flight 16: When To Watch Monday’s Historic Double Catch"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "double catch",
+    "voices": 3,
+    "z": 3.78
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "ChatGPT’s Skydive voice control is now on Windows"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: Apple Voice Control"
+     },
+     {
+      "source": "hn",
+      "title": "Say it and your Mac does it. Free, open-source voice control for macOS"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "voice control",
+    "voices": 4,
+    "z": 3.78
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX Starship Flight 16: When To Watch Monday’s Historic Double Catch"
+     },
+     {
+      "source": "hn",
+      "title": "Starship Flight 16 catch [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Starship Flight 16"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 5,
+    "score": 4.75,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "starship flight",
+    "voices": 5,
+    "z": 3.17
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety"
+     },
+     {
+      "source": "media",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety"
+     },
+     {
+      "source": "hn",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ftc sues roblox",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link"
+     },
+     {
+      "source": "hn",
+      "title": "China cancels 'Dune: Part Three' screenings as costume designer cites Dalai Lama"
+     },
+     {
+      "source": "hn",
+      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "dalai lama",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "New features in Linux Mint 27"
+     },
+     {
+      "source": "hn",
+      "title": "Interview: Clement Lefebvre of Linux Mint by Tony Mobily (2007)"
+     },
+     {
+      "source": "hn",
+      "title": "Linux Mint 27 \"Adrien\" released"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 5,
+    "score": 4.29,
+    "sources": [
+     "hn"
+    ],
+    "term": "linux mint",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says"
+     },
+     {
+      "source": "media",
+      "title": "China’s Cold Winter Tests the Limits of Global Coal Supplies"
+     },
+     {
+      "source": "hn",
+      "title": "Global coal demand rises in 2026"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "global coal",
+    "voices": 3,
+    "z": 2.81
+   }
+  ],
+  "power": [
+   {
+    "baseline": 23,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Singapore’s Senoko to Expand Power Plant as Demand Grows"
+     },
+     {
+      "source": "media",
+      "title": "Britain considers curbs on gas power plant profits in energy market overhaul"
+     },
+     {
+      "source": "media",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer"
+     }
+    ],
+    "expected": 1.79,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 7,
+    "score": 4.68,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power plant",
+    "voices": 4,
+    "z": 3.12
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "US passes bill to ban prediction market bets on death and war"
+     },
+     {
+      "source": "hn",
+      "title": "Senate unanimously passes bill giving Congress power over chip exports"
+     },
+     {
+      "source": "hn",
+      "title": "Congress passes bill banning Chinese vehicles in U.S."
+     }
+    ],
+    "expected": 0.7,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 6,
+    "score": 4.06,
+    "sources": [
+     "hn"
+    ],
+    "term": "passes bill",
+    "voices": 6,
+    "z": 4.06
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban"
+     },
+     {
+      "source": "hn",
+      "title": "NY Gov. vetoes balcony solar and surveillance pricing bills"
+     },
+     {
+      "source": "hn",
+      "title": "Governor Hochul Vetos Bill to Ban Surveillance Pricing in New York"
+     }
+    ],
+    "expected": 0.78,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 4,
+    "score": 3.63,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "surveillance pricing",
+    "voices": 4,
+    "z": 2.42
+   },
+   {
+    "baseline": 23,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Britain pauses power grid connection beyond 2030 to reform the process"
+     },
+     {
+      "source": "media",
+      "title": "Nigeria's power grid collapses for second time in 24 hours, operator data shows"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Grid Wrangler – keep Britain's power grid at 50 Hz (arcade game)"
+     }
+    ],
+    "expected": 1.79,
+    "field": "power",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 2.88,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "power grid",
+    "voices": 4,
+    "z": 1.92
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "We built a 3D model of a data center to illustrate how they use water"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: 3D model viewer that runs in the terminal"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: OmniMetric – open-source check for what changed in a converted 3D model"
+     }
+    ],
+    "expected": 0.86,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 2.31,
+    "sources": [
+     "hn"
+    ],
+    "term": "3d model",
+    "voices": 4,
+    "z": 2.31
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "US Senate Passes AI Chip Controls Aimed at China"
+     },
+     {
+      "source": "media",
+      "title": "US Senate passes new chip export controls"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 1,
+    "recent": 9,
+    "score": 11.84,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "senate passes",
+    "voices": 8,
+    "z": 7.89
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports"
+     },
+     {
+      "source": "media",
+      "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal"
+     },
+     {
+      "source": "media",
+      "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 7,
+    "score": 9.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip exports",
+    "voices": 6,
+    "z": 6.09
+   },
+   {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China Vows Countermeasures to U.S. Chip Curbs"
+     },
+     {
+      "source": "media",
+      "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap"
+     },
+     {
+      "source": "media",
+      "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs"
+     }
+    ],
+    "expected": 1.09,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 9,
+    "score": 8.21,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip curbs",
+    "voices": 4,
+    "z": 5.47
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls"
+     },
+     {
+      "source": "hn",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 8.16,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "congress passes",
+    "voices": 6,
+    "z": 5.44
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "US Senate passes new chip export controls"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 6,
+    "score": 7.45,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip export",
+    "voices": 6,
+    "z": 4.97
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling"
+     },
+     {
+      "source": "hn",
+      "title": "Epstein Files Release Vetoed \"Minutes Before It Was to Become Law\""
+     },
+     {
+      "source": "hn",
+      "title": "Unshredding the Epstein Files"
+     }
+    ],
+    "expected": 0.47,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 6,
+    "score": 6.85,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "epstein files",
+    "voices": 5,
+    "z": 4.57
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist"
+     },
+     {
+      "source": "hn",
+      "title": "Over $200M worth of stolen Nvidia chips found in two trucks in California"
+     },
+     {
+      "source": "hn",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "stolen nvidia chips",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony"
+     },
+     {
+      "source": "media",
+      "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up"
+     },
+     {
+      "source": "hn",
+      "title": "Warren Questioning of Commerce Secretary Howard Lutnick"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "howard lutnick",
+    "voices": 3,
+    "z": 3.39
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling"
+     },
+     {
+      "source": "hn",
+      "title": "Trump vetoes Epstein Transparency Act II minutes before it became law"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Overnight Vetoes Epstein Files Act 2 [video]"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 9,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "vetoes epstein",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 12,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know"
+     },
+     {
+      "source": "hn",
+      "title": "Congress just made it harder to sell Nvidia chips to China. What's in the bill"
+     },
+     {
+      "source": "hn",
+      "title": "State Dept. cable revealed \"industrial-scale diversion\" of Nvidia chips to China"
+     }
+    ],
+    "expected": 0.93,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 5,
+    "score": 4.39,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chips to china",
+    "voices": 5,
+    "z": 2.92
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal"
+     },
+     {
+      "source": "hn",
+      "title": "US House votes to approve Chinese car ban, sends to Trump"
+     },
+     {
+      "source": "hn",
+      "title": "House votes to extend FISA 702 after Democrats strike deal"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "house votes",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Congo Lifts Temporary Export Restrictions for Some Copper Firms"
+     },
+     {
+      "source": "hn",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+     },
+     {
+      "source": "hn",
+      "title": "Congress Passes New Export Restrictions on A.I. Chips"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "export restrictions",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "$200M worth of Nvidia chips recovered from stolen trailers"
+     },
+     {
+      "source": "hn",
+      "title": "Over $200M worth of stolen Nvidia chips found in two trucks in California"
+     },
+     {
+      "source": "hn",
+      "title": "$200M worth of Nvidia chips found in stolen tractor-trailers in California"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 3.78,
+    "sources": [
+     "hn"
+    ],
+    "term": "200m worth",
+    "voices": 4,
+    "z": 3.78
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings"
+     },
+     {
+      "source": "hn",
+      "title": "Four states are suing AI giants. New Mexico's Attorney General explains why"
+     },
+     {
+      "source": "hn",
+      "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies"
+     }
+    ],
+    "expected": 0.86,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 14,
+    "recent": 4,
+    "score": 3.46,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "attorney general",
+    "voices": 4,
+    "z": 2.31
+   },
+   {
+    "baseline": 35,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "US Senate passes new chip export controls"
+     }
+    ],
+    "expected": 2.72,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 15,
+    "recent": 7,
+    "score": 3.33,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "export controls",
+    "voices": 7,
+    "z": 2.22
+   }
+  ]
+ },
+ "recent_days": 7
+}

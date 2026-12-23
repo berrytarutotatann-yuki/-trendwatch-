@@ -1,21 +1,27 @@
 {
- "advent calendar": {
-  "added": "2026-12-04",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 18.0
- },
  "amazon ergo": {
   "added": "2026-12-06",
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 13.0
  },
+ "avengers doomsday": {
+  "added": "2026-12-23",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 16.24
+ },
  "battery maker": {
   "added": "2026-12-10",
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.5
+ },
+ "chip exports": {
+  "added": "2026-12-23",
+  "field": "semiconductor",
+  "origin": "auto",
+  "score_at_add": 9.14
  },
  "copyright office": {
   "added": "2026-12-16",
@@ -119,23 +125,17 @@
   "origin": "auto",
   "score_at_add": 12.0
  },
+ "passes bill": {
+  "added": "2026-12-23",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 4.06
+ },
  "post quantum": {
   "added": "2026-12-09",
   "field": "ai",
   "origin": "auto",
   "score_at_add": 12.4
- },
- "post-quantum cryptography": {
-  "added": "2026-12-04",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 26.12
- },
- "power grid": {
-  "added": "2026-12-04",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 7.23
  },
  "power plant": {
   "added": "2026-12-19",

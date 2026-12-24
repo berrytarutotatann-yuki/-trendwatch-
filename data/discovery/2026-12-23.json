@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-23",
  "docs_baseline": 117293,
- "docs_recent": 8339,
+ "docs_recent": 8342,
  "fields": {
   "ai": [
    {
@@ -752,6 +752,36 @@
     "z": 3.74
    },
    {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Says It Throttled Starlink Internet in Ukraine"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX says Musk can gift shares to children after lock-up waiver"
+     }
+    ],
+    "expected": 0.23,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex says",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
     "baseline": 10,
     "examples": [
      {
@@ -770,7 +800,7 @@
     "expected": 0.78,
     "field": "other",
     "is_new": false,
-    "rank": 11,
+    "rank": 12,
     "recent": 5,
     "score": 4.75,
     "sources": [
@@ -800,7 +830,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 12,
+    "rank": 13,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -830,7 +860,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 13,
+    "rank": 14,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -860,7 +890,7 @@
     "expected": 0.0,
     "field": "other",
     "is_new": true,
-    "rank": 14,
+    "rank": 15,
     "recent": 3,
     "score": 4.5,
     "sources": [
@@ -870,35 +900,6 @@
     "term": "died aged",
     "voices": 3,
     "z": 3.0
-   },
-   {
-    "baseline": 3,
-    "examples": [
-     {
-      "source": "hn",
-      "title": "What's new in Linux Mint 27 \"Adrien\""
-     },
-     {
-      "source": "hn",
-      "title": "Interview: Clement Lefebvre of Linux Mint by Tony Mobily (2007)"
-     },
-     {
-      "source": "hn",
-      "title": "Linux Mint 27 \"Adrien\" released"
-     }
-    ],
-    "expected": 0.23,
-    "field": "other",
-    "is_new": false,
-    "rank": 15,
-    "recent": 5,
-    "score": 4.29,
-    "sources": [
-     "hn"
-    ],
-    "term": "linux mint",
-    "voices": 5,
-    "z": 4.29
    }
   ],
   "power": [

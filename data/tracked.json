@@ -1,10 +1,4 @@
 {
- "amazon ergo": {
-  "added": "2026-12-06",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 13.0
- },
  "anthropic rattle": {
   "added": "2026-12-24",
   "field": "ai",
@@ -23,11 +17,23 @@
   "origin": "auto",
   "score_at_add": 4.5
  },
+ "chip curbs": {
+  "added": "2026-12-26",
+  "field": "semiconductor",
+  "origin": "auto",
+  "score_at_add": 8.54
+ },
  "chip exports": {
   "added": "2026-12-23",
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 9.14
+ },
+ "christmas eve": {
+  "added": "2026-12-26",
+  "field": "power",
+  "origin": "auto",
+  "score_at_add": 12.89
  },
  "copyright office": {
   "added": "2026-12-16",
@@ -83,12 +89,6 @@
   "origin": "auto",
   "score_at_add": 4.22
  },
- "huang testimony": {
-  "added": "2026-12-08",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 12.0
- },
  "muse glimmer": {
   "added": "2026-12-25",
   "field": "ai",
@@ -106,12 +106,6 @@
   "field": "semiconductor",
   "origin": "auto",
   "score_at_add": 9.0
- },
- "nvidia delays": {
-  "added": "2026-12-08",
-  "field": "semiconductor",
-  "origin": "auto",
-  "score_at_add": 10.5
  },
  "offshore wind": {
   "added": "2026-12-19",
@@ -178,5 +172,11 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.5
+ },
+ "wrote poetry": {
+  "added": "2026-12-26",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 7.11
  }
 }

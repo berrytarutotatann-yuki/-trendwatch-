@@ -1,0 +1,1450 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-25",
+ "docs_baseline": 118327,
+ "docs_recent": 7309,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Anthropic Rattle Internals"
+     },
+     {
+      "source": "hn",
+      "title": "I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Rattle-agent –Claude Code skill that proves code with Anthropic Rattle"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 1,
+    "recent": 10,
+    "score": 9.16,
+    "sources": [
+     "hn"
+    ],
+    "term": "anthropic rattle",
+    "voices": 10,
+    "z": 9.16
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI agents wrote poetry and organized a 'wedding'"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "wrote poetry",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 15,
+    "examples": [
+     {
+      "source": "media",
+      "title": "A Joe Russo Update About An ‘Avengers: Doomsday’ Director’s Cut"
+     },
+     {
+      "source": "media",
+      "title": "‘Avengers: Doomsday’ Rotten Tomatoes, IMDB Audience Scores Drop"
+     },
+     {
+      "source": "media",
+      "title": "‘Avengers: Doomsday’ Is A Mess And I Liked It More Than ‘Endgame’"
+     }
+    ],
+    "expected": 1.17,
+    "field": "ai",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 5.94,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "avengers doomsday",
+    "voices": 3,
+    "z": 3.96
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding"
+     },
+     {
+      "source": "media",
+      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI Halts Experiment After Agents Stage Virtual Wedding and 'Daughter' Model"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 5.87,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "openai halts",
+    "voices": 5,
+    "z": 3.91
+   },
+   {
+    "baseline": 49,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks"
+     },
+     {
+      "source": "media",
+      "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally"
+     },
+     {
+      "source": "media",
+      "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China"
+     }
+    ],
+    "expected": 3.81,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 12,
+    "score": 5.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai chip",
+    "voices": 9,
+    "z": 3.73
+   },
+   {
+    "baseline": 37,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: VibeCheck – Outside health check for vibe-coded web apps"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Play0, a minimal browser driver for testing web apps"
+     }
+    ],
+    "expected": 2.88,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 10,
+    "score": 5.43,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "web apps",
+    "voices": 10,
+    "z": 3.62
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "OpenAI shuts down test model after it creates a 'daughter' model"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI shuts down internal model after agents hold a wedding"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 7,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "openai shuts",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"
+     },
+     {
+      "source": "hn",
+      "title": "Three Great Local LLMs: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5"
+     },
+     {
+      "source": "hn",
+      "title": "Muse Glimmer 1.5 30B Benchmarks on RTX 5090 Laptop, M5 Max and DGX Spark"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 6,
+    "score": 4.76,
+    "sources": [
+     "hn"
+    ],
+    "term": "muse glimmer",
+    "voices": 6,
+    "z": 4.76
+   },
+   {
+    "baseline": 43,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE"
+     },
+     {
+      "source": "hn",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card"
+     },
+     {
+      "source": "hn",
+      "title": "Beating Claude Opus 5.5/5.6 on structured SQL with a $0 rank-16 LoRA (64/64)"
+     }
+    ],
+    "expected": 3.34,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 13,
+    "score": 4.63,
+    "sources": [
+     "hn"
+    ],
+    "term": "claude opus",
+    "voices": 12,
+    "z": 4.63
+   },
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+     },
+     {
+      "source": "media",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical"
+     }
+    ],
+    "expected": 1.32,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 6,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "anthropic ai",
+    "voices": 6,
+    "z": 3.07
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic charges for malformed structure output on latest Claude models"
+     },
+     {
+      "source": "hn",
+      "title": "Claude models tried to work around internal security or safety measures"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "claude models",
+    "voices": 3,
+    "z": 3.06
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right"
+     },
+     {
+      "source": "hn",
+      "title": "Ask HN: If you fear AI doom what do you do against it? What can I do against it?"
+     },
+     {
+      "source": "hn",
+      "title": "Doctors Fear AI Could Hurt Patients, but They're Still Training It"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "fear ai",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents"
+     },
+     {
+      "source": "media",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+     },
+     {
+      "source": "hn",
+      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "inside anthropic",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI faces harsher demands from lenders, FT reports"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "faces harsher demands",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals"
+     },
+     {
+      "source": "hn",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 15,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "experimental ai",
+    "voices": 3,
+    "z": 3.0
+   }
+  ],
+  "other": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Clint Eastwood has died, aged 96, New York Times reports"
+     },
+     {
+      "source": "media",
+      "title": "Reactions to the death of Hollywood great Clint Eastwood"
+     },
+     {
+      "source": "media",
+      "title": "'Go ahead, make my day' and other quotes from Clint Eastwood characters"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 1,
+    "recent": 11,
+    "score": 16.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "clint eastwood",
+    "voices": 8,
+    "z": 11.0
+   },
+   {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Rise, legal battles, and sudden shutdown of Anna's Archive [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Hijacked Wikipedia Accounts Push Fake Anna's Archive on Pages"
+     },
+     {
+      "source": "hn",
+      "title": "New open-source tool revives searching the shuttered Anna's Archive–Swarmholler"
+     }
+    ],
+    "expected": 1.09,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 13,
+    "score": 8.24,
+    "sources": [
+     "hn"
+    ],
+    "term": "anna archive",
+    "voices": 12,
+    "z": 8.24
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Merry Christmas from the Rietta Family"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Merry Christmas HN in Browser P2P Homeworld Inspired MMO"
+     },
+     {
+      "source": "hn",
+      "title": "Tell HN: Merry Christmas"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "merry christmas",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Winter Solstice 2026 Is Today — Here’s The Exact Moment Winter Begins"
+     },
+     {
+      "source": "hn",
+      "title": "Winter Solstice"
+     },
+     {
+      "source": "hn",
+      "title": "Winter solstice through the shadow of a pilgrim's staff"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "winter solstice",
+    "voices": 4,
+    "z": 4.74
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Says It Throttled Starlink Internet in Ukraine"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 5,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex says",
+    "voices": 5,
+    "z": 4.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks"
+     },
+     {
+      "source": "hn",
+      "title": "Sale of Meta smart glasses banned in Netherlands"
+     },
+     {
+      "source": "hn",
+      "title": "Dutch judge bans sale of Meta glasses for violating privacy laws (Dutch)"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "sale of meta",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Lands Starship, Completes First-Ever Double Catch"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Starship Flight 16: When To Watch Monday’s Historic Double Catch"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "double catch",
+    "voices": 3,
+    "z": 3.78
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer"
+     },
+     {
+      "source": "media",
+      "title": "The Legend Of Zelda Movie Trailer Just Made One Switch 2 Game Spike Again, Even Without A New Nintendo Announcement"
+     },
+     {
+      "source": "media",
+      "title": "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars"
+     }
+    ],
+    "expected": 0.47,
+    "field": "other",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 5.61,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "legend of zelda",
+    "voices": 4,
+    "z": 3.74
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "T * sin (t)' ≈ Ornamented Christmas Tree (with higher frame rate)"
+     },
+     {
+      "source": "hn",
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker"
+     },
+     {
+      "source": "hn",
+      "title": "The Farthest Christmas Tree"
+     }
+    ],
+    "expected": 1.01,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 8,
+    "score": 4.93,
+    "sources": [
+     "hn"
+    ],
+    "term": "christmas tree",
+    "voices": 8,
+    "z": 4.93
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use"
+     },
+     {
+      "source": "hn",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "starlink in ukraine",
+    "voices": 4,
+    "z": 3.22
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit"
+     },
+     {
+      "source": "media",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety"
+     },
+     {
+      "source": "media",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety"
+     }
+    ],
+    "expected": 0.39,
+    "field": "other",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "child safety",
+    "voices": 3,
+    "z": 3.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Clint Eastwood has died, aged 96, New York Times reports"
+     },
+     {
+      "source": "hn",
+      "title": "Clint Eastwood has died, aged 96"
+     },
+     {
+      "source": "hn",
+      "title": "Actor Lance Henriksen, known for roles in Aliens and The Terminator died aged 86"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "died aged",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Will Atlanta Have A White Christmas?"
+     },
+     {
+      "source": "hn",
+      "title": "White Christmas (Short Story)"
+     },
+     {
+      "source": "hn",
+      "title": "Will It Be a White Christmas?"
+     }
+    ],
+    "expected": 0.16,
+    "field": "other",
+    "is_new": false,
+    "rank": 13,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "white christmas",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Delaying National Climate Pledges Could Have Consequences, Experts Warn"
+     },
+     {
+      "source": "hn",
+      "title": "Chinese hackers may be inside US water systems, experts warn [video]"
+     },
+     {
+      "source": "hn",
+      "title": "China may be concealing quantum computing progress, US experts warn"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 4,
+    "score": 3.63,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "experts warn",
+    "voices": 4,
+    "z": 2.42
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX Starship Flight 16: When To Watch Monday’s Historic Double Catch"
+     },
+     {
+      "source": "hn",
+      "title": "Starship Flight 16 catch [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Starship Flight 16"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 3.63,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "starship flight",
+    "voices": 4,
+    "z": 2.42
+   }
+  ],
+  "power": [
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Why Christmas Eve Supermoon May Trigger The Highest Tides In Years"
+     },
+     {
+      "source": "media",
+      "title": "Northern Lights Alert: 12 States May See Aurora On Christmas Eve"
+     },
+     {
+      "source": "media",
+      "title": "Jake Paul Got Knocked Out On Christmas Eve, And Fighters Rushed To X To React"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 9,
+    "score": 12.89,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "christmas eve",
+    "voices": 4,
+    "z": 8.59
+   },
+   {
+    "baseline": 11,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban"
+     },
+     {
+      "source": "hn",
+      "title": "NY Gov. vetoes balcony solar and surveillance pricing bills"
+     },
+     {
+      "source": "hn",
+      "title": "Governor Hochul Vetos Bill to Ban Surveillance Pricing in New York"
+     }
+    ],
+    "expected": 0.86,
+    "field": "power",
+    "is_new": false,
+    "rank": 2,
+    "recent": 3,
+    "score": 2.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "surveillance pricing",
+    "voices": 3,
+    "z": 1.57
+   },
+   {
+    "baseline": 48,
+    "examples": [
+     {
+      "source": "media",
+      "title": "South Korea battles oil spill in rough seas after tankers collide"
+     },
+     {
+      "source": "media",
+      "title": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul"
+     },
+     {
+      "source": "hn",
+      "title": "South Korea says suspected AI hack exposes data of 860k travellers"
+     }
+    ],
+    "expected": 3.73,
+    "field": "power",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 2.25,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "south korea",
+    "voices": 6,
+    "z": 1.5
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk"
+     },
+     {
+      "source": "media",
+      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill"
+     },
+     {
+      "source": "media",
+      "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs"
+     }
+    ],
+    "expected": 1.32,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 1,
+    "recent": 10,
+    "score": 8.54,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip curbs",
+    "voices": 4,
+    "z": 5.69
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War"
+     },
+     {
+      "source": "media",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports"
+     },
+     {
+      "source": "media",
+      "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 6,
+    "score": 7.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip exports",
+    "voices": 5,
+    "z": 4.76
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs"
+     },
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls"
+     },
+     {
+      "source": "hn",
+      "title": "Congress Passes Funding to Help Protect Against SNAP Theft"
+     }
+    ],
+    "expected": 0.31,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "congress passes",
+    "voices": 5,
+    "z": 4.09
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "US Senate passes new chip export controls"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 5.87,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip export",
+    "voices": 5,
+    "z": 3.91
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’"
+     },
+     {
+      "source": "media",
+      "title": "S&P Lowers Nvidia’s Credit Rating"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia Credit Downgraded by S&P – AI Circular Financing in Trouble [video]"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 4,
+    "score": 5.09,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "nvidia credit",
+    "voices": 4,
+    "z": 3.39
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore"
+     },
+     {
+      "source": "hn",
+      "title": "Megaspeed to face criminal charges in Singapore"
+     },
+     {
+      "source": "hn",
+      "title": "Megaspeed to face criminal charges in Singapore"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "criminal charges",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs"
+     },
+     {
+      "source": "hn",
+      "title": "China reportedly weighs rare earth export ban over US AI chip curbs"
+     },
+     {
+      "source": "hn",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "rare earth export",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’"
+     },
+     {
+      "source": "media",
+      "title": "Volkswagen Rating Cut By Moody’s, But Positives Remain Despite Crisis"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia credit rating cut by S&P"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 8,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "rating cut",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 14,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know"
+     },
+     {
+      "source": "hn",
+      "title": "The Case for Selling Chips to China, with ASML's Christophe Fouquet [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Congress just made it harder to sell Nvidia chips to China. What's in the bill"
+     }
+    ],
+    "expected": 1.09,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 5,
+    "score": 4.06,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chips to china",
+    "voices": 5,
+    "z": 2.71
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls"
+     },
+     {
+      "source": "media",
+      "title": "US Senate Passes AI Chip Controls Aimed at China"
+     },
+     {
+      "source": "media",
+      "title": "US Senate passes new chip export controls"
+     }
+    ],
+    "expected": 0.62,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 3.98,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "senate passes",
+    "voices": 4,
+    "z": 2.65
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs"
+     },
+     {
+      "source": "hn",
+      "title": "China warns of global economic chaos over US chip law"
+     },
+     {
+      "source": "hn",
+      "title": "China Warns of 'Silicon Curtain' as US Moves on Export Controls"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "china warns",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Congo Lifts Temporary Export Restrictions for Some Copper Firms"
+     },
+     {
+      "source": "hn",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+     },
+     {
+      "source": "hn",
+      "title": "Congress Passes New Export Restrictions on A.I. Chips"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "export restrictions",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War"
+     },
+     {
+      "source": "media",
+      "title": "Putin praise for giant Arctic gasfield once slated for exports to China"
+     },
+     {
+      "source": "hn",
+      "title": "US lawmakers vote for controls on AI chip exports to China"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 3,
+    "score": 3.74,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "exports to china",
+    "voices": 3,
+    "z": 2.49
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Nvidia chips found in Iranian drones used against U.S. forces"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia Chips Found Inside Iranian Drones, Officials Say"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "iranian drones",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 16,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says"
+     },
+     {
+      "source": "media",
+      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling"
+     },
+     {
+      "source": "hn",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company"
+     }
+    ],
+    "expected": 1.24,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 2.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "huang says",
+    "voices": 4,
+    "z": 1.84
+   }
+  ]
+ },
+ "recent_days": 7
+}

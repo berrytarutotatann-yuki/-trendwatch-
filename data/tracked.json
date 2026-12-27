@@ -47,12 +47,6 @@
   "origin": "auto",
   "score_at_add": 4.56
  },
- "data center": {
-  "added": "2026-12-09",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 4.56
- },
  "digital euro": {
   "added": "2026-12-12",
   "field": "semiconductor",
@@ -172,6 +166,12 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.5
+ },
+ "written in blood": {
+  "added": "2026-12-27",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 7.0
  },
  "wrote poetry": {
   "added": "2026-12-26",

@@ -83,6 +83,12 @@
   "origin": "auto",
   "score_at_add": 4.22
  },
+ "medical advice": {
+  "added": "2026-12-28",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 6.76
+ },
  "muse glimmer": {
   "added": "2026-12-25",
   "field": "ai",
@@ -118,12 +124,6 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.06
- },
- "post quantum": {
-  "added": "2026-12-09",
-  "field": "ai",
-  "origin": "auto",
-  "score_at_add": 12.4
  },
  "power plant": {
   "added": "2026-12-19",

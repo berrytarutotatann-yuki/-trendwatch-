@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-27",
  "docs_baseline": 117751,
- "docs_recent": 7141,
+ "docs_recent": 7143,
  "fields": {
   "ai": [
    {
@@ -37,6 +37,36 @@
     "z": 4.74
    },
    {
+    "baseline": 49,
+    "examples": [
+     {
+      "source": "media",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap"
+     },
+     {
+      "source": "media",
+      "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks"
+     },
+     {
+      "source": "media",
+      "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally"
+     }
+    ],
+    "expected": 3.81,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 14,
+    "score": 6.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ai chip",
+    "voices": 10,
+    "z": 4.65
+   },
+   {
     "baseline": 2,
     "examples": [
      {
@@ -55,7 +85,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 2,
+    "rank": 3,
     "recent": 5,
     "score": 6.76,
     "sources": [
@@ -65,36 +95,6 @@
     "term": "medical advice",
     "voices": 5,
     "z": 4.51
-   },
-   {
-    "baseline": 49,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks"
-     },
-     {
-      "source": "media",
-      "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally"
-     },
-     {
-      "source": "media",
-      "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China"
-     }
-    ],
-    "expected": 3.81,
-    "field": "ai",
-    "is_new": false,
-    "rank": 3,
-    "recent": 13,
-    "score": 6.28,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "ai chip",
-    "voices": 10,
-    "z": 4.19
    },
    {
     "baseline": 0,
@@ -997,30 +997,30 @@
     "examples": [
      {
       "source": "media",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap"
+     },
+     {
+      "source": "media",
       "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk"
      },
      {
       "source": "media",
       "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill"
-     },
-     {
-      "source": "media",
-      "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs"
      }
     ],
     "expected": 1.4,
     "field": "semiconductor",
     "is_new": false,
     "rank": 2,
-    "recent": 9,
-    "score": 7.36,
+    "recent": 10,
+    "score": 8.33,
     "sources": [
      "hn",
      "media"
     ],
     "term": "chip curbs",
     "voices": 3,
-    "z": 4.91
+    "z": 5.55
    },
    {
     "baseline": 6,

@@ -11,12 +11,6 @@
   "origin": "auto",
   "score_at_add": 16.24
  },
- "battery maker": {
-  "added": "2026-12-10",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 4.5
- },
  "chip curbs": {
   "added": "2026-12-26",
   "field": "semiconductor",
@@ -40,6 +34,12 @@
   "field": "power",
   "origin": "auto",
   "score_at_add": 4.74
+ },
+ "cuba strike": {
+  "added": "2026-12-29",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 9.0
  },
  "cyber incident": {
   "added": "2026-12-13",
@@ -77,11 +77,11 @@
   "origin": "auto",
   "score_at_add": 12.0
  },
- "higher order": {
-  "added": "2026-12-11",
-  "field": "power",
+ "harry potter": {
+  "added": "2026-12-29",
+  "field": "ai",
   "origin": "auto",
-  "score_at_add": 4.22
+  "score_at_add": 7.51
  },
  "medical advice": {
   "added": "2026-12-28",

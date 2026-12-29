@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-28",
  "docs_baseline": 117552,
- "docs_recent": 6984,
+ "docs_recent": 6983,
  "fields": {
   "ai": [
    {
@@ -37,36 +37,6 @@
     "z": 6.0
    },
    {
-    "baseline": 8,
-    "examples": [
-     {
-      "source": "media",
-      "title": "'Harry Potter' TV series brings record audience to HBO"
-     },
-     {
-      "source": "media",
-      "title": "‘Harry Potter’ Rotten Tomatoes Audience Scores Tie ‘Sorcerer’s Stone’"
-     },
-     {
-      "source": "media",
-      "title": "I Watched HBO’s ‘Harry Potter’ Premiere Twice And Fell In Love"
-     }
-    ],
-    "expected": 0.62,
-    "field": "ai",
-    "is_new": false,
-    "rank": 2,
-    "recent": 7,
-    "score": 7.51,
-    "sources": [
-     "hn",
-     "media"
-    ],
-    "term": "harry potter",
-    "voices": 4,
-    "z": 5.01
-   },
-   {
     "baseline": 2,
     "examples": [
      {
@@ -85,7 +55,7 @@
     "expected": 0.16,
     "field": "ai",
     "is_new": false,
-    "rank": 3,
+    "rank": 2,
     "recent": 5,
     "score": 6.76,
     "sources": [
@@ -115,7 +85,7 @@
     "expected": 3.97,
     "field": "ai",
     "is_new": false,
-    "rank": 4,
+    "rank": 3,
     "recent": 14,
     "score": 6.75,
     "sources": [
@@ -125,6 +95,36 @@
     "term": "ai chip",
     "voices": 11,
     "z": 4.5
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "‘Harry Potter’ Rotten Tomatoes Audience Scores Tie ‘Sorcerer’s Stone’"
+     },
+     {
+      "source": "media",
+      "title": "I Watched HBO’s ‘Harry Potter’ Premiere Twice And Fell In Love"
+     },
+     {
+      "source": "media",
+      "title": "HBO’s ‘Harry Potter’ Debuts With A Surprising Rotten Tomatoes Score As The First Reviews Pour In"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 6,
+    "score": 6.33,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "harry potter",
+    "voices": 3,
+    "z": 4.22
    },
    {
     "baseline": 40,

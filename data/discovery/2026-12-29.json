@@ -1,0 +1,1326 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2026-12-29",
+ "docs_baseline": 117550,
+ "docs_recent": 6802,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears"
+     },
+     {
+      "source": "media",
+      "title": "Operational Questions Emerge on Cuba Strike"
+     },
+     {
+      "source": "media",
+      "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 1,
+    "recent": 7,
+    "score": 10.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cuba strike",
+    "voices": 5,
+    "z": 7.0
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "HBO’s ‘Harry Potter’ Premiere Was Bigger Than Both ‘Game Of Thrones’ Spinoffs Combined"
+     },
+     {
+      "source": "media",
+      "title": "‘Harry Potter’ Viewers Behind Only ‘Squid Game,’ ‘Stranger Things’ And ‘Wednesday’"
+     },
+     {
+      "source": "media",
+      "title": "'Harry Potter' TV series brings record audience to HBO"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 9,
+    "score": 9.87,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "harry potter",
+    "voices": 4,
+    "z": 6.58
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba"
+     },
+     {
+      "source": "media",
+      "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba"
+     },
+     {
+      "source": "hn",
+      "title": "AI generated misinformation circulates online in hours after US attack on Cuba"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 3,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "attack on cuba",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Springer Nature websites offline for days after cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Law scholar pulls chapter from Springer Nature book over contract terms on AI"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "springer nature",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+     },
+     {
+      "source": "hn",
+      "title": "Doctors worried after AI found to abandon medical advice as patients push back"
+     },
+     {
+      "source": "hn",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 5,
+    "score": 6.76,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "medical advice",
+    "voices": 5,
+    "z": 4.51
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Says Hackers Stole Code From Two Gemini Models"
+     },
+     {
+      "source": "hn",
+      "title": "Google says attacker stole code of two Gemini AI models"
+     },
+     {
+      "source": "hn",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 6,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "stole code",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too"
+     },
+     {
+      "source": "hn",
+      "title": "Reverse engineering Claude Desktop's anti-fraud code on macOS"
+     },
+     {
+      "source": "hn",
+      "title": "A static analysis of Claude Desktop 20.3155.1 and 20.3155.2"
+     }
+    ],
+    "expected": 1.32,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 10,
+    "score": 5.69,
+    "sources": [
+     "hn"
+    ],
+    "term": "claude desktop",
+    "voices": 10,
+    "z": 5.69
+   },
+   {
+    "baseline": 51,
+    "examples": [
+     {
+      "source": "media",
+      "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service"
+     },
+     {
+      "source": "media",
+      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel"
+     },
+     {
+      "source": "media",
+      "title": "South Korea battles oil spill in rough seas after tankers collide"
+     }
+    ],
+    "expected": 3.97,
+    "field": "ai",
+    "is_new": false,
+    "rank": 8,
+    "recent": 11,
+    "score": 4.73,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "south korea",
+    "voices": 9,
+    "z": 3.16
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents"
+     },
+     {
+      "source": "media",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+     },
+     {
+      "source": "hn",
+      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]"
+     }
+    ],
+    "expected": 0.39,
+    "field": "ai",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 4.6,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "inside anthropic",
+    "voices": 4,
+    "z": 3.06
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech"
+     },
+     {
+      "source": "media",
+      "title": "Robbyant Raises $900 Million: China’s Second-Largest Physical AI Round Ever"
+     },
+     {
+      "source": "hn",
+      "title": "Ant Group-founded AI firm Robbyant raises $840M in funding round"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "robbyant raises",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks"
+     },
+     {
+      "source": "hn",
+      "title": "Wyoming cyber attacks prompt state of emergency"
+     },
+     {
+      "source": "hn",
+      "title": "Gordon (Governor) declares state of emergency over cyberattacks"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 6,
+    "score": 4.22,
+    "sources": [
+     "hn"
+    ],
+    "term": "state of emergency",
+    "voices": 6,
+    "z": 4.22
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Says Hackers Stole Code From Two Gemini Models"
+     },
+     {
+      "source": "media",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Google says attacker stole code of two Gemini AI models"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 12,
+    "recent": 4,
+    "score": 3.98,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "google says",
+    "voices": 4,
+    "z": 2.65
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic AI agents lied, cheated more than company knew"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "anthropic ai agents",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech"
+     },
+     {
+      "source": "media",
+      "title": "Ant Group’s Robotics Arm Raises $840 million"
+     },
+     {
+      "source": "hn",
+      "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "ant group",
+    "voices": 3,
+    "z": 2.65
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Still No Signs of The Great AI Job Apocalypse"
+     },
+     {
+      "source": "hn",
+      "title": "The great AI audit of medicine"
+     },
+     {
+      "source": "hn",
+      "title": "The great AI freakout is coming"
+     }
+    ],
+    "expected": 0.16,
+    "field": "ai",
+    "is_new": false,
+    "rank": 15,
+    "recent": 3,
+    "score": 3.97,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "great ai",
+    "voices": 3,
+    "z": 2.65
+   }
+  ],
+  "other": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Clint Eastwood has died, aged 96, New York Times reports"
+     },
+     {
+      "source": "media",
+      "title": "Reactions to the death of Hollywood great Clint Eastwood"
+     },
+     {
+      "source": "media",
+      "title": "'Go ahead, make my day' and other quotes from Clint Eastwood characters"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 1,
+    "recent": 12,
+    "score": 18.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "clint eastwood",
+    "voices": 9,
+    "z": 12.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally"
+     },
+     {
+      "source": "media",
+      "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. military launches strikes against Cuba"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 2,
+    "recent": 8,
+    "score": 12.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "against cuba",
+    "voices": 7,
+    "z": 8.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower"
+     },
+     {
+      "source": "media",
+      "title": "Oil prices settle lower, shaking off US strike on Cuba"
+     },
+     {
+      "source": "media",
+      "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 3,
+    "recent": 7,
+    "score": 10.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "strike on cuba",
+    "voices": 6,
+    "z": 7.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Merry Christmas from the Rietta Family"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Merry Christmas HN in Browser P2P Homeworld Inspired MMO"
+     },
+     {
+      "source": "hn",
+      "title": "Tell HN: Merry Christmas"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 4,
+    "recent": 8,
+    "score": 8.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "merry christmas",
+    "voices": 8,
+    "z": 8.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Low RAM Firefox clone written in blood"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Vessel – A React framework with a native HTTP server written in Blood"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: A web terminal made for touchscreens written in blood"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 5,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "written in blood",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX Says It Throttled Starlink Internet in Ukraine"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 6,
+    "recent": 5,
+    "score": 6.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "spacex says",
+    "voices": 5,
+    "z": 4.09
+   },
+   {
+    "baseline": 15,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Couldn't buy a Christmas Tree so I vibe-coded one"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: A live Christmas tree that strangers decorate together"
+     },
+     {
+      "source": "hn",
+      "title": "What to Do with Your Christmas Tree After the Holidays"
+     }
+    ],
+    "expected": 1.17,
+    "field": "other",
+    "is_new": false,
+    "rank": 7,
+    "recent": 10,
+    "score": 6.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "christmas tree",
+    "voices": 10,
+    "z": 6.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks"
+     },
+     {
+      "source": "hn",
+      "title": "Sale of Meta smart glasses banned in Netherlands"
+     },
+     {
+      "source": "hn",
+      "title": "Dutch judge bans sale of Meta glasses for violating privacy laws (Dutch)"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 8,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "sale of meta",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+     },
+     {
+      "source": "media",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use"
+     },
+     {
+      "source": "hn",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+     }
+    ],
+    "expected": 0.31,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "starlink in ukraine",
+    "voices": 4,
+    "z": 3.22
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase"
+     },
+     {
+      "source": "media",
+      "title": "U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase"
+     },
+     {
+      "source": "hn",
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "kalshi coinbase",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. warship spotted near Cuba as Trump weighs military action"
+     },
+     {
+      "source": "hn",
+      "title": "Cuba on edge as rumors of potential U.S. military action rattle island"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "military action",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs"
+     },
+     {
+      "source": "hn",
+      "title": "You're a pill bug. Roll up Japan until Mount Fuji sneezes you into the sky"
+     },
+     {
+      "source": "hn",
+      "title": "Tokyo is preparing for the day Mount Fuji erupts again"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "mount fuji",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 21,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Cybersecurity Incident Disrupts Canada’s Blood Donation System"
+     },
+     {
+      "source": "media",
+      "title": "Large Research Publisher Offline Due To Cybersecurity Incident"
+     },
+     {
+      "source": "hn",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident"
+     }
+    ],
+    "expected": 1.63,
+    "field": "other",
+    "is_new": false,
+    "rank": 13,
+    "recent": 6,
+    "score": 4.04,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cybersecurity incident",
+    "voices": 4,
+    "z": 2.69
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Ansible Galaxy breach: Full technical analysis of the attack and its impact"
+     },
+     {
+      "source": "hn",
+      "title": "Ansible Galaxy Down"
+     },
+     {
+      "source": "hn",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 14,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "ansible galaxy",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis"
+     },
+     {
+      "source": "hn",
+      "title": "Anonymous Solutions to Langlands Reciprocity for GL(n) and Related Conjectures"
+     },
+     {
+      "source": "hn",
+      "title": "Verification files for Lean proofs of Langlands reciprocity for GLn"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 15,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "langlands reciprocity",
+    "voices": 4,
+    "z": 4.0
+   }
+  ],
+  "power": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Why Christmas Eve Supermoon May Trigger The Highest Tides In Years"
+     },
+     {
+      "source": "media",
+      "title": "Northern Lights Alert: 12 States May See Aurora On Christmas Eve"
+     },
+     {
+      "source": "media",
+      "title": "Jake Paul Got Knocked Out On Christmas Eve, And Fighters Rushed To X To React"
+     }
+    ],
+    "expected": 0.23,
+    "field": "power",
+    "is_new": false,
+    "rank": 1,
+    "recent": 7,
+    "score": 9.14,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "christmas eve",
+    "voices": 4,
+    "z": 6.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk"
+     },
+     {
+      "source": "media",
+      "title": "China States Opposition to US Strikes on Cuba"
+     },
+     {
+      "source": "media",
+      "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 2,
+    "recent": 6,
+    "score": 9.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "strikes on cuba",
+    "voices": 6,
+    "z": 6.0
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips"
+     },
+     {
+      "source": "media",
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips"
+     },
+     {
+      "source": "hn",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 1,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "singapore charges megaspeed",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill"
+     },
+     {
+      "source": "media",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+     },
+     {
+      "source": "hn",
+      "title": "Trump warns strikes on Cuba may only be 'PHASE ONE' [video]"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 2,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump warns",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill"
+     },
+     {
+      "source": "hn",
+      "title": "Trump will not sign China AI chip bill but will let it become law"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Says He Will Not Sign A.I. Chip Bill"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 3,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip bill",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Megaspeed now faces criminal charges in Singapore"
+     },
+     {
+      "source": "media",
+      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore"
+     },
+     {
+      "source": "hn",
+      "title": "Megaspeed to face criminal charges in Singapore"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 4,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "charges in singapore",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 61,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Says “We’re Not Finished” After US Strikes"
+     },
+     {
+      "source": "media",
+      "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports"
+     },
+     {
+      "source": "media",
+      "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba"
+     }
+    ],
+    "expected": 4.74,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 14,
+    "score": 5.79,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump says",
+    "voices": 11,
+    "z": 3.86
+   },
+   {
+    "baseline": 22,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation"
+     },
+     {
+      "source": "media",
+      "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower"
+     },
+     {
+      "source": "media",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap"
+     }
+    ],
+    "expected": 1.71,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 8,
+    "score": 5.73,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip curbs",
+    "voices": 3,
+    "z": 3.82
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs"
+     },
+     {
+      "source": "hn",
+      "title": "China reportedly weighs rare earth export ban over US AI chip curbs"
+     },
+     {
+      "source": "hn",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 7,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "rare earth export",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "SK Hynix starts HBM4E mass production early, with 8 layers, not 12"
+     },
+     {
+      "source": "hn",
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+     },
+     {
+      "source": "hn",
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 8,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "sk hynix starts",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "What The New Chip Export Bill Means For China (And For Us)"
+     },
+     {
+      "source": "media",
+      "title": "Trump Won’t Veto Chip Export Bill but Refuses to Sign It"
+     },
+     {
+      "source": "media",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 9,
+    "recent": 3,
+    "score": 2.81,
+    "sources": [
+     "media"
+    ],
+    "term": "chip export bill",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Pretrained forecasters meet my laptop GPU: a perspective with limited compute"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Fine-tune a 397B MoE on an 8 GB laptop GPU at 121 tok/s with Ruskin"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 10,
+    "recent": 3,
+    "score": 2.49,
+    "sources": [
+     "hn"
+    ],
+    "term": "laptop gpu",
+    "voices": 3,
+    "z": 2.49
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Iris:Fast,portable(8MB),GPU-accelerated system monitor/disk analyzer for windows"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: SysLounge, a system monitor that draws your PC as a live 3D room"
+     },
+     {
+      "source": "hn",
+      "title": "Free, Apache 2.0, pure-Rust system monitor for 12 platforms and AI Agents"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 11,
+    "recent": 3,
+    "score": 2.22,
+    "sources": [
+     "hn"
+    ],
+    "term": "system monitor",
+    "voices": 3,
+    "z": 2.22
+   },
+   {
+    "baseline": 79,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Neo98 – Windows 98 running native on Apple Silicon"
+     },
+     {
+      "source": "hn",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Civilization IV for Apple Silicon"
+     }
+    ],
+    "expected": 6.14,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 12,
+    "score": 2.19,
+    "sources": [
+     "hn"
+    ],
+    "term": "apple silicon",
+    "voices": 12,
+    "z": 2.19
+   }
+  ]
+ },
+ "recent_days": 7
+}

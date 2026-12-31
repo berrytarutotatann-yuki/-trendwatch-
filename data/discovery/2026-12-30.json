@@ -3,7 +3,7 @@
  "baseline_days_wanted": 90,
  "date": "2026-12-30",
  "docs_baseline": 117278,
- "docs_recent": 7115,
+ "docs_recent": 7119,
  "fields": {
   "ai": [
    {
@@ -1080,36 +1080,6 @@
     "z": 7.0
    },
    {
-    "baseline": 4,
-    "examples": [
-     {
-      "source": "media",
-      "title": "Fed Minutes Show All Officials Supported December Rate Hike"
-     },
-     {
-      "source": "media",
-      "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap"
-     },
-     {
-      "source": "media",
-      "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap"
-     }
-    ],
-    "expected": 0.31,
-    "field": "power",
-    "is_new": false,
-    "rank": 7,
-    "recent": 8,
-    "score": 10.07,
-    "sources": [
-     "media",
-     "news"
-    ],
-    "term": "fed minutes",
-    "voices": 3,
-    "z": 6.71
-   },
-   {
     "baseline": 0,
     "examples": [
      {
@@ -1128,7 +1098,7 @@
     "expected": 0.0,
     "field": "power",
     "is_new": true,
-    "rank": 8,
+    "rank": 7,
     "recent": 9,
     "score": 9.0,
     "sources": [
@@ -1137,6 +1107,36 @@
     "term": "samsung sdi",
     "voices": 8,
     "z": 9.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Fed Minutes Show All Officials Supported December Rate Hike"
+     },
+     {
+      "source": "media",
+      "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap"
+     },
+     {
+      "source": "media",
+      "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027"
+     }
+    ],
+    "expected": 0.31,
+    "field": "power",
+    "is_new": false,
+    "rank": 8,
+    "recent": 7,
+    "score": 8.76,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "fed minutes",
+    "voices": 3,
+    "z": 5.84
    },
    {
     "baseline": 4,

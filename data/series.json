@@ -24,7 +24,7 @@
     }
    },
    "fetched_from": "2026-07-13",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -58,15 +58,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-09-02": {
      "count": null,
      "partial": true,
@@ -661,10 +656,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {},
@@ -703,10 +703,14 @@
     "2026-12-29": {
      "count": 1,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "anthropic rattle": {
@@ -718,7 +722,7 @@
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -757,18 +761,17 @@
     "2026-12-28": {
      "count": 1,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -1363,10 +1366,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {},
@@ -1392,14 +1400,14 @@
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "avengers doomsday": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -1449,15 +1457,10 @@
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -2052,10 +2055,15 @@
      "count": 1,
      "partial": true,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -2434,22 +2442,26 @@
     "2026-12-29": {
      "count": 177,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 221,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "chip curbs": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -2499,15 +2511,10 @@
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -3102,10 +3109,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -3481,7 +3493,7 @@
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "chip exports": {
@@ -3493,7 +3505,7 @@
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -3563,15 +3575,10 @@
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -4166,10 +4173,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -4545,21 +4557,17 @@
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "christmas eve": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-09-25": {
      "count": 1,
      "voices": 1
@@ -4646,15 +4654,10 @@
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -5249,10 +5252,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -5623,10 +5631,14 @@
     "2026-12-29": {
      "count": 2058,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 1698,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {
@@ -5660,7 +5672,7 @@
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "co-packaged optics": {
@@ -5696,7 +5708,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -5714,15 +5726,10 @@
     }
    },
    "fetched_from": "2026-07-10",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-09-02": {
      "count": null,
      "partial": true,
@@ -6314,20 +6321,21 @@
      "voices": 0
     },
     "2026-12-29": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-30": {
      "count": 0,
      "partial": true,
      "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
-    "2026-09-01": {
-     "count": 2,
-     "voices": null
-    },
     "2026-09-02": {
      "count": 8,
      "voices": null
@@ -6803,10 +6811,14 @@
     "2026-12-29": {
      "count": 1,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 2,
+     "voices": null
     }
    },
    "fetched_from": "2026-06-04",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {
@@ -6816,7 +6828,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "copyright office": {
@@ -6828,7 +6840,7 @@
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -6962,15 +6974,10 @@
     }
    },
    "fetched_from": "2026-08-18",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -7565,10 +7572,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-18",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -7988,14 +8000,14 @@
     }
    },
    "fetched_from": "2026-08-18",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "cuba strike": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-28"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -8006,18 +8018,17 @@
     "2026-12-29": {
      "count": 3,
      "voices": 3
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -8612,10 +8623,15 @@
      "count": 1,
      "partial": true,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {},
@@ -8623,8 +8639,8 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "cyber incident": {
@@ -8652,7 +8668,7 @@
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -8747,18 +8763,17 @@
     "2026-12-29": {
      "count": 2,
      "voices": 2
+    },
+    "2026-12-30": {
+     "count": 2,
+     "voices": 2
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -9353,10 +9368,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -9775,10 +9795,18 @@
     "2026-12-28": {
      "count": 50,
      "voices": null
+    },
+    "2026-12-29": {
+     "count": 48,
+     "voices": null
+    },
+    "2026-12-30": {
+     "count": 171,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-28"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {
@@ -9812,124 +9840,22 @@
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
- "digital euro": {
+ "democrat promises": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
-   "days": {
-    "2026-09-09": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-09-10": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-09-21": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-23": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-29": {
-     "count": 3,
-     "voices": 2
-    },
-    "2026-10-02": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-04": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-07": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-08": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-22": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-23": {
-     "count": 7,
-     "voices": 6
-    },
-    "2026-10-25": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-06": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-13": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-27": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-30": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-05": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-10": {
-     "count": 6,
-     "voices": 6
-    },
-    "2026-12-13": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-16": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-17": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-21": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-22": {
-     "count": 2,
-     "voices": 2
-    }
-   },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
+   "days": {},
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -10386,9 +10312,9 @@
      "voices": 0
     },
     "2026-12-02": {
-     "count": 1,
+     "count": 0,
      "partial": true,
-     "voices": 1
+     "voices": 0
     },
     "2026-12-03": {
      "count": 0,
@@ -10421,9 +10347,9 @@
      "voices": 0
     },
     "2026-12-09": {
-     "count": 1,
+     "count": 0,
      "partial": true,
-     "voices": 1
+     "voices": 0
     },
     "2026-12-10": {
      "count": 0,
@@ -10451,9 +10377,9 @@
      "voices": 0
     },
     "2026-12-15": {
-     "count": 1,
+     "count": 0,
      "partial": true,
-     "voices": 1
+     "voices": 0
     },
     "2026-12-16": {
      "count": 0,
@@ -10524,89 +10450,18 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
-    "2026-09-15": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-16": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-17": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-18": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-19": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-20": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-09-21": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-09-22": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-23": {
-     "count": 4,
-     "voices": null
-    },
-    "2026-09-24": {
-     "count": 5,
-     "voices": null
-    },
-    "2026-09-25": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-26": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-27": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-28": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-09-29": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-30": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-01": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-02": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-03": {
-     "count": 0,
-     "voices": null
-    },
     "2026-10-04": {
      "count": 0,
      "voices": null
@@ -10616,7 +10471,7 @@
      "voices": null
     },
     "2026-10-06": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-10-07": {
@@ -10652,19 +10507,19 @@
      "voices": null
     },
     "2026-10-15": {
-     "count": 2,
-     "voices": null
-    },
-    "2026-10-16": {
      "count": 0,
      "voices": null
     },
+    "2026-10-16": {
+     "count": 1,
+     "voices": null
+    },
     "2026-10-17": {
-     "count": 2,
+     "count": 1,
      "voices": null
     },
     "2026-10-18": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-10-19": {
@@ -10672,23 +10527,23 @@
      "voices": null
     },
     "2026-10-20": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-21": {
      "count": 1,
      "voices": null
     },
-    "2026-10-22": {
+    "2026-10-21": {
      "count": 0,
      "voices": null
     },
+    "2026-10-22": {
+     "count": 1,
+     "voices": null
+    },
     "2026-10-23": {
-     "count": 2,
+     "count": 0,
      "voices": null
     },
     "2026-10-24": {
-     "count": 2,
+     "count": 0,
      "voices": null
     },
     "2026-10-25": {
@@ -10740,11 +10595,11 @@
      "voices": null
     },
     "2026-11-06": {
-     "count": 0,
+     "count": 1,
      "voices": null
     },
     "2026-11-07": {
-     "count": 0,
+     "count": 1,
      "voices": null
     },
     "2026-11-08": {
@@ -10788,7 +10643,7 @@
      "voices": null
     },
     "2026-11-18": {
-     "count": 0,
+     "count": 1,
      "voices": null
     },
     "2026-11-19": {
@@ -10796,7 +10651,7 @@
      "voices": null
     },
     "2026-11-20": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-11-21": {
@@ -10812,15 +10667,15 @@
      "voices": null
     },
     "2026-11-24": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-11-25": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-11-26": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-11-27": {
@@ -10828,11 +10683,11 @@
      "voices": null
     },
     "2026-11-28": {
-     "count": 2,
+     "count": 1,
      "voices": null
     },
     "2026-11-29": {
-     "count": 12,
+     "count": 0,
      "voices": null
     },
     "2026-11-30": {
@@ -10876,7 +10731,7 @@
      "voices": null
     },
     "2026-12-10": {
-     "count": 4,
+     "count": 0,
      "voices": null
     },
     "2026-12-11": {
@@ -10892,7 +10747,7 @@
      "voices": null
     },
     "2026-12-14": {
-     "count": 0,
+     "count": 2,
      "voices": null
     },
     "2026-12-15": {
@@ -10928,7 +10783,7 @@
      "voices": null
     },
     "2026-12-23": {
-     "count": 1,
+     "count": 0,
      "voices": null
     },
     "2026-12-24": {
@@ -10944,7 +10799,7 @@
      "voices": null
     },
     "2026-12-27": {
-     "count": 2,
+     "count": 0,
      "voices": null
     },
     "2026-12-28": {
@@ -10952,17 +10807,21 @@
      "voices": null
     },
     "2026-12-29": {
-     "count": 2,
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-30": {
+     "count": 1,
      "voices": null
     }
    },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "epstein files": {
@@ -10974,14 +10833,10 @@
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 4,
-     "voices": 4
-    },
     "2026-09-03": {
      "count": 1,
      "voices": 1
@@ -11312,15 +11167,10 @@
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -11915,10 +11765,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -12321,15 +12176,19 @@
     "2026-12-29": {
      "count": 121,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 169,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "german state": {
@@ -12345,7 +12204,7 @@
     }
    },
    "fetched_from": "2026-08-17",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -12443,15 +12302,10 @@
     }
    },
    "fetched_from": "2026-08-17",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -13046,10 +12900,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-17",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -13471,8 +13330,8 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "gpt-6.3 astra": {
@@ -13537,10 +13396,14 @@
     "2026-12-28": {
      "count": 4,
      "voices": 4
+    },
+    "2026-12-29": {
+     "count": 6,
+     "voices": 6
     }
    },
    "fetched_from": "2026-08-17",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -13623,18 +13486,17 @@
     "2026-12-29": {
      "count": 1,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 2,
+     "voices": 2
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -14229,10 +14091,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -14631,10 +14498,18 @@
     "2026-12-28": {
      "count": 2,
      "voices": null
+    },
+    "2026-12-29": {
+     "count": 2,
+     "voices": null
+    },
+    "2026-12-30": {
+     "count": 3,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-28"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {
@@ -14719,21 +14594,21 @@
      "voices": 7
     },
     "2026-12-29": {
-     "count": 15,
-     "voices": 11
+     "count": 16,
+     "voices": 12
+    },
+    "2026-12-30": {
+     "count": 7,
+     "voices": 7
     }
    },
    "fetched_from": "2026-08-15",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "harness engineering": {
   "arxiv": {
    "days": {
-    "2026-09-01": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-09-09": {
      "count": 1,
      "voices": 1
@@ -14816,14 +14691,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 5,
-     "voices": 5
-    },
     "2026-09-02": {
      "count": 2,
      "voices": 2
@@ -15066,15 +14937,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-09-02": {
      "count": null,
      "partial": true,
@@ -15669,10 +15535,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -16162,10 +16033,6 @@
   },
   "qiita": {
    "days": {
-    "2026-09-01": {
-     "count": 2,
-     "voices": 2
-    },
     "2026-09-02": {
      "count": 2,
      "voices": 2
@@ -16536,7 +16403,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "harry potter": {
@@ -16552,14 +16419,10 @@
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 4,
-     "voices": 4
-    },
     "2026-09-02": {
      "count": 3,
      "voices": 3
@@ -16955,18 +16818,17 @@
     "2026-12-29": {
      "count": 2,
      "voices": 2
+    },
+    "2026-12-30": {
+     "count": 14,
+     "voices": 12
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -17561,10 +17423,15 @@
      "count": 2,
      "partial": true,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 1,
+     "partial": true,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -17936,7 +17803,7 @@
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "medical advice": {
@@ -17988,10 +17855,6 @@
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-09-03": {
      "count": 1,
      "voices": 1
@@ -18187,18 +18050,17 @@
     "2026-12-27": {
      "count": 6,
      "voices": 5
+    },
+    "2026-12-30": {
+     "count": 3,
+     "voices": 3
     }
    },
    "fetched_from": "2026-08-30",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -18793,10 +18655,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-30",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -19155,10 +19022,14 @@
     "2026-12-29": {
      "count": 78,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 43,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-31",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {
@@ -19196,7 +19067,7 @@
     }
    },
    "fetched_from": "2026-08-30",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "muse glimmer": {
@@ -19264,14 +19135,10 @@
     }
    },
    "fetched_from": "2026-08-27",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 2,
-     "voices": 2
-    },
     "2026-09-02": {
      "count": 1,
      "voices": 1
@@ -19507,18 +19374,17 @@
     "2026-12-29": {
      "count": 3,
      "voices": 3
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-27",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -20113,10 +19979,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-27",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -20605,1711 +20476,19 @@
     "2026-12-29": {
      "count": 8,
      "voices": 6
+    },
+    "2026-12-30": {
+     "count": 7,
+     "voices": 7
     }
    },
    "fetched_from": "2026-08-27",
-   "fetched_to": "2026-12-29"
-  }
- },
- "nano banana": {
-  "arxiv": {
-   "days": {
-    "2026-09-01": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-07": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-18": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-24": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-26": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-28": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-10-08": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-09": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-12": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-14": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-19": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-23": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-05": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-07": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-13": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-17": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-23": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-26": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-27": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-01": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-03": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-07": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-08": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-09": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-10": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-21": {
-     "count": 1,
-     "voices": 1
-    }
-   },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
-  },
-  "hn": {
-   "days": {
-    "2026-09-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-04": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-09-06": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-08": {
-     "count": 4,
-     "voices": 4
-    },
-    "2026-09-11": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-09-12": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-19": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-20": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-22": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-23": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-30": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-02": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-04": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-06": {
-     "count": 4,
-     "voices": 4
-    },
-    "2026-10-07": {
-     "count": 6,
-     "voices": 5
-    },
-    "2026-10-13": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-15": {
-     "count": 4,
-     "voices": 3
-    },
-    "2026-10-21": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-22": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-24": {
-     "count": 2,
-     "voices": 1
-    },
-    "2026-10-26": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-28": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-29": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-02": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-03": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-05": {
-     "count": 9,
-     "voices": 8
-    },
-    "2026-11-09": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-10": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-11-12": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-13": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-16": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-17": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-18": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-21": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-23": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-24": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-25": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-26": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-29": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-01": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-02": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-03": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-04": {
-     "count": 4,
-     "voices": 4
-    },
-    "2026-12-05": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-08": {
-     "count": 27,
-     "voices": 21
-    },
-    "2026-12-09": {
-     "count": 17,
-     "voices": 15
-    },
-    "2026-12-10": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-11": {
-     "count": 4,
-     "voices": 4
-    },
-    "2026-12-13": {
-     "count": 2,
-     "voices": 1
-    },
-    "2026-12-14": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-15": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-16": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-17": {
-     "count": 3,
-     "voices": 2
-    },
-    "2026-12-18": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-20": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-21": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-23": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-28": {
-     "count": 3,
-     "voices": 3
-    }
-   },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
-  },
-  "media": {
-   "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-02": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-03": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-04": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-05": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-06": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-07": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-08": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-09": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-10": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-11": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-12": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-13": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-14": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-15": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-16": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-17": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-18": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-19": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-20": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-21": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-22": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-23": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-24": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-25": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-26": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-27": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-28": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-29": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-09-30": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-02": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-03": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-04": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-05": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-06": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-07": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-08": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-09": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-10": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-11": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-12": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-13": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-14": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-15": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-16": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-17": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-18": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-19": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-20": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-21": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-22": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-23": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-24": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-25": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-26": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-27": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-28": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-29": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-30": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-10-31": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-02": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-03": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-04": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-05": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-06": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-07": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-08": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-09": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-10": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-11": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-12": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-13": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-14": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-15": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-16": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-17": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-18": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-19": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-20": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-21": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-22": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-23": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-24": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-25": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-26": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-27": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-28": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-29": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-11-30": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-02": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-03": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-04": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-05": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-06": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-07": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-08": {
-     "count": 2,
-     "partial": true,
-     "voices": 2
-    },
-    "2026-12-09": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-10": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-11": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-12": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-13": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-14": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-15": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-16": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-17": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-18": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-19": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-20": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-21": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-22": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-23": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-24": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-25": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-26": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-27": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-28": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
-    "2026-12-29": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    }
-   },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
-  },
-  "news": {
-   "days": {
-    "2026-09-18": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-19": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-20": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-21": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-09-22": {
-     "count": 2,
-     "voices": null
-    },
-    "2026-09-23": {
-     "count": 5,
-     "voices": null
-    },
-    "2026-09-24": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-25": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-26": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-27": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-09-28": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-09-29": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-09-30": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-01": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-02": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-03": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-04": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-05": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-06": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-07": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-08": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-09": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-10": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-11": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-12": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-13": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-14": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-15": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-16": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-17": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-18": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-19": {
-     "count": 2,
-     "voices": null
-    },
-    "2026-10-20": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-21": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-22": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-23": {
-     "count": 3,
-     "voices": null
-    },
-    "2026-10-24": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-25": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-26": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-27": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-28": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-29": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-30": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-10-31": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-01": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-02": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-03": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-04": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-05": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-06": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-11-07": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-08": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-09": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-10": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-11": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-11-12": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-13": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-14": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-15": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-16": {
-     "count": 2,
-     "voices": null
-    },
-    "2026-11-17": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-18": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-19": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-20": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-21": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-22": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-23": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-24": {
-     "count": 2,
-     "voices": null
-    },
-    "2026-11-25": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-11-26": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-11-27": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-28": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-11-29": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-11-30": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-01": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-02": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-03": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-12-04": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-05": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-06": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-07": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-08": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-09": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-10": {
-     "count": 1,
-     "voices": null
-    },
-    "2026-12-11": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-12": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-13": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-14": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-15": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-16": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-17": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-18": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-19": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-20": {
-     "count": 0,
-     "voices": null
-    },
-    "2026-12-21": {
-     "count": 0,
-     "voices": null
-    }
-   },
-   "fetched_from": "2026-08-17",
-   "fetched_to": "2026-12-21"
-  },
-  "qiita": {
-   "days": {
-    "2026-09-02": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-09-06": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-10": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-15": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-09-18": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-19": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-21": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-09-22": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-09-26": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-29": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-09-30": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-04": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-05": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-06": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-07": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-08": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-09": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-11": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-12": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-13": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-14": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-15": {
-     "count": 4,
-     "voices": 4
-    },
-    "2026-10-16": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-17": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-19": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-10-20": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-23": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-25": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-26": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-28": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-29": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-10-30": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-10-31": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-02": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-04": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-05": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-06": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-09": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-10": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-11": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-11-12": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-11-13": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-14": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-15": {
-     "count": 5,
-     "voices": 4
-    },
-    "2026-11-16": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-17": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-18": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-19": {
-     "count": 2,
-     "voices": 1
-    },
-    "2026-11-20": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-11-24": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-25": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-27": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-11-30": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-01": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-02": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-03": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-04": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-05": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-06": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-07": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-08": {
-     "count": 8,
-     "voices": 8
-    },
-    "2026-12-09": {
-     "count": 13,
-     "voices": 10
-    },
-    "2026-12-10": {
-     "count": 10,
-     "voices": 7
-    },
-    "2026-12-11": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-12": {
-     "count": 8,
-     "voices": 4
-    },
-    "2026-12-13": {
-     "count": 6,
-     "voices": 4
-    },
-    "2026-12-14": {
-     "count": 6,
-     "voices": 6
-    },
-    "2026-12-15": {
-     "count": 6,
-     "voices": 5
-    },
-    "2026-12-16": {
-     "count": 7,
-     "voices": 5
-    },
-    "2026-12-17": {
-     "count": 6,
-     "voices": 6
-    },
-    "2026-12-18": {
-     "count": 4,
-     "voices": 4
-    },
-    "2026-12-19": {
-     "count": 3,
-     "voices": 3
-    },
-    "2026-12-20": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-21": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-22": {
-     "count": 1,
-     "voices": 1
-    },
-    "2026-12-23": {
-     "count": 7,
-     "voices": 7
-    },
-    "2026-12-24": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-25": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-26": {
-     "count": 8,
-     "voices": 4
-    },
-    "2026-12-27": {
-     "count": 3,
-     "voices": 1
-    },
-    "2026-12-28": {
-     "count": 2,
-     "voices": 2
-    },
-    "2026-12-29": {
-     "count": 2,
-     "voices": 2
-    }
-   },
-   "fetched_from": "2026-08-14",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "offshore wind": {
   "arxiv": {
    "days": {
-    "2026-09-01": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-09-05": {
      "count": 1,
      "voices": 1
@@ -22400,14 +20579,10 @@
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 2,
-     "voices": 2
-    },
     "2026-09-02": {
      "count": 2,
      "voices": 2
@@ -22527,18 +20702,17 @@
     "2026-12-29": {
      "count": 1,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 2,
+     "voices": 2
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -23133,10 +21307,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -23542,8 +21721,8 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "openai skydive": {
@@ -23563,7 +21742,7 @@
     }
    },
    "fetched_from": "2026-08-24",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -23610,18 +21789,17 @@
     "2026-12-28": {
      "count": 2,
      "voices": 2
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-18",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -24216,10 +22394,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-18",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -24667,14 +22850,14 @@
     }
    },
    "fetched_from": "2026-08-18",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "passes bill": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -24728,15 +22911,10 @@
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -25331,10 +23509,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -25713,24 +23896,655 @@
     "2026-12-28": {
      "count": 2,
      "voices": null
+    },
+    "2026-12-29": {
+     "count": 1,
+     "voices": null
+    },
+    "2026-12-30": {
+     "count": 8,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-25",
-   "fetched_to": "2026-12-28"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
+  }
+ },
+ "power grid emergency": {
+  "arxiv": {
+   "days": {},
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
+  },
+  "hn": {
+   "days": {},
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
+  },
+  "media": {
+   "days": {
+    "2026-09-02": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-03": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-04": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-05": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-06": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-07": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-08": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-09": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-10": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-11": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-12": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-13": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-14": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-15": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-16": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-17": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-18": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-19": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-20": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-21": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-22": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-23": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-24": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-25": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-26": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-27": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-29": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-09-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-01": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-02": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-03": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-04": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-05": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-06": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-07": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-08": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-09": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-10": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-11": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-12": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-13": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-14": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-15": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-16": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-17": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-18": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-19": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-20": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-21": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-22": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-23": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-24": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-25": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-26": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-27": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-29": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-10-31": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-01": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-02": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-03": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-04": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-05": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-06": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-07": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-08": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-09": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-10": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-11": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-12": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-13": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-14": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-15": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-16": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-17": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-18": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-19": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-20": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-21": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-22": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-23": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-24": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-25": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-26": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-27": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-29": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-11-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-01": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-02": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-03": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-04": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-05": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-06": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-07": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-08": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-09": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-10": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-11": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-12": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-13": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-14": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-15": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-16": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-17": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-18": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-19": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-20": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-21": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-22": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-23": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-24": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-25": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-26": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-27": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-28": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-29": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
+    }
+   },
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
+  },
+  "news": {
+   "days": {},
+   "fetched_from": null
+  },
+  "qiita": {
+   "days": {},
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "power plant": {
   "arxiv": {
    "days": {
-    "2026-09-01": {
-     "count": 2,
-     "voices": 2
-    },
     "2026-09-14": {
      "count": 1,
      "voices": 1
@@ -25882,17 +24696,17 @@
     "2026-12-19": {
      "count": 2,
      "voices": 2
+    },
+    "2026-12-29": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 7,
-     "voices": 5
-    },
     "2026-09-02": {
      "count": 13,
      "voices": 10
@@ -26324,18 +25138,17 @@
     "2026-12-29": {
      "count": 6,
      "voices": 6
+    },
+    "2026-12-30": {
+     "count": 9,
+     "voices": 9
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -26930,10 +25743,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -27345,7 +26163,7 @@
     }
    },
    "fetched_from": "2026-08-21",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "prices fall": {
@@ -27365,7 +26183,7 @@
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -27468,18 +26286,17 @@
     "2026-12-29": {
      "count": 2,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -28074,10 +26891,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -28476,22 +27298,30 @@
     "2026-12-28": {
      "count": 89,
      "voices": null
+    },
+    "2026-12-29": {
+     "count": 108,
+     "voices": null
+    },
+    "2026-12-30": {
+     "count": 169,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-28"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "senate passes": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -28525,15 +27355,10 @@
     }
    },
    "fetched_from": "2026-08-23",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -29128,10 +27953,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-23",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -29535,14 +28365,14 @@
     }
    },
    "fetched_from": "2026-08-24",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "singapore charges megaspeed": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -29556,15 +28386,10 @@
     }
    },
    "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -30159,26 +28984,385 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
-   "days": {},
-   "fetched_from": null
+   "days": {
+    "2026-10-04": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-05": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-06": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-07": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-08": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-09": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-10": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-11": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-12": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-13": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-14": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-15": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-16": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-17": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-18": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-19": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-20": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-21": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-22": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-23": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-24": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-25": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-26": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-27": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-28": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-29": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-30": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-10-31": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-01": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-02": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-03": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-04": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-05": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-06": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-07": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-08": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-09": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-10": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-11": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-12": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-13": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-14": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-15": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-16": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-17": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-18": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-19": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-20": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-21": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-22": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-23": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-24": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-25": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-26": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-27": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-28": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-29": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-11-30": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-01": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-02": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-03": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-04": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-05": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-06": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-07": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-08": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-09": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-10": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-11": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-12": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-13": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-14": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-15": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-16": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-17": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-18": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-19": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-20": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-21": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-22": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-23": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-24": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-25": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-26": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-27": {
+     "count": 0,
+     "voices": null
+    },
+    "2026-12-28": {
+     "count": 24,
+     "voices": null
+    },
+    "2026-12-29": {
+     "count": 7,
+     "voices": null
+    },
+    "2026-12-30": {
+     "count": 0,
+     "voices": null
+    }
+   },
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "slop ui": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -30256,15 +29440,10 @@
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-09-02": {
      "count": null,
      "partial": true,
@@ -30859,10 +30038,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {},
@@ -30876,7 +30060,7 @@
     }
    },
    "fetched_from": "2026-08-29",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "small modular reactor": {
@@ -30904,7 +30088,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -30926,15 +30110,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-09-02": {
      "count": null,
      "partial": true,
@@ -31529,10 +30708,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -32028,7 +31212,7 @@
     }
    },
    "fetched_from": "2026-08-07",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "south korea": {
@@ -32093,17 +31277,17 @@
     "2026-12-10": {
      "count": 1,
      "voices": 1
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 3,
-     "voices": 3
-    },
     "2026-09-02": {
      "count": 4,
      "voices": 3
@@ -32555,18 +31739,17 @@
     "2026-12-29": {
      "count": 11,
      "voices": 10
+    },
+    "2026-12-30": {
+     "count": 5,
+     "voices": 5
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -33161,10 +32344,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -33600,14 +32788,14 @@
     }
    },
    "fetched_from": "2026-08-26",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "stolen nvidia chips": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -33621,15 +32809,10 @@
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -34224,10 +33407,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-20",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -34621,15 +33809,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "strikes on cuba": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -34640,18 +33828,17 @@
     "2026-12-29": {
      "count": 3,
      "voices": 3
+    },
+    "2026-12-30": {
+     "count": 1,
+     "voices": 1
     }
    },
    "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -35246,10 +34433,15 @@
      "count": 3,
      "partial": true,
      "voices": 3
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -35611,15 +34803,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "surveillance pricing": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -35697,15 +34889,10 @@
     }
    },
    "fetched_from": "2026-08-23",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -36300,10 +35487,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-23",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -36690,10 +35882,14 @@
     "2026-12-29": {
      "count": 7,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 6,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-24",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {
@@ -36703,7 +35899,7 @@
     }
    },
    "fetched_from": "2026-08-23",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "system one model": {
@@ -36915,7 +36111,7 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -37037,15 +36233,10 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": null,
-     "partial": true,
-     "voices": null
-    },
     "2026-09-02": {
      "count": null,
      "partial": true,
@@ -37640,10 +36831,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-06-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -38247,14 +37443,14 @@
     }
    },
    "fetched_from": "2026-06-02",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   }
  },
  "trump warns": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -38276,15 +37472,10 @@
     }
    },
    "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -38879,10 +38070,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {},
@@ -38890,22 +38086,18 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "written in blood": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
-    "2026-09-01": {
-     "count": 1,
-     "voices": 1
-    },
     "2026-09-04": {
      "count": 1,
      "voices": 1
@@ -39049,18 +38241,17 @@
     "2026-12-28": {
      "count": 2,
      "voices": 2
+    },
+    "2026-12-30": {
+     "count": 5,
+     "voices": 5
     }
    },
    "fetched_from": "2026-08-29",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -39655,10 +38846,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-29",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -40020,15 +39216,15 @@
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  },
  "wrote poetry": {
   "arxiv": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   },
   "hn": {
    "days": {
@@ -40062,15 +39258,10 @@
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "media": {
    "days": {
-    "2026-09-01": {
-     "count": 0,
-     "partial": true,
-     "voices": 0
-    },
     "2026-09-02": {
      "count": 0,
      "partial": true,
@@ -40665,10 +39856,15 @@
      "count": 0,
      "partial": true,
      "voices": 0
+    },
+    "2026-12-30": {
+     "count": 0,
+     "partial": true,
+     "voices": 0
     }
    },
    "fetched_from": "2026-08-28",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "news": {
    "days": {
@@ -41031,15 +40227,19 @@
     "2026-12-29": {
      "count": 17,
      "voices": null
+    },
+    "2026-12-30": {
+     "count": 11,
+     "voices": null
     }
    },
    "fetched_from": "2026-08-30",
-   "fetched_to": "2026-12-29"
+   "fetched_to": "2026-12-30"
   },
   "qiita": {
    "days": {},
-   "fetched_from": "2026-09-01",
-   "fetched_to": "2026-12-29"
+   "fetched_from": "2026-09-02",
+   "fetched_to": "2026-12-30"
   }
  }
 }

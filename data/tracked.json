@@ -41,12 +41,6 @@
   "origin": "auto",
   "score_at_add": 9.0
  },
- "cyber incident": {
-  "added": "2026-12-13",
-  "field": "power",
-  "origin": "auto",
-  "score_at_add": 4.56
- },
  "democrat promises": {
   "added": "2026-12-31",
   "field": "power",
@@ -82,6 +76,12 @@
   "field": "ai",
   "origin": "auto",
   "score_at_add": 6.76
+ },
+ "meta ai chief": {
+  "added": "2027-01-01",
+  "field": "ai",
+  "origin": "auto",
+  "score_at_add": 12.89
  },
  "muse glimmer": {
   "added": "2026-12-25",

@@ -1,0 +1,1767 @@
+{
+ "baseline_days_available": 90,
+ "baseline_days_wanted": 90,
+ "date": "2027-01-01",
+ "docs_baseline": 116491,
+ "docs_recent": 7348,
+ "fields": {
+  "ai": [
+   {
+    "baseline": 17,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic Hides Device Scanner In Claude Desktop"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic Claude Desktop Privacy Class Action"
+     }
+    ],
+    "expected": 1.32,
+    "field": "ai",
+    "is_new": false,
+    "rank": 1,
+    "recent": 17,
+    "score": 15.43,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "claude desktop",
+    "voices": 17,
+    "z": 10.29
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks"
+     },
+     {
+      "source": "media",
+      "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans"
+     },
+     {
+      "source": "media",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 2,
+    "recent": 9,
+    "score": 12.89,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "meta ai chief",
+    "voices": 9,
+    "z": 8.59
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears"
+     },
+     {
+      "source": "media",
+      "title": "Operational Questions Emerge on Cuba Strike"
+     },
+     {
+      "source": "media",
+      "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 3,
+    "recent": 8,
+    "score": 12.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cuba strike",
+    "voices": 6,
+    "z": 8.0
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Google Says Hackers Stole Code From Two Gemini Models"
+     },
+     {
+      "source": "media",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+     },
+     {
+      "source": "hn",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 4,
+    "recent": 9,
+    "score": 9.87,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "google says",
+    "voices": 9,
+    "z": 6.58
+   },
+   {
+    "baseline": 9,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI"
+     },
+     {
+      "source": "hn",
+      "title": "Virginia governor declares state of emergency after cyberattacks"
+     },
+     {
+      "source": "hn",
+      "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks"
+     }
+    ],
+    "expected": 0.7,
+    "field": "ai",
+    "is_new": false,
+    "rank": 5,
+    "recent": 8,
+    "score": 8.4,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "state of emergency",
+    "voices": 8,
+    "z": 5.6
+   },
+   {
+    "baseline": 8,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features"
+     },
+     {
+      "source": "media",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI"
+     },
+     {
+      "source": "hn",
+      "title": "Cyber-attackers steal code linked to Google's Gemini AI models"
+     }
+    ],
+    "expected": 0.62,
+    "field": "ai",
+    "is_new": false,
+    "rank": 6,
+    "recent": 7,
+    "score": 7.51,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "gemini ai",
+    "voices": 7,
+    "z": 5.01
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Springer Nature websites offline for days after cyberattack"
+     },
+     {
+      "source": "hn",
+      "title": "Law scholar pulls chapter from Springer Nature book over contract terms on AI"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 7,
+    "recent": 5,
+    "score": 7.11,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "springer nature",
+    "voices": 5,
+    "z": 4.74
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "What Was Umber Finch?"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
+     },
+     {
+      "source": "hn",
+      "title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 8,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "umber finch",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+     },
+     {
+      "source": "hn",
+      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'"
+     },
+     {
+      "source": "hn",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 9,
+    "recent": 4,
+    "score": 6.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "humans stupid",
+    "voices": 4,
+    "z": 4.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic admits sharing Claude users' chat titles and location data"
+     },
+     {
+      "source": "hn",
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 10,
+    "recent": 4,
+    "score": 5.67,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chat titles",
+    "voices": 4,
+    "z": 3.78
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+     },
+     {
+      "source": "hn",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance"
+     },
+     {
+      "source": "hn",
+      "title": "Doctors worried after AI found to abandon medical advice as patients push back"
+     }
+    ],
+    "expected": 0.31,
+    "field": "ai",
+    "is_new": false,
+    "rank": 11,
+    "recent": 4,
+    "score": 4.83,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "medical advice",
+    "voices": 4,
+    "z": 3.22
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech"
+     },
+     {
+      "source": "media",
+      "title": "Robbyant Raises $900 Million: China’s Second-Largest Physical AI Round Ever"
+     },
+     {
+      "source": "hn",
+      "title": "Ant Group-founded AI firm Robbyant raises $840M in funding round"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "robbyant raises",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'"
+     },
+     {
+      "source": "hn",
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer"
+     },
+     {
+      "source": "hn",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+     }
+    ],
+    "expected": 0.23,
+    "field": "ai",
+    "is_new": false,
+    "rank": 13,
+    "recent": 5,
+    "score": 4.29,
+    "sources": [
+     "hn"
+    ],
+    "term": "anthropic engineer",
+    "voices": 5,
+    "z": 4.29
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "China's consumer subsidy boom fades, leaving demand problem unsolved"
+     },
+     {
+      "source": "media",
+      "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags"
+     },
+     {
+      "source": "hn",
+      "title": "Georgia's film boom fades, leaving studios closed and crews pivoting"
+     }
+    ],
+    "expected": 0.08,
+    "field": "ai",
+    "is_new": false,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "boom fades",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Sieyuan Electric Marks One - Year Milestone for 550kV Clean - Air Current Transformer in Commercial Grid Operation – Thailand Business News"
+     },
+     {
+      "source": "news",
+      "title": "Sieyuan Electric Marks One - Year Milestone for 550kV Clean - Air Current Transformer in Commercial Grid Operation"
+     },
+     {
+      "source": "news",
+      "title": "Sieyuan Electric Marks One - Year Milestone for 550kV Clean - Air Current Transformer in Commercial Grid Operation"
+     }
+    ],
+    "expected": 0.0,
+    "field": "ai",
+    "is_new": true,
+    "rank": 15,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "news"
+    ],
+    "term": "550kv clean air",
+    "voices": 3,
+    "z": 4.0
+   }
+  ],
+  "other": [
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "‘Harry Potter’ Episode 3 Release Time: Here’s When The Next Episode Comes Out On HBO Max"
+     },
+     {
+      "source": "media",
+      "title": "The ‘Harry Potter’ Season 2 Release Date Is Closer Than You Think"
+     },
+     {
+      "source": "media",
+      "title": "HBO’s ‘Harry Potter’ Premiere Was Bigger Than Both ‘Game Of Thrones’ Spinoffs Combined"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 1,
+    "recent": 11,
+    "score": 11.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "harry potter",
+    "voices": 5,
+    "z": 7.67
+   },
+   {
+    "baseline": 13,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain"
+     },
+     {
+      "source": "hn",
+      "title": "Public Domain Day 2027 in Literature"
+     },
+     {
+      "source": "hn",
+      "title": "15 Books in mended Markdown, 5 of them for Public Domain Day 2027"
+     }
+    ],
+    "expected": 1.01,
+    "field": "other",
+    "is_new": false,
+    "rank": 2,
+    "recent": 11,
+    "score": 10.57,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "public domain",
+    "voices": 10,
+    "z": 7.04
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally"
+     },
+     {
+      "source": "media",
+      "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. military launches strikes against Cuba"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 3,
+    "recent": 7,
+    "score": 10.0,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "against cuba",
+    "voices": 6,
+    "z": 6.67
+   },
+   {
+    "baseline": 6,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump signs ban on prediction market gambling involving war and death"
+     },
+     {
+      "source": "media",
+      "title": "Trump Signs Bill Giving Pharmacists Medicare Pay To ‘Test And Treat’"
+     },
+     {
+      "source": "hn",
+      "title": "Trump signs legislation banning Chinese cars through 2042"
+     }
+    ],
+    "expected": 0.47,
+    "field": "other",
+    "is_new": false,
+    "rank": 4,
+    "recent": 8,
+    "score": 9.33,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump signs",
+    "voices": 8,
+    "z": 6.22
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Tesla Finally Shows Optimus Gen 3: Soccer, Sofas, And Sorting Groceries"
+     },
+     {
+      "source": "hn",
+      "title": "Optimus Gen 3 Soccer [video]"
+     },
+     {
+      "source": "hn",
+      "title": "Optimus Gen 3 – Tesla [video]"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 5,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "optimus gen",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Ansible Galaxy back online with Limited Functionality"
+     },
+     {
+      "source": "hn",
+      "title": "Ansible Galaxy breach: Full technical analysis of the attack and its impact"
+     },
+     {
+      "source": "hn",
+      "title": "Ansible Galaxy Down"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 6,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "ansible galaxy",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Langlands Reciprocity, Ramanujan, Selberg, etc."
+     },
+     {
+      "source": "hn",
+      "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and others"
+     },
+     {
+      "source": "hn",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 7,
+    "recent": 5,
+    "score": 5.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "langlands reciprocity",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 21,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Cybersecurity Incident Disrupts Canada’s Blood Donation System"
+     },
+     {
+      "source": "media",
+      "title": "Large Research Publisher Offline Due To Cybersecurity Incident"
+     },
+     {
+      "source": "hn",
+      "title": "Plaud – Cybersecurity Incident"
+     }
+    ],
+    "expected": 1.63,
+    "field": "other",
+    "is_new": false,
+    "rank": 8,
+    "recent": 7,
+    "score": 4.96,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "cybersecurity incident",
+    "voices": 5,
+    "z": 3.31
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "US bans Chinese cars for 15 years"
+     },
+     {
+      "source": "hn",
+      "title": "Trump signs legislation banning Chinese cars through 2042"
+     },
+     {
+      "source": "hn",
+      "title": "Trump signs legislation to ban Chinese cars from US market"
+     }
+    ],
+    "expected": 0.78,
+    "field": "other",
+    "is_new": false,
+    "rank": 9,
+    "recent": 7,
+    "score": 4.67,
+    "sources": [
+     "hn"
+    ],
+    "term": "chinese cars",
+    "voices": 7,
+    "z": 4.67
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase"
+     },
+     {
+      "source": "media",
+      "title": "U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase"
+     },
+     {
+      "source": "hn",
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "kalshi coinbase",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "J&J moves ahead with $5.5 billion talc settlement"
+     },
+     {
+      "source": "hn",
+      "title": "Johnson&Johnson moves ahead with $5.5B talc settlement"
+     },
+     {
+      "source": "hn",
+      "title": "J&J moves forward with $5.5B talc settlement"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "talc settlement",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Weighs Additional Iran Strikes"
+     },
+     {
+      "source": "media",
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. warship spotted near Cuba as Trump weighs military action"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 12,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump weighs",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims"
+     },
+     {
+      "source": "media",
+      "title": "Snap to Pay Up to $500 Million to Settle Teen-Addiction Suits"
+     },
+     {
+      "source": "hn",
+      "title": "Snap to pay up to $500M in US teen safety harm settlement"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 13,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "snap to pay",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs"
+     },
+     {
+      "source": "hn",
+      "title": "You're a pill bug. Roll up Japan until Mount Fuji sneezes you into the sky"
+     },
+     {
+      "source": "hn",
+      "title": "Tokyo is preparing for the day Mount Fuji erupts again"
+     }
+    ],
+    "expected": 0.08,
+    "field": "other",
+    "is_new": false,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "mount fuji",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "U.S. has launched military strike on Cuba"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. launches military strike on Cuba"
+     },
+     {
+      "source": "hn",
+      "title": "Live: Trump says US has launched military strike against Cuba"
+     }
+    ],
+    "expected": 0.0,
+    "field": "other",
+    "is_new": true,
+    "rank": 15,
+    "recent": 4,
+    "score": 4.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "military strike",
+    "voices": 4,
+    "z": 4.0
+   }
+  ],
+  "power": [
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Power Grid Emergency Orders Issued For Five States To Prevent Outages"
+     },
+     {
+      "source": "news",
+      "title": "Power Grid Emergency Orders Issued For Five States To Prevent Outages"
+     },
+     {
+      "source": "news",
+      "title": "Power Grid Emergency Orders Issued For Five States To Prevent Outages"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 1,
+    "recent": 102,
+    "score": 102.0,
+    "sources": [
+     "news"
+    ],
+    "term": "power grid emergency",
+    "voices": 85,
+    "z": 102.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Democrat promises to get tough on data centers face big test in Texas"
+     },
+     {
+      "source": "news",
+      "title": "Democrat promises to get tough on data centers face a big test in booming Texas"
+     },
+     {
+      "source": "news",
+      "title": "Democrat promises to get tough on data centers face big test in Texas"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 2,
+    "recent": 33,
+    "score": 33.0,
+    "sources": [
+     "news"
+    ],
+    "term": "democrat promises",
+    "voices": 31,
+    "z": 33.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower"
+     },
+     {
+      "source": "media",
+      "title": "Oil prices settle lower, shaking off US strike on Cuba"
+     },
+     {
+      "source": "media",
+      "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 3,
+    "recent": 8,
+    "score": 16.0,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "strike on cuba",
+    "voices": 7,
+    "z": 8.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba"
+     },
+     {
+      "source": "media",
+      "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba"
+     },
+     {
+      "source": "news",
+      "title": "The US attack on Cuba : America adoption of Israel prevention doctrine"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 4,
+    "recent": 7,
+    "score": 14.0,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "attack on cuba",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 23,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Energy storage had a big 2026. Its future looks even brighter."
+     },
+     {
+      "source": "news",
+      "title": "GreenYellow commissions battery energy storage systems at LOTTE MART stores"
+     },
+     {
+      "source": "news",
+      "title": "APh ePower and Gold Standard Launch G - RESET Methodology for Grid - Connected Energy Storage"
+     }
+    ],
+    "expected": 1.79,
+    "field": "power",
+    "is_new": false,
+    "rank": 5,
+    "recent": 13,
+    "score": 13.43,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "energy storage",
+    "voices": 12,
+    "z": 6.71
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk"
+     },
+     {
+      "source": "media",
+      "title": "China States Opposition to US Strikes on Cuba"
+     },
+     {
+      "source": "media",
+      "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 6,
+    "recent": 7,
+    "score": 10.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "strikes on cuba",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 4,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Fed minutes point to greater reliance on repo operations for money market pressure"
+     },
+     {
+      "source": "media",
+      "title": "Fed Minutes Show All Officials Supported December Rate Hike"
+     },
+     {
+      "source": "media",
+      "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap"
+     }
+    ],
+    "expected": 0.31,
+    "field": "power",
+    "is_new": false,
+    "rank": 7,
+    "recent": 8,
+    "score": 10.07,
+    "sources": [
+     "media",
+     "news"
+    ],
+    "term": "fed minutes",
+    "voices": 3,
+    "z": 6.71
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million"
+     },
+     {
+      "source": "news",
+      "title": "Samsung SDI to buy Stellanti stake in US battery venture for W1tr"
+     },
+     {
+      "source": "news",
+      "title": "Samsung SDI to take 100 % ownership of StarPlus Energy in $812 million deal"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 8,
+    "recent": 9,
+    "score": 9.0,
+    "sources": [
+     "news"
+    ],
+    "term": "samsung sdi",
+    "voices": 8,
+    "z": 9.0
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire"
+     },
+     {
+      "source": "news",
+      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire"
+     },
+     {
+      "source": "news",
+      "title": "Russia and Ukraine to swap more POWs as Kyiv warns of a major missile strike before ceasefire"
+     }
+    ],
+    "expected": 0.16,
+    "field": "power",
+    "is_new": false,
+    "rank": 9,
+    "recent": 8,
+    "score": 7.3,
+    "sources": [
+     "news"
+    ],
+    "term": "russia and ukraine",
+    "voices": 8,
+    "z": 7.3
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "India steps up critical mineral hunt overseas , begins lithium drilling in Argentina"
+     },
+     {
+      "source": "news",
+      "title": "India begins lithium drilling in Argentina to secure critical mineral supplies : Govt"
+     },
+     {
+      "source": "news",
+      "title": "India begins lithium drilling in Argentina to secure critical mineral supplies : Govt"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 10,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "news"
+    ],
+    "term": "begins lithium drilling",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire"
+     },
+     {
+      "source": "news",
+      "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire"
+     },
+     {
+      "source": "news",
+      "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 11,
+    "recent": 7,
+    "score": 7.0,
+    "sources": [
+     "news"
+    ],
+    "term": "russia strikes ukraine",
+    "voices": 7,
+    "z": 7.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Yemen Houthis claim attacks on Saudi energy sites , warn Red Sea ports | Houthis News"
+     },
+     {
+      "source": "news",
+      "title": "Yemen Houthis claim attacks on energy facilities , airport in Saudi Arabia"
+     },
+     {
+      "source": "news",
+      "title": "Yemen Houthis claim attacks on energy facilities , airport in Saudi Arabia"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 12,
+    "recent": 7,
+    "score": 6.67,
+    "sources": [
+     "news"
+    ],
+    "term": "houthis claim",
+    "voices": 7,
+    "z": 6.67
+   },
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Godrej lands $320m Indian energy infrastructure orders"
+     },
+     {
+      "source": "news",
+      "title": "Intesa Sanpaolo Supports U . S . Energy Infrastructure Development"
+     },
+     {
+      "source": "news",
+      "title": "INTESA SANPAOLO S . P . A .: Intesa Sanpaolo Supports U . S . Energy Infrastructure Development"
+     }
+    ],
+    "expected": 0.23,
+    "field": "power",
+    "is_new": false,
+    "rank": 13,
+    "recent": 7,
+    "score": 6.09,
+    "sources": [
+     "news"
+    ],
+    "term": "energy infrastructure",
+    "voices": 7,
+    "z": 6.09
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "U.S. and Israel launch major strikes against Iran"
+     },
+     {
+      "source": "news",
+      "title": "Yemen stages retaliatory strikes against 4 Saudi targets , brings operations at Abha airport to halt"
+     },
+     {
+      "source": "hn",
+      "title": "U.S. military launches strikes against Cuba"
+     }
+    ],
+    "expected": 0.0,
+    "field": "power",
+    "is_new": true,
+    "rank": 14,
+    "recent": 3,
+    "score": 4.5,
+    "sources": [
+     "hn",
+     "news"
+    ],
+    "term": "strikes against",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "news",
+      "title": "Rio de Janeiro grapples with power cuts ahead of raucous New Year Eve celebrations"
+     },
+     {
+      "source": "news",
+      "title": "Rio de Janeiro grapples with power cuts ahead of raucous New Year Eve celebrations"
+     },
+     {
+      "source": "news",
+      "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year"
+     }
+    ],
+    "expected": 0.08,
+    "field": "power",
+    "is_new": false,
+    "rank": 15,
+    "recent": 4,
+    "score": 3.78,
+    "sources": [
+     "news"
+    ],
+    "term": "rio de janeiro",
+    "voices": 3,
+    "z": 3.78
+   }
+  ],
+  "semiconductor": [
+   {
+    "baseline": 3,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "A Database Written in Blood"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: Brainz – CPU, GPU, NPU and tasks in one terminal view, written in Blood"
+     },
+     {
+      "source": "hn",
+      "title": "Bloodnes: The fastest NES emulator ever, written in Blood"
+     }
+    ],
+    "expected": 0.23,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 1,
+    "recent": 10,
+    "score": 8.79,
+    "sources": [
+     "hn"
+    ],
+    "term": "written in blood",
+    "voices": 10,
+    "z": 8.79
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips"
+     },
+     {
+      "source": "media",
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips"
+     },
+     {
+      "source": "hn",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 2,
+    "recent": 5,
+    "score": 7.5,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "singapore charges megaspeed",
+    "voices": 5,
+    "z": 5.0
+   },
+   {
+    "baseline": 64,
+    "examples": [
+     {
+      "source": "media",
+      "title": "US Launches Missile and Drone Strikes in Iran, Trump Says"
+     },
+     {
+      "source": "media",
+      "title": "Trump Says “We’re Not Finished” After US Strikes"
+     },
+     {
+      "source": "media",
+      "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports"
+     }
+    ],
+    "expected": 4.98,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 3,
+    "recent": 13,
+    "score": 6.56,
+    "sources": [
+     "hn",
+     "media",
+     "news"
+    ],
+    "term": "trump says",
+    "voices": 10,
+    "z": 3.28
+   },
+   {
+    "baseline": 2,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill"
+     },
+     {
+      "source": "media",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+     },
+     {
+      "source": "hn",
+      "title": "Trump warns strikes on Cuba may only be 'PHASE ONE' [video]"
+     }
+    ],
+    "expected": 0.16,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 4,
+    "recent": 4,
+    "score": 5.36,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "trump warns",
+    "voices": 4,
+    "z": 3.58
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "media",
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill"
+     },
+     {
+      "source": "hn",
+      "title": "Trump will not sign China AI chip bill but will let it become law"
+     },
+     {
+      "source": "hn",
+      "title": "Trump Says He Will Not Sign A.I. Chip Bill"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 5,
+    "recent": 3,
+    "score": 4.22,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip bill",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 79,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Porting Java TLC to Blood vs. Clean-Room: 10 TLA+ Models on Apple Silicon"
+     },
+     {
+      "source": "hn",
+      "title": "Neo98: Windows 98 programs and games on your Apple Silicon Mac and on Linux"
+     },
+     {
+      "source": "hn",
+      "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon"
+     }
+    ],
+    "expected": 6.14,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 6,
+    "recent": 17,
+    "score": 4.06,
+    "sources": [
+     "hn"
+    ],
+    "term": "apple silicon",
+    "voices": 17,
+    "z": 4.06
+   },
+   {
+    "baseline": 10,
+    "examples": [
+     {
+      "source": "media",
+      "title": "What The New Chip Export Bill Means For China (And For Us)"
+     },
+     {
+      "source": "media",
+      "title": "Trump Won’t Veto Chip Export Bill but Refuses to Sign It"
+     },
+     {
+      "source": "media",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+     }
+    ],
+    "expected": 0.78,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 7,
+    "recent": 4,
+    "score": 3.63,
+    "sources": [
+     "hn",
+     "media"
+    ],
+    "term": "chip export",
+    "voices": 4,
+    "z": 2.42
+   },
+   {
+    "baseline": 7,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: CMetal, an experimental C compiler that runs on Apple Silicon GPUs"
+     },
+     {
+      "source": "hn",
+      "title": "kakko: The world's fastest, memory-safe, blazingly fast C compiler"
+     },
+     {
+      "source": "hn",
+      "title": "Gpucc: The GPU C Compiler That Builds a Linux Kernel in Under a Second"
+     }
+    ],
+    "expected": 0.54,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 8,
+    "recent": 5,
+    "score": 3.59,
+    "sources": [
+     "hn"
+    ],
+    "term": "c compiler",
+    "voices": 5,
+    "z": 3.59
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "SK Hynix starts HBM4E mass production early, with 8 layers, not 12"
+     },
+     {
+      "source": "hn",
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+     },
+     {
+      "source": "hn",
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 9,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "sk hynix starts",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Brainz – CPU, GPU, NPU and tasks in one terminal view, written in Blood"
+     },
+     {
+      "source": "hn",
+      "title": "Run ML Kernels on a Phone's CPU, GPU and Hexagon DSP"
+     },
+     {
+      "source": "hn",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 10,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "cpu gpu",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 0,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU"
+     },
+     {
+      "source": "hn",
+      "title": "Nvidia's RTX 3090 Compiles 1.46M Lines of Linux Kernel Code in Just 0.57s"
+     },
+     {
+      "source": "hn",
+      "title": "AMD Zen 1-4 CPUs to get performance boost after 67 lines of Linux code deleted"
+     }
+    ],
+    "expected": 0.0,
+    "field": "semiconductor",
+    "is_new": true,
+    "rank": 11,
+    "recent": 3,
+    "score": 3.0,
+    "sources": [
+     "hn"
+    ],
+    "term": "lines of linux",
+    "voices": 3,
+    "z": 3.0
+   },
+   {
+    "baseline": 1,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Moore Threads S180 GPU touts RTX 5080-class performance with 96GB of VRAM"
+     },
+     {
+      "source": "hn",
+      "title": "Chinese GPU maker Moore Threads teases Lushan card with 50X more ray tracing"
+     },
+     {
+      "source": "hn",
+      "title": "China's Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory"
+     }
+    ],
+    "expected": 0.08,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 12,
+    "recent": 3,
+    "score": 2.81,
+    "sources": [
+     "hn"
+    ],
+    "term": "moore threads",
+    "voices": 3,
+    "z": 2.81
+   },
+   {
+    "baseline": 34,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Show HN: Waycheck – nightly tests that catch broken Linux desktop updates"
+     },
+     {
+      "source": "hn",
+      "title": "Weird colors, fixed: HDR on the Linux desktop with AMD"
+     },
+     {
+      "source": "hn",
+      "title": "A programmable Linux desktop with voice control and remote workflows [video]"
+     }
+    ],
+    "expected": 2.64,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 13,
+    "recent": 7,
+    "score": 2.28,
+    "sources": [
+     "hn"
+    ],
+    "term": "linux desktop",
+    "voices": 7,
+    "z": 2.28
+   },
+   {
+    "baseline": 5,
+    "examples": [
+     {
+      "source": "hn",
+      "title": "Iris:Fast,portable(8MB),GPU-accelerated system monitor/disk analyzer for windows"
+     },
+     {
+      "source": "hn",
+      "title": "Show HN: SysLounge, a system monitor that draws your PC as a live 3D room"
+     },
+     {
+      "source": "hn",
+      "title": "Free, Apache 2.0, pure-Rust system monitor for 12 platforms and AI Agents"
+     }
+    ],
+    "expected": 0.39,
+    "field": "semiconductor",
+    "is_new": false,
+    "rank": 14,
+    "recent": 3,
+    "score": 2.22,
+    "sources": [
+     "hn"
+    ],
+    "term": "system monitor",
+    "voices": 3,
+    "z": 2.22
+   }
+  ]
+ },
+ "recent_days": 7
+}
